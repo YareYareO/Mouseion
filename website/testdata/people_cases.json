@@ -1,0 +1,994 @@
+[
+  {
+    "name": "01_candidateIn_birthPlace_type",
+    "params": {
+      "candidateIn": "2014 Indonesian People's Representative Council election",
+      "birthPlace": "Cirebon",
+      "type": "Person"
+    },
+    "total": 51,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Aan_Rohanah",
+      "http://yago-knowledge.org/resource/Afidah_Wahyuni",
+      "http://yago-knowledge.org/resource/Ahmad_Dharsono",
+      "http://yago-knowledge.org/resource/Ahmad_Rifai_Suftiadi",
+      "http://yago-knowledge.org/resource/Ahmad_Sirojudin",
+      "http://yago-knowledge.org/resource/Ahmad_Subandi_Budianto",
+      "http://yago-knowledge.org/resource/Andy_Maulana",
+      "http://yago-knowledge.org/resource/Anna_Satiana",
+      "http://yago-knowledge.org/resource/Any_Firmaningsih",
+      "http://yago-knowledge.org/resource/Auza_Djamil_Hakim"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/candidateIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"2014 Indonesian People's Representative Council election\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Cirebon\"@en .\n  { ?person <http://schema.org/birthPlace> ?v1 . } UNION { ?person <http://schema.org/birthPlace> ?b1 . ?b1 <http://yago-knowledge.org/resource/is_inside> ?v1 . }\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "02_interestedIn_type_gender",
+    "params": {
+      "interestedIn": "Ophthalmology",
+      "type": "Person",
+      "gender": "Female (gender)"
+    },
+    "total": 60,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Agnieszka_Kubicka-Trząska",
+      "http://yago-knowledge.org/resource/Alina_Bakunowicz-Łazarczyk",
+      "http://yago-knowledge.org/resource/Alina_Filipowicz-Banachowa",
+      "http://yago-knowledge.org/resource/Anat_Loewenstein",
+      "http://yago-knowledge.org/resource/Anna_Bernardczykowa",
+      "http://yago-knowledge.org/resource/Anna_Broniarczyk-Loba",
+      "http://yago-knowledge.org/resource/Anna_Gotz-Więckowska",
+      "http://yago-knowledge.org/resource/Anna_Kamińska_Q30903180",
+      "http://yago-knowledge.org/resource/Anna_Kubatko-Zielińska",
+      "http://yago-knowledge.org/resource/Anna_Machalińska"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/interestedIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Ophthalmology\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v1 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Female (gender)\"@en .\n}"
+  },
+  {
+    "name": "03_beliefSystem_familyName_type",
+    "params": {
+      "beliefSystem": "Islam",
+      "familyName": "Yılmaz",
+      "type": "Person"
+    },
+    "total": 55,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abdullah_Yılmaz_Q135694971",
+      "http://yago-knowledge.org/resource/Abdullah_Yılmaz_Q135694972",
+      "http://yago-knowledge.org/resource/Adem_Yılmaz_Q135694886",
+      "http://yago-knowledge.org/resource/Ahmet_Emin_Yılmaz",
+      "http://yago-knowledge.org/resource/Ahmet_Emin_Yılmaz_Q135694215",
+      "http://yago-knowledge.org/resource/Ahmet_Hamdi_Yılmaz",
+      "http://yago-knowledge.org/resource/Ahmet_Yılmaz_Q135693932",
+      "http://yago-knowledge.org/resource/Ahmet_Yılmaz_Q135693936",
+      "http://yago-knowledge.org/resource/Ayhan_Yılmaz_Q135695919",
+      "http://yago-knowledge.org/resource/Aziz_Yılmaz"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/beliefSystem> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Islam\"@en .\n  ?person <http://schema.org/familyName> \"Yılmaz\" .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "04_eyeColor_nationality_gender",
+    "params": {
+      "eyeColor": "Blue eyes",
+      "nationality": "Turkey",
+      "gender": "Male (gender)"
+    },
+    "total": 70,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Altekin_Refik_Emre",
+      "http://yago-knowledge.org/resource/Altin_Sula",
+      "http://yago-knowledge.org/resource/Aras_Bulut_İynemli",
+      "http://yago-knowledge.org/resource/Arhan_Ertan",
+      "http://yago-knowledge.org/resource/Armağan_Çağlayan",
+      "http://yago-knowledge.org/resource/Aslan_Karaaslan",
+      "http://yago-knowledge.org/resource/Başar_Çağlar",
+      "http://yago-knowledge.org/resource/Başaran_Demir",
+      "http://yago-knowledge.org/resource/Behlül_Koç",
+      "http://yago-knowledge.org/resource/Bertan_Çakır"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/eyeColor> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Blue eyes\"@en .\n  ?person <http://schema.org/nationality> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Turkey\"@en .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "05_deathDate_birthDate_givenName",
+    "params": {
+      "deathDate_from": "1912",
+      "deathDate_to": "1922",
+      "birthDate_to": "1841",
+      "givenName": "Aaron"
+    },
+    "total": 11,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Aaron_Abel_Wright",
+      "http://yago-knowledge.org/resource/Aaron_Augustus_Chase",
+      "http://yago-knowledge.org/resource/Aaron_Estellus_Gove",
+      "http://yago-knowledge.org/resource/Aaron_J_Messing",
+      "http://yago-knowledge.org/resource/Aaron_Oberly",
+      "http://yago-knowledge.org/resource/Aaron_Schuyler",
+      "http://yago-knowledge.org/resource/Aaron_Walden",
+      "http://yago-knowledge.org/resource/Aaron_Warner_Spencer",
+      "http://yago-knowledge.org/resource/Aaron_Y_Ross",
+      "http://yago-knowledge.org/resource/John_Aaron_Baker"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://schema.org/deathDate> ?v0 .\n  FILTER(YEAR(?v0) >= 1912 && YEAR(?v0) <= 1922)\n  ?person <http://schema.org/birthDate> ?v1 .\n  FILTER(YEAR(?v1) <= 1841)\n  ?person <http://schema.org/givenName> \"Aaron\" .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "06_hasMother_birthDate_gender",
+    "params": {
+      "hasMother": "Elizabeth Crawford",
+      "birthDate_to": "1745",
+      "gender": "Male (gender)"
+    },
+    "total": 10,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Aaron_Crawford_Q75737464",
+      "http://yago-knowledge.org/resource/Alex_Hamilton_Q76046622",
+      "http://yago-knowledge.org/resource/David_Meriwether",
+      "http://yago-knowledge.org/resource/James_Hamilton_Q76046621",
+      "http://yago-knowledge.org/resource/James_Hunter_Q76032963",
+      "http://yago-knowledge.org/resource/John_Crawford_Q75737461",
+      "http://yago-knowledge.org/resource/John_Hamilton_Of_Grange_Q76373344",
+      "http://yago-knowledge.org/resource/Robert_Hamilton_Q76046619",
+      "http://yago-knowledge.org/resource/William_Crawford_Q75507958",
+      "http://yago-knowledge.org/resource/William_Meriwether"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/hasMother> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Elizabeth Crawford\"@en .\n  ?person <http://schema.org/birthDate> ?v1 .\n  FILTER(YEAR(?v1) <= 1745)\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "07_hasFather_familyName_type",
+    "params": {
+      "hasFather": "John Buell",
+      "familyName": "Buell",
+      "type": "Person"
+    },
+    "total": 4,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abigail_Buell_Q97071419",
+      "http://yago-knowledge.org/resource/Deborah_Buell",
+      "http://yago-knowledge.org/resource/Ebeneezer_Buell",
+      "http://yago-knowledge.org/resource/Solomon_Buell"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/hasFather> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"John Buell\"@en .\n  ?person <http://schema.org/familyName> \"Buell\" .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "08_nativeLanguage_worksFor_knowsLanguage",
+    "params": {
+      "nativeLanguage": "Polish language",
+      "worksFor": "International Institute of Molecular and Cell Biology",
+      "knowsLanguage": "Polish language"
+    },
+    "total": 18,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Agata_A_Sulej",
+      "http://yago-knowledge.org/resource/Agata_Klejman",
+      "http://yago-knowledge.org/resource/Agnieszka_Maminska",
+      "http://yago-knowledge.org/resource/Aleksandra_Bilska",
+      "http://yago-knowledge.org/resource/Andrzej_Lewandowicz",
+      "http://yago-knowledge.org/resource/Elzbieta_Purta",
+      "http://yago-knowledge.org/resource/Izabela_Rutkowska-Wlodarczyk",
+      "http://yago-knowledge.org/resource/Jaroslaw_Cendrowski",
+      "http://yago-knowledge.org/resource/Joanna_Gruszczynska-Biegala",
+      "http://yago-knowledge.org/resource/Krzysztof_Jóźwiak"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/nativeLanguage> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Polish language\"@en .\n  ?person <http://schema.org/worksFor> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"International Institute of Molecular and Cell Biology\"@en .\n  ?person <http://schema.org/knowsLanguage> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Polish language\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "09_partner_givenName_nationality",
+    "params": {
+      "partner": "Sancho I of Portugal",
+      "givenName": "Maria",
+      "nationality": "Portugal"
+    },
+    "total": 2,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Maria_Aires_De_Fornelos",
+      "http://yago-knowledge.org/resource/Maria_Moniz_De_Ribeira"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/partner> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Sancho I of Portugal\"@en .\n  ?person <http://schema.org/givenName> \"Maria\" .\n  ?person <http://schema.org/nationality> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Portugal\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "10_studentOf_gender_type",
+    "params": {
+      "studentOf": "Tsultrim Dorjé",
+      "gender": "Male (gender)",
+      "type": "Person"
+    },
+    "total": 22,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Bön_Lungpa_Gar_Wang_Tsultrim_Gyaltsen",
+      "http://yago-knowledge.org/resource/Chokyi_Drakpa",
+      "http://yago-knowledge.org/resource/Dak_Tön_Chögyal_Tendzin",
+      "http://yago-knowledge.org/resource/Dung_Sé_Kunzang_Lhawang",
+      "http://yago-knowledge.org/resource/Gong_Ra_Lochen_Shyenpen_Dorjé",
+      "http://yago-knowledge.org/resource/Jamyang_Tutob_Wangchuk",
+      "http://yago-knowledge.org/resource/Kah_Tokpa_Pema_Lodrö",
+      "http://yago-knowledge.org/resource/Karma_Tenkyong",
+      "http://yago-knowledge.org/resource/Karma_Trinlé_Gyatso",
+      "http://yago-knowledge.org/resource/Kunzang_Namgyal"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/studentOf> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Tsultrim Dorjé\"@en .\n  ?person <http://schema.org/gender> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "11_hairColor_birthPlace_nationality",
+    "params": {
+      "hairColor": "Black hair",
+      "birthPlace": "Gombe State",
+      "nationality": "Nigeria"
+    },
+    "total": 29,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/A_B_Bawa",
+      "http://yago-knowledge.org/resource/Abdullahi_Adamu",
+      "http://yago-knowledge.org/resource/Abdullahi_Mohammed_Q123768499",
+      "http://yago-knowledge.org/resource/Abu_Bakar_Dan_Umaru",
+      "http://yago-knowledge.org/resource/Abubakar_Ali_Gombe",
+      "http://yago-knowledge.org/resource/Ahmad_Muhammad_Gazali",
+      "http://yago-knowledge.org/resource/Aisha_Ali-Gombe",
+      "http://yago-knowledge.org/resource/Alh_Abubakar_Shehu_Abubakar_Iii",
+      "http://yago-knowledge.org/resource/Aliyu_Muhammad_Q121547270",
+      "http://yago-knowledge.org/resource/Aliyu_Usman_El-Nafaty"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/hairColor> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Black hair\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Gombe State\"@en .\n  { ?person <http://schema.org/birthPlace> ?v1 . } UNION { ?person <http://schema.org/birthPlace> ?b1 . ?b1 <http://yago-knowledge.org/resource/is_inside> ?v1 . }\n  ?person <http://schema.org/nationality> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Nigeria\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "12_fieldOfWork_academicDegree_deathPlace",
+    "params": {
+      "fieldOfWork": "Pediatrics",
+      "academicDegree": "Doctor Of Sciences In Medicine",
+      "deathPlace": "Saint Petersburg"
+    },
+    "total": 19,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Adrian_S_Griboedov",
+      "http://yago-knowledge.org/resource/Albert_Papayan",
+      "http://yago-knowledge.org/resource/Aleksandr_Antonov_Q24010401",
+      "http://yago-knowledge.org/resource/Alexander_Abezgaus",
+      "http://yago-knowledge.org/resource/Alexandra_Antonovna_Valentinovich",
+      "http://yago-knowledge.org/resource/Edda_Gornitskay",
+      "http://yago-knowledge.org/resource/Emmanuil_Fridman",
+      "http://yago-knowledge.org/resource/Girey_Bairov",
+      "http://yago-knowledge.org/resource/Lidia_Chulitskaya",
+      "http://yago-knowledge.org/resource/M_G_Danilevich"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/fieldOfWork> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Pediatrics\"@en .\n  ?person <http://yago-knowledge.org/resource/academicDegree> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Doctor Of Sciences In Medicine\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Saint Petersburg\"@en .\n  { ?person <http://schema.org/deathPlace> ?v2 . } UNION { ?person <http://schema.org/deathPlace> ?b2 . ?b2 <http://yago-knowledge.org/resource/is_inside> ?v2 . }\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "13_alumniOf_birthDate_type",
+    "params": {
+      "alumniOf": "Seton Hall University",
+      "birthDate_to": "1939",
+      "type": "Person"
+    },
+    "total": 122,
+    "first_ten": [],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://schema.org/alumniOf> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Seton Hall University\"@en .\n  ?person <http://schema.org/birthDate> ?v1 .\n  FILTER(YEAR(?v1) <= 1939)\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "14_notableWork_memberOf_worksFor",
+    "params": {
+      "notableWork": "Wikipédia, objet de médiation et de transmission des savoirs",
+      "memberOf": "Institut Universitaire de France",
+      "worksFor": "Paris Nanterre University"
+    },
+    "total": 1,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Marta_Severo"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/notableWork> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Wikipédia, objet de médiation et de transmission des savoirs\"@en .\n  ?person <http://schema.org/memberOf> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Institut Universitaire de France\"@en .\n  ?person <http://schema.org/worksFor> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Paris Nanterre University\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "15_spouse_type_gender",
+    "params": {
+      "spouse": "James Allen",
+      "type": "Person",
+      "gender": "Female (gender)"
+    },
+    "total": 7,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abigail_Allen_Q131273501",
+      "http://yago-knowledge.org/resource/Elizabeth_Partridge_Q75855380",
+      "http://yago-knowledge.org/resource/Helen_Q76028525",
+      "http://yago-knowledge.org/resource/Isabella_Hoare",
+      "http://yago-knowledge.org/resource/Louisa_Fitzroy",
+      "http://yago-knowledge.org/resource/Margaret_Drennan_Q75856187",
+      "http://yago-knowledge.org/resource/Sarah_Leslie"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://schema.org/spouse> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"James Allen\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v1 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Female (gender)\"@en .\n}"
+  },
+  {
+    "name": "16_floruit_knowsLanguage_gender",
+    "params": {
+      "floruit_to": "1805",
+      "knowsLanguage": "Armenian language",
+      "gender": "Male (gender)"
+    },
+    "total": 40,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Agathangelos",
+      "http://yago-knowledge.org/resource/Andreas_Artskeatsi",
+      "http://yago-knowledge.org/resource/Aristakes_Lastivertsi",
+      "http://yago-knowledge.org/resource/Atanas_Taronaci",
+      "http://yago-knowledge.org/resource/Chalabi_Kyokhva",
+      "http://yago-knowledge.org/resource/Constantine_II_King_of_Armenia",
+      "http://yago-knowledge.org/resource/Cristoforo_Armeno",
+      "http://yago-knowledge.org/resource/Deacon_Berdaktsi",
+      "http://yago-knowledge.org/resource/Faustus_of_Byzantium",
+      "http://yago-knowledge.org/resource/Ghazar_Sebastatsi"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/floruit> ?v0 .\n  FILTER(YEAR(?v0) <= 1805)\n  ?person <http://schema.org/knowsLanguage> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Armenian language\"@en .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "17_influencedBy_nationality_birthDate",
+    "params": {
+      "influencedBy": "Erik Erikson",
+      "nationality": "United States of America",
+      "birthDate_from": "1903"
+    },
+    "total": 3,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Margaret_McFarland",
+      "http://yago-knowledge.org/resource/Stuart_T_Hauser",
+      "http://yago-knowledge.org/resource/William_Damon"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/influencedBy> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Erik Erikson\"@en .\n  ?person <http://schema.org/nationality> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"United States of America\"@en .\n  ?person <http://schema.org/birthDate> ?v2 .\n  FILTER(YEAR(?v2) >= 1903)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "18_sportNumber_gender_birthDate",
+    "params": {
+      "sportNumber": "1",
+      "gender": "Female (gender)",
+      "birthDate_from": "1984",
+      "birthDate_to": "1994"
+    },
+    "total": 28,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Alison_Lee_Q127661531",
+      "http://yago-knowledge.org/resource/Almuth_Schult",
+      "http://yago-knowledge.org/resource/Alyssa_Naeher",
+      "http://yago-knowledge.org/resource/Ashlyn_Harris",
+      "http://yago-knowledge.org/resource/Brittany_Anghel",
+      "http://yago-knowledge.org/resource/Caterina_Ortega_Duran",
+      "http://yago-knowledge.org/resource/Crystal_Langhorne",
+      "http://yago-knowledge.org/resource/Elvira_Todua",
+      "http://yago-knowledge.org/resource/Guðbjörg_Gunnarsdóttir",
+      "http://yago-knowledge.org/resource/Katarzyna_Kiedrzynek"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/sportNumber> \"1\" .\n  ?person <http://schema.org/gender> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Female (gender)\"@en .\n  ?person <http://schema.org/birthDate> ?v2 .\n  FILTER(YEAR(?v2) >= 1984 && YEAR(?v2) <= 1994)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "19_doctoralAdvisor_alumniOf_type",
+    "params": {
+      "doctoralAdvisor": "Per Enflo",
+      "alumniOf": "Kent State University",
+      "type": "Person"
+    },
+    "total": 13,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Aderaw_Workneh_Fenta",
+      "http://yago-knowledge.org/resource/Angela_Spalsbury",
+      "http://yago-knowledge.org/resource/Anthony_Ross_Weston",
+      "http://yago-knowledge.org/resource/Janice_Sue_Kover",
+      "http://yago-knowledge.org/resource/Joel_S_Beil",
+      "http://yago-knowledge.org/resource/Kai_Peter_Brunkalla",
+      "http://yago-knowledge.org/resource/Lawrence_M_Downey_Jr",
+      "http://yago-knowledge.org/resource/Miguel_Lacruz",
+      "http://yago-knowledge.org/resource/Nilson_C_Bernardes",
+      "http://yago-knowledge.org/resource/Piotr_Pawlowski"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/doctoralAdvisor> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Per Enflo\"@en .\n  ?person <http://schema.org/alumniOf> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Kent State University\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "20_instrument_birthDate_givenName",
+    "params": {
+      "instrument": "Guitar",
+      "birthDate_from": "1952",
+      "birthDate_to": "1962",
+      "givenName": "James"
+    },
+    "total": 35,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Andy_Gill",
+      "http://yago-knowledge.org/resource/Clive_Gregson",
+      "http://yago-knowledge.org/resource/Gary_Kemp",
+      "http://yago-knowledge.org/resource/Gary_Numan",
+      "http://yago-knowledge.org/resource/Hugh_Laurie",
+      "http://yago-knowledge.org/resource/James_Alan_Shelton",
+      "http://yago-knowledge.org/resource/James_Anthony_musician",
+      "http://yago-knowledge.org/resource/James_Armstrong_musician",
+      "http://yago-knowledge.org/resource/James_Calvin_Wilsey",
+      "http://yago-knowledge.org/resource/James_Chirillo"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://schema.org/instrument> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Guitar\"@en .\n  ?person <http://schema.org/birthDate> ?v1 .\n  FILTER(YEAR(?v1) >= 1952 && YEAR(?v1) <= 1962)\n  ?person <http://schema.org/givenName> \"James\" .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "21_representedBy_gender_type",
+    "params": {
+      "representedBy": "Fett Music",
+      "gender": "Male (gender)",
+      "type": "Person"
+    },
+    "total": 36,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Adriano_Trindade",
+      "http://yago-knowledge.org/resource/Andrew_Applepie",
+      "http://yago-knowledge.org/resource/Beau_Diako",
+      "http://yago-knowledge.org/resource/Brillion",
+      "http://yago-knowledge.org/resource/Cap_Kendricks",
+      "http://yago-knowledge.org/resource/Chefket",
+      "http://yago-knowledge.org/resource/David_Mayonga",
+      "http://yago-knowledge.org/resource/David_Wöhrer_Q111703525",
+      "http://yago-knowledge.org/resource/Dendemann",
+      "http://yago-knowledge.org/resource/Fatoni"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/representedBy> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Fett Music\"@en .\n  ?person <http://schema.org/gender> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "22_deathCause_gender_deathDate",
+    "params": {
+      "deathCause": "National Army of Colombia",
+      "gender": "Male (gender)",
+      "deathDate_from": "2004",
+      "deathDate_to": "2004"
+    },
+    "total": 29,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Alberto_Edwin_Meza_Viana",
+      "http://yago-knowledge.org/resource/Breiner_Elí_Contreras",
+      "http://yago-knowledge.org/resource/Carlos_Alberto_Castro_Aguirre",
+      "http://yago-knowledge.org/resource/Carlos_Mario_Navarro_Montaño",
+      "http://yago-knowledge.org/resource/Cristian_Alberto_Bustamante_Martínez",
+      "http://yago-knowledge.org/resource/David_Rubio_Q134314223",
+      "http://yago-knowledge.org/resource/Enrique_Laines_Arias",
+      "http://yago-knowledge.org/resource/Esnel_Matute_Ibáñez",
+      "http://yago-knowledge.org/resource/Ezequiel_Ballesteros_Rondón",
+      "http://yago-knowledge.org/resource/Héctor_Raúl_Arévalo_Serrano"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/deathCause> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"National Army of Colombia\"@en .\n  ?person <http://schema.org/gender> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://schema.org/deathDate> ?v2 .\n  FILTER(YEAR(?v2) >= 2004 && YEAR(?v2) <= 2004)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "23_burialPlace_deathPlace_deathDate",
+    "params": {
+      "burialPlace": "Martyrs' Lane",
+      "deathPlace": "Baku",
+      "deathDate_from": "1988",
+      "deathDate_to": "1992"
+    },
+    "total": 34,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abbas_Qasımov",
+      "http://yago-knowledge.org/resource/Allahyar_Nəsibov",
+      "http://yago-knowledge.org/resource/Aslan_Ağaverdiyev",
+      "http://yago-knowledge.org/resource/Baba_Xammədov",
+      "http://yago-knowledge.org/resource/Bafadar_Səfərov",
+      "http://yago-knowledge.org/resource/Baloğlan_Bağırov",
+      "http://yago-knowledge.org/resource/Bəhruz_Atakişiyev",
+      "http://yago-knowledge.org/resource/Cavad_İsmayılov",
+      "http://yago-knowledge.org/resource/Fuad_Babayev",
+      "http://yago-knowledge.org/resource/Kazımağa_Kərimov"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Martyrs' Lane\"@en .\n  { ?person <http://yago-knowledge.org/resource/burialPlace> ?v0 . } UNION { ?person <http://yago-knowledge.org/resource/burialPlace> ?b0 . ?b0 <http://yago-knowledge.org/resource/is_inside> ?v0 . }\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Baku\"@en .\n  { ?person <http://schema.org/deathPlace> ?v1 . } UNION { ?person <http://schema.org/deathPlace> ?b1 . ?b1 <http://yago-knowledge.org/resource/is_inside> ?v1 . }\n  ?person <http://schema.org/deathDate> ?v2 .\n  FILTER(YEAR(?v2) >= 1988 && YEAR(?v2) <= 1992)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "24_appearsIn_type_gender",
+    "params": {
+      "appearsIn": "Mahabharata",
+      "type": "Person",
+      "gender": "Male (gender)"
+    },
+    "total": 44,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abhimanyu",
+      "http://yago-knowledge.org/resource/Amshuman",
+      "http://yago-knowledge.org/resource/Arjuna",
+      "http://yago-knowledge.org/resource/Atri",
+      "http://yago-knowledge.org/resource/Bharata_Mahabharata",
+      "http://yago-knowledge.org/resource/Brihadbala",
+      "http://yago-knowledge.org/resource/Chitrangada_king",
+      "http://yago-knowledge.org/resource/Devapi",
+      "http://yago-knowledge.org/resource/Dhritarashtra",
+      "http://yago-knowledge.org/resource/Drona"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/appearsIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Mahabharata\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v1 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n}"
+  },
+  {
+    "name": "25_playsIn_hairColor_nativeLanguage",
+    "params": {
+      "playsIn": "Premier League",
+      "hairColor": "Black hair",
+      "nativeLanguage": "Yoruba language"
+    },
+    "total": 12,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Adeagbo_David_Ibikunle",
+      "http://yago-knowledge.org/resource/Bolarinwa_Olurotimi",
+      "http://yago-knowledge.org/resource/Eno_Ebenso",
+      "http://yago-knowledge.org/resource/Esther_Agbaje_Q124170514",
+      "http://yago-knowledge.org/resource/Ibrahim_Oreagba",
+      "http://yago-knowledge.org/resource/Isaac_Olusola_Akindutire",
+      "http://yago-knowledge.org/resource/Johnson_Adetunji_Olanipekun",
+      "http://yago-knowledge.org/resource/Olatunji_F_Aina",
+      "http://yago-knowledge.org/resource/Olufunke_Aina",
+      "http://yago-knowledge.org/resource/Omotayo_A_Fakinlede"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/playsIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Premier League\"@en .\n  ?person <http://yago-knowledge.org/resource/hairColor> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Black hair\"@en .\n  ?person <http://yago-knowledge.org/resource/nativeLanguage> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Yoruba language\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "26_burialPlace_deathDate_nativeLanguage",
+    "params": {
+      "burialPlace": "Powązki Military Cemetery",
+      "deathDate_from": "1971",
+      "deathDate_to": "1981",
+      "nativeLanguage": "Polish language"
+    },
+    "total": 11,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Anatol_Dowżenko",
+      "http://yago-knowledge.org/resource/Bronisław_Wieczorkiewicz",
+      "http://yago-knowledge.org/resource/Edmund_Malinowski",
+      "http://yago-knowledge.org/resource/Jan_Cybis",
+      "http://yago-knowledge.org/resource/Kazimierz_Kuratowski",
+      "http://yago-knowledge.org/resource/Klemens_Dunin-Kęplicz",
+      "http://yago-knowledge.org/resource/Maria_Markowicz-Łohinowicz",
+      "http://yago-knowledge.org/resource/Otton_Wiszniewski",
+      "http://yago-knowledge.org/resource/Tadeusz_Falewicz",
+      "http://yago-knowledge.org/resource/Tadeusz_Molenda_Q25933356"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Powązki Military Cemetery\"@en .\n  { ?person <http://yago-knowledge.org/resource/burialPlace> ?v0 . } UNION { ?person <http://yago-knowledge.org/resource/burialPlace> ?b0 . ?b0 <http://yago-knowledge.org/resource/is_inside> ?v0 . }\n  ?person <http://schema.org/deathDate> ?v1 .\n  FILTER(YEAR(?v1) >= 1971 && YEAR(?v1) <= 1981)\n  ?person <http://yago-knowledge.org/resource/nativeLanguage> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Polish language\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "27_representedBy_alumniOf_birthDate",
+    "params": {
+      "representedBy": "Galerie Marzee",
+      "alumniOf": "Burg Giebichenstein University of Art and Design Halle",
+      "birthDate_to": "1974"
+    },
+    "total": 7,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Andrea_Wippermann",
+      "http://yago-knowledge.org/resource/Beate_Klockmann",
+      "http://yago-knowledge.org/resource/Christine_Matthias",
+      "http://yago-knowledge.org/resource/Renate_Heintze",
+      "http://yago-knowledge.org/resource/Rudolf_Kocéa",
+      "http://yago-knowledge.org/resource/Silke_Trekel",
+      "http://yago-knowledge.org/resource/Sybille_Richter"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/representedBy> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Galerie Marzee\"@en .\n  ?person <http://schema.org/alumniOf> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Burg Giebichenstein University of Art and Design Halle\"@en .\n  ?person <http://schema.org/birthDate> ?v2 .\n  FILTER(YEAR(?v2) <= 1974)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "28_academicDegree_deathPlace_nationality",
+    "params": {
+      "academicDegree": "Doctor Of Sciences In Medicine",
+      "deathPlace": "Baku",
+      "nationality": "Soviet Union"
+    },
+    "total": 40,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abdulla_Garayev",
+      "http://yago-knowledge.org/resource/Adilə_Namazova",
+      "http://yago-knowledge.org/resource/Aleksandr_Hakobyants",
+      "http://yago-knowledge.org/resource/Alibay_Alibayov",
+      "http://yago-knowledge.org/resource/Anatoly_G_Trubin",
+      "http://yago-knowledge.org/resource/Aziz_Aliyev",
+      "http://yago-knowledge.org/resource/Ağaxan_Talışınski",
+      "http://yago-knowledge.org/resource/Baybala_Abbasov",
+      "http://yago-knowledge.org/resource/Böyükkişi_Ağayev",
+      "http://yago-knowledge.org/resource/Faiq_İlahi_Oğlu_Cəfərov"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/academicDegree> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Doctor Of Sciences In Medicine\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Baku\"@en .\n  { ?person <http://schema.org/deathPlace> ?v1 . } UNION { ?person <http://schema.org/deathPlace> ?b1 . ?b1 <http://yago-knowledge.org/resource/is_inside> ?v1 . }\n  ?person <http://schema.org/nationality> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Soviet Union\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "29_playsIn_eyeColor_knowsLanguage",
+    "params": {
+      "playsIn": "Premier League",
+      "eyeColor": "Dark Brown Q17244894",
+      "knowsLanguage": "English language"
+    },
+    "total": 29,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Adeagbo_David_Ibikunle",
+      "http://yago-knowledge.org/resource/Ahmed_Musa",
+      "http://yago-knowledge.org/resource/Alex_Iwobi",
+      "http://yago-knowledge.org/resource/Bolarinwa_Olurotimi",
+      "http://yago-knowledge.org/resource/Eno_Ebenso",
+      "http://yago-knowledge.org/resource/Esther_Agbaje_Q124170514",
+      "http://yago-knowledge.org/resource/Finidi_George",
+      "http://yago-knowledge.org/resource/Gagami_Egonmwan",
+      "http://yago-knowledge.org/resource/Ibrahim_Oreagba",
+      "http://yago-knowledge.org/resource/Isaac_Olusola_Akindutire"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/playsIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Premier League\"@en .\n  ?person <http://yago-knowledge.org/resource/eyeColor> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Dark Brown Q17244894\"@en .\n  ?person <http://schema.org/knowsLanguage> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"English language\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "30_influencedBy_deathDate_gender",
+    "params": {
+      "influencedBy": "Albert Szent-Györgyi",
+      "deathDate_to": "2031",
+      "gender": "Male (gender)"
+    },
+    "total": 3,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Irwin_Stone",
+      "http://yago-knowledge.org/resource/Laszlo_Lorand",
+      "http://yago-knowledge.org/resource/Ronald_S_Weinstein"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/influencedBy> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Albert Szent-Györgyi\"@en .\n  ?person <http://schema.org/deathDate> ?v1 .\n  FILTER(YEAR(?v1) <= 2031)\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "31_partner_nationality_gender",
+    "params": {
+      "partner": "Christian IV of Denmark",
+      "nationality": "Kingdom of Denmark",
+      "gender": "Female (gender)"
+    },
+    "total": 3,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Karen_Andersdatter",
+      "http://yago-knowledge.org/resource/Kirsten_Madsdatter",
+      "http://yago-knowledge.org/resource/Vibeke_Kruse"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/partner> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Christian IV of Denmark\"@en .\n  ?person <http://schema.org/nationality> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Kingdom of Denmark\"@en .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Female (gender)\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "32_notableWork_hasMother_hasFather",
+    "params": {
+      "notableWork": "Klooster Engelendale",
+      "hasMother": "Catharina Rosa Decoene",
+      "hasFather": "Joannes Martinus Vander Stichele"
+    },
+    "total": 1,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Amelia_Vander_Stichele"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/notableWork> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Klooster Engelendale\"@en .\n  ?person <http://yago-knowledge.org/resource/hasMother> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Catharina Rosa Decoene\"@en .\n  ?person <http://yago-knowledge.org/resource/hasFather> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Joannes Martinus Vander Stichele\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "33_memberOf_worksFor_academicDegree",
+    "params": {
+      "memberOf": "New York Academy of Medicine",
+      "worksFor": "SUNY Downstate Health Sciences University",
+      "academicDegree": "Doctor of Medicine"
+    },
+    "total": 16,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Alexandra_Flamm",
+      "http://yago-knowledge.org/resource/Audree_Argiro_Bendo",
+      "http://yago-knowledge.org/resource/Brian_Keith_Mcneil",
+      "http://yago-knowledge.org/resource/Eli_Friedman",
+      "http://yago-knowledge.org/resource/Eugene_B_Feigelson",
+      "http://yago-knowledge.org/resource/Frank_E_Lucente",
+      "http://yago-knowledge.org/resource/Iván_Bodis-Wollner",
+      "http://yago-knowledge.org/resource/Jack_Dehovitz",
+      "http://yago-knowledge.org/resource/Jason_M_Lazar",
+      "http://yago-knowledge.org/resource/Jeffrey_S_Borer"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://schema.org/memberOf> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"New York Academy of Medicine\"@en .\n  ?person <http://schema.org/worksFor> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"SUNY Downstate Health Sciences University\"@en .\n  ?person <http://yago-knowledge.org/resource/academicDegree> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Doctor of Medicine\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "34_floruit_givenName_type",
+    "params": {
+      "floruit_from": "1700",
+      "givenName": "Abraham",
+      "type": "Person"
+    },
+    "total": 74,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/A_Anker",
+      "http://yago-knowledge.org/resource/A_Steyaart",
+      "http://yago-knowledge.org/resource/A_Van_Emden",
+      "http://yago-knowledge.org/resource/A_Vilders_Q109938357",
+      "http://yago-knowledge.org/resource/Abraham_Barend_Slier",
+      "http://yago-knowledge.org/resource/Abraham_Beck_Q126174072",
+      "http://yago-knowledge.org/resource/Abraham_Beillet",
+      "http://yago-knowledge.org/resource/Abraham_Caland",
+      "http://yago-knowledge.org/resource/Abraham_Chaba",
+      "http://yago-knowledge.org/resource/Abraham_Claesz"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/floruit> ?v0 .\n  FILTER(YEAR(?v0) >= 1700)\n  ?person <http://schema.org/givenName> \"Abraham\" .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "35_beliefSystem_candidateIn_birthPlace",
+    "params": {
+      "beliefSystem": "Islam",
+      "candidateIn": "2014 Indonesian People's Representative Council election",
+      "birthPlace": "Jepara Regency"
+    },
+    "total": 26,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abdul_Wachid",
+      "http://yago-knowledge.org/resource/Agung_Yulianto",
+      "http://yago-knowledge.org/resource/Ahmad_Faisal_Q108892591",
+      "http://yago-knowledge.org/resource/Anas_Nasikhin",
+      "http://yago-knowledge.org/resource/Arief_Mudatsir_Mandan",
+      "http://yago-knowledge.org/resource/Bukhori_Q96989135",
+      "http://yago-knowledge.org/resource/Dra_Anizar_Rahayu",
+      "http://yago-knowledge.org/resource/Fachrudin_Salim",
+      "http://yago-knowledge.org/resource/Heru_Mulyati",
+      "http://yago-knowledge.org/resource/Mastar"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/beliefSystem> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Islam\"@en .\n  ?person <http://yago-knowledge.org/resource/candidateIn> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"2014 Indonesian People's Representative Council election\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Jepara Regency\"@en .\n  { ?person <http://schema.org/birthPlace> ?v2 . } UNION { ?person <http://schema.org/birthPlace> ?b2 . ?b2 <http://yago-knowledge.org/resource/is_inside> ?v2 . }\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "36_instrument_type_gender",
+    "params": {
+      "instrument": "Drum kit",
+      "type": "Person",
+      "gender": "Male (gender)"
+    },
+    "total": 5312,
+    "first_ten": [],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://schema.org/instrument> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Drum kit\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v1 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n}"
+  },
+  {
+    "name": "37_sportNumber_nationality_birthDate",
+    "params": {
+      "sportNumber": "10",
+      "nationality": "Australia",
+      "birthDate_from": "1989"
+    },
+    "total": 8,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Aaron_Mooy",
+      "http://yago-knowledge.org/resource/Bernard_Foley",
+      "http://yago-knowledge.org/resource/Christopher_Gligor",
+      "http://yago-knowledge.org/resource/Daniel_De_Silva",
+      "http://yago-knowledge.org/resource/Katherine_Ebbs",
+      "http://yago-knowledge.org/resource/Katrina_Gorry",
+      "http://yago-knowledge.org/resource/Renee_Rollason",
+      "http://yago-knowledge.org/resource/Rhali_Dobson"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/sportNumber> \"10\" .\n  ?person <http://schema.org/nationality> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Australia\"@en .\n  ?person <http://schema.org/birthDate> ?v2 .\n  FILTER(YEAR(?v2) >= 1989)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "38_interestedIn_memberOf_gender",
+    "params": {
+      "interestedIn": "Internal medicine",
+      "memberOf": "German National Academy of Sciences Leopoldina",
+      "gender": "Male (gender)"
+    },
+    "total": 12,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Adolf_Schmidt_Q89683",
+      "http://yago-knowledge.org/resource/Adolf_Weil_physician",
+      "http://yago-knowledge.org/resource/Friedrich_Kraus",
+      "http://yago-knowledge.org/resource/Friedrich_von_Müller",
+      "http://yago-knowledge.org/resource/George_Minot",
+      "http://yago-knowledge.org/resource/Hans_Krebs_biochemist",
+      "http://yago-knowledge.org/resource/Heinrich_Curschmann",
+      "http://yago-knowledge.org/resource/Heinrich_Quincke",
+      "http://yago-knowledge.org/resource/Heinrich_Unverricht",
+      "http://yago-knowledge.org/resource/Hermann_Nothnagel"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/interestedIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Internal medicine\"@en .\n  ?person <http://schema.org/memberOf> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"German National Academy of Sciences Leopoldina\"@en .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "39_appearsIn_type_gender",
+    "params": {
+      "appearsIn": "Sumerian King List",
+      "type": "Person",
+      "gender": "Male (gender)"
+    },
+    "total": 55,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Aga_of_Kish",
+      "http://yago-knowledge.org/resource/Alalngar",
+      "http://yago-knowledge.org/resource/Alulim",
+      "http://yago-knowledge.org/resource/Amar-Sin",
+      "http://yago-knowledge.org/resource/Arwium",
+      "http://yago-knowledge.org/resource/Atab",
+      "http://yago-knowledge.org/resource/Babum",
+      "http://yago-knowledge.org/resource/Balih",
+      "http://yago-knowledge.org/resource/Barsal-nuna",
+      "http://yago-knowledge.org/resource/Dudu_of_Akkad"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/appearsIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Sumerian King List\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v1 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n}"
+  },
+  {
+    "name": "40_studentOf_gender_knowsLanguage",
+    "params": {
+      "studentOf": "Malik ibn Anas",
+      "gender": "Male (gender)",
+      "knowsLanguage": "Arabic"
+    },
+    "total": 15,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abd_Allah_ibn_al-Mubarak",
+      "http://yago-knowledge.org/resource/Abd_al-Rahman_al-Awza_i",
+      "http://yago-knowledge.org/resource/Abd_al-Rahman_ibn_al-Qasim_al-Utaqi",
+      "http://yago-knowledge.org/resource/Abu_Dawud_al-Tayalisi",
+      "http://yago-knowledge.org/resource/Ahmad_Bin_Abi_Taybah_Al-Darimi",
+      "http://yago-knowledge.org/resource/Al-Shafi_i",
+      "http://yago-knowledge.org/resource/Al-Waqidi",
+      "http://yago-knowledge.org/resource/Ibn_Ulayya",
+      "http://yago-knowledge.org/resource/Ibn_Wahb",
+      "http://yago-knowledge.org/resource/Muhammad_al-Shaybani"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/studentOf> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Malik ibn Anas\"@en .\n  ?person <http://schema.org/gender> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://schema.org/knowsLanguage> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Arabic\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "41_spouse_birthDate_gender",
+    "params": {
+      "spouse": "William Taylor",
+      "birthDate_from": "1763",
+      "birthDate_to": "1773",
+      "gender": "Female (gender)"
+    },
+    "total": 2,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abigail_Starr_Taylor",
+      "http://yago-knowledge.org/resource/Elizabeth_Van_Cortlandt"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://schema.org/spouse> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"William Taylor\"@en .\n  ?person <http://schema.org/birthDate> ?v1 .\n  FILTER(YEAR(?v1) >= 1763 && YEAR(?v1) <= 1773)\n  ?person <http://schema.org/gender> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Female (gender)\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "42_doctoralAdvisor_alumniOf_type",
+    "params": {
+      "doctoralAdvisor": "George Bachman",
+      "alumniOf": "New York University Tandon School of Engineering",
+      "type": "Person"
+    },
+    "total": 63,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abraham_M_Smuckler",
+      "http://yago-knowledge.org/resource/Alan_Sultan",
+      "http://yago-knowledge.org/resource/Albert_Gorelishvili",
+      "http://yago-knowledge.org/resource/Arnold_Martin_Koltun",
+      "http://yago-knowledge.org/resource/Barry_Brian_Mittag",
+      "http://yago-knowledge.org/resource/Carlos_Cuevas_Huerta",
+      "http://yago-knowledge.org/resource/Carmen_Doina_Vlad",
+      "http://yago-knowledge.org/resource/Charles_Louis_Suffel",
+      "http://yago-knowledge.org/resource/Dale_Alan_Siegel",
+      "http://yago-knowledge.org/resource/David_Woodruff_Q102229606"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/doctoralAdvisor> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"George Bachman\"@en .\n  ?person <http://schema.org/alumniOf> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"New York University Tandon School of Engineering\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "43_deathCause_deathPlace_deathDate",
+    "params": {
+      "deathCause": "National Army of Colombia",
+      "deathPlace": "Catatumbo region",
+      "deathDate_from": "2003",
+      "deathDate_to": "2013"
+    },
+    "total": 62,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Albeiro_Quintero_Quintero",
+      "http://yago-knowledge.org/resource/Alejandro_Chogó_Cáceres",
+      "http://yago-knowledge.org/resource/Alexander_Sánchez_Quintero",
+      "http://yago-knowledge.org/resource/Alias_Goyeneche",
+      "http://yago-knowledge.org/resource/Alias_Mincho",
+      "http://yago-knowledge.org/resource/Alias_Pito",
+      "http://yago-knowledge.org/resource/Alirio_Alfonso_Sánchez_Salcedo",
+      "http://yago-knowledge.org/resource/Camilo_Andrés_Valencia",
+      "http://yago-knowledge.org/resource/Carmen_Emilio_Ascanio_Ortiz",
+      "http://yago-knowledge.org/resource/Deiver_Ramírez"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/deathCause> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"National Army of Colombia\"@en .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Catatumbo region\"@en .\n  { ?person <http://schema.org/deathPlace> ?v1 . } UNION { ?person <http://schema.org/deathPlace> ?b1 . ?b1 <http://yago-knowledge.org/resource/is_inside> ?v1 . }\n  ?person <http://schema.org/deathDate> ?v2 .\n  FILTER(YEAR(?v2) >= 2003 && YEAR(?v2) <= 2013)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "44_fieldOfWork_knowsLanguage_type",
+    "params": {
+      "fieldOfWork": "Prose",
+      "knowsLanguage": "Czech language",
+      "type": "Person"
+    },
+    "total": 680,
+    "first_ten": [],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/fieldOfWork> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Prose\"@en .\n  ?person <http://schema.org/knowsLanguage> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Czech language\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "45_partner_deathDate_birthDate",
+    "params": {
+      "partner": "Philippe II, Duke of Orléans",
+      "deathDate_from": "1748",
+      "birthDate_to": "1694"
+    },
+    "total": 4,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Charlotte_Desmares",
+      "http://yago-knowledge.org/resource/Louise-Charlotte_de_Foix-Rabat_comtesse_de_Sabran",
+      "http://yago-knowledge.org/resource/Marie-Madeleine_de_Parabère",
+      "http://yago-knowledge.org/resource/Marie_Louise_Madelaine_Victorine_Le_Bel_De_La_Bussiere"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/partner> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Philippe II, Duke of Orléans\"@en .\n  ?person <http://schema.org/deathDate> ?v1 .\n  FILTER(YEAR(?v1) >= 1748)\n  ?person <http://schema.org/birthDate> ?v2 .\n  FILTER(YEAR(?v2) <= 1694)\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "46_influencedBy_notableWork_familyName",
+    "params": {
+      "influencedBy": "Jean Gautier",
+      "notableWork": "Ces glandes qui nous gouvernent",
+      "familyName": "Du_Chazaud"
+    },
+    "total": 1,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Jean_Du_Chazaud"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/influencedBy> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Jean Gautier\"@en .\n  ?person <http://yago-knowledge.org/resource/notableWork> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Ces glandes qui nous gouvernent\"@en .\n  ?person <http://schema.org/familyName> \"Du_Chazaud\" .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "47_eyeColor_knowsLanguage_type",
+    "params": {
+      "eyeColor": "Brown eyes",
+      "knowsLanguage": "Sotho language",
+      "type": "Person"
+    },
+    "total": 57,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Bohlokoa_Mothala",
+      "http://yago-knowledge.org/resource/Boitumelo_Lekau",
+      "http://yago-knowledge.org/resource/Bokang_Ntsane",
+      "http://yago-knowledge.org/resource/Domkwezana_Jeanett_Mokoatsela",
+      "http://yago-knowledge.org/resource/Elliot_Makhubo",
+      "http://yago-knowledge.org/resource/Kamohelo_Khabele",
+      "http://yago-knowledge.org/resource/Kananelo_Caroline_Phohlo",
+      "http://yago-knowledge.org/resource/Kananelo_Mabitle",
+      "http://yago-knowledge.org/resource/Kananelo_Molapo",
+      "http://yago-knowledge.org/resource/Kananelo_Phohlo"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/eyeColor> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Brown eyes\"@en .\n  ?person <http://schema.org/knowsLanguage> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Sotho language\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* ?v2 .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n}"
+  },
+  {
+    "name": "48_deathCause_gender_nationality",
+    "params": {
+      "deathCause": "Leukemia",
+      "gender": "Male (gender)",
+      "nationality": "Greece"
+    },
+    "total": 11,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Andreas_Kilingaridis",
+      "http://yago-knowledge.org/resource/Antonis_Pararas",
+      "http://yago-knowledge.org/resource/Aristeidis_Kollias",
+      "http://yago-knowledge.org/resource/Demetrios_Capetanakis",
+      "http://yago-knowledge.org/resource/Filippos_Petsalnikos",
+      "http://yago-knowledge.org/resource/Georgios_Tsolakoglou",
+      "http://yago-knowledge.org/resource/Konstantinos_Andriopoulos",
+      "http://yago-knowledge.org/resource/Nikos_Kachtitsis",
+      "http://yago-knowledge.org/resource/Nikos_Kazantzakis",
+      "http://yago-knowledge.org/resource/Pavlos_Kanaroglou"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/deathCause> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Leukemia\"@en .\n  ?person <http://schema.org/gender> ?v1 .\n  ?v1 <http://www.w3.org/2000/01/rdf-schema#label> \"Male (gender)\"@en .\n  ?person <http://schema.org/nationality> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Greece\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "49_beliefSystem_deathDate_nationality",
+    "params": {
+      "beliefSystem": "Islam",
+      "deathDate_from": "1825",
+      "deathDate_to": "1829",
+      "nationality": "Ottoman Empire"
+    },
+    "total": 16,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Abdullah_Shubbar",
+      "http://yago-knowledge.org/resource/Abidin_Bey",
+      "http://yago-knowledge.org/resource/Ahmed_B_Muhammed_Savi",
+      "http://yago-knowledge.org/resource/Arapzade_Mehmed_Arif_Efendi",
+      "http://yago-knowledge.org/resource/Dürrizade_Abdullah_Efendi",
+      "http://yago-knowledge.org/resource/Hacı_Salih_Pasha",
+      "http://yago-knowledge.org/resource/Keçecizade_İzzet_Molla",
+      "http://yago-knowledge.org/resource/Keçiboynuzu_İbrahim_Hilmi_Pasha",
+      "http://yago-knowledge.org/resource/Laz_Ömer_Efendi",
+      "http://yago-knowledge.org/resource/Mahmud_Celaleddin_Efendi"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/beliefSystem> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"Islam\"@en .\n  ?person <http://schema.org/deathDate> ?v1 .\n  FILTER(YEAR(?v1) >= 1825 && YEAR(?v1) <= 1829)\n  ?person <http://schema.org/nationality> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"Ottoman Empire\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  },
+  {
+    "name": "50_candidateIn_givenName_nationality",
+    "params": {
+      "candidateIn": "first round of the 2024 French legislative elections",
+      "givenName": "Agnès",
+      "nationality": "France"
+    },
+    "total": 13,
+    "first_ten": [
+      "http://yago-knowledge.org/resource/Agnes_Chauvin",
+      "http://yago-knowledge.org/resource/Agnès_Benkemoun",
+      "http://yago-knowledge.org/resource/Agnès_Dingival",
+      "http://yago-knowledge.org/resource/Agnès_Firmin-Le_Bodo",
+      "http://yago-knowledge.org/resource/Agnès_Hegoburu",
+      "http://yago-knowledge.org/resource/Agnès_Laffite",
+      "http://yago-knowledge.org/resource/Agnès_Le_Brun",
+      "http://yago-knowledge.org/resource/Agnès_Marion",
+      "http://yago-knowledge.org/resource/Agnès_Olinet",
+      "http://yago-knowledge.org/resource/Agnès_Pageard_Q127274871"
+    ],
+    "manual_query": "SELECT DISTINCT ?person WHERE {\n  ?person <http://yago-knowledge.org/resource/candidateIn> ?v0 .\n  ?v0 <http://www.w3.org/2000/01/rdf-schema#label> \"first round of the 2024 French legislative elections\"@en .\n  ?person <http://schema.org/givenName> \"Agnès\" .\n  ?person <http://schema.org/nationality> ?v2 .\n  ?v2 <http://www.w3.org/2000/01/rdf-schema#label> \"France\"@en .\n  ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t .\n  ?t <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://schema.org/Person> .\n}"
+  }
+]

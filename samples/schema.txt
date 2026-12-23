@@ -1,0 +1,96 @@
+@prefix wikibase: <http://wikiba.se/ontology#> .
+@prefix yago: <http://yago-knowledge.org/resource/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix schema: <http://schema.org/> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix data: <https://www.wikidata.org/wiki/Special:EntityData/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix s: <http://www.wikidata.org/entity/statement/> .
+@prefix ref: <http://www.wikidata.org/reference/> .
+@prefix v: <http://www.wikidata.org/value/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix wpq: <http://www.wikidata.org/prop/quant/> .
+@prefix wdtn: <http://www.wikidata.org/prop/direct-normalized/> .
+@prefix p: <http://www.wikidata.org/prop/> .
+@prefix ps: <http://www.wikidata.org/prop/statement/> .
+@prefix psv: <http://www.wikidata.org/prop/statement/value/> .
+@prefix psn: <http://www.wikidata.org/prop/statement/value-normalized/> .
+@prefix pq: <http://www.wikidata.org/prop/qualifier/> .
+@prefix pqv: <http://www.wikidata.org/prop/qualifier/value/> .
+@prefix pqn: <http://www.wikidata.org/prop/qualifier/value-normalized/> .
+@prefix pr: <http://www.wikidata.org/prop/reference/> .
+@prefix prv: <http://www.wikidata.org/prop/reference/value/> .
+@prefix prn: <http://www.wikidata.org/prop/reference/value-normalized/> .
+@prefix wdno: <http://www.wikidata.org/prop/novalue/> .
+@prefix ys: <http://yago-knowledge.org/schema#> .
+
+schema:CreativeWork a sh:NodeShape ;
+        rdfs:subClassOf schema:Thing ;
+        owl:disjointWith schema:Organization, schema:Event, schema:BioChemEntity, schema:Taxon, schema:Person ;
+        rdfs:label "Creative work"@en ;
+        ys:fromClass wd:Q87167, wd:Q17537576, wd:Q386724 ;
+        sh:property ys:numberOfEpisodes_property, ys:color_property, ys:manufacturer_property, ys:duration_property, ys:requiredMaxAge_property, ys:artDirector_property, ys:musicBy_property, ys:length_property, ys:hasCause_property, ys:width_property, ys:mass_property, ys:influencedBy_property, ys:creator_property, ys:gtin_property, ys:award_property, ys:editor_property, ys:height_property, ys:directorOfPhotography_property, ys:sponsor_property, ys:requiredMinAge_property, ys:illustrator_property, ys:location_property, ys:contentLocation_property, ys:isbn_property, ys:logo_property, ys:endDate_property, ys:publishedOn_property, ys:ownedBy_property, ys:publisher_property, ys:performer_property, ys:numberOfPages_property, ys:beliefSystem_property, ys:price_property, ys:inLanguage_property, ys:startDate_property, ys:slogan_property, ys:productionCompany_property, ys:material_property, ys:about_property, ys:locationCreated_property, ys:director_property ;
+        a rdfs:Class .
+
+schema:Person a sh:NodeShape ;
+        rdfs:subClassOf schema:Thing ;
+        owl:disjointWith schema:Event, schema:Organization, schema:Product, schema:Place, schema:CreativeWork, schema:Taxon, schema:BioChemEntity, schema:Intangible ;
+        rdfs:label "Person"@en ;
+        ys:fromClass wd:Q212238, wd:Q215627, wd:Q5 ;
+        sh:property ys:sportNumber_property, ys:deathPlace_property, ys:hasFather_property, ys:alumniOf_property, ys:gender_property, ys:birthDate_property, ys:nationality_property, ys:deathDate_property, ys:interestedIn_property, ys:birthPlace_property, ys:floruit_property, ys:hairColor_property, ys:notableWork_property, ys:mass_property, ys:hasMother_property, ys:influencedBy_property, ys:award_property, ys:eyeColor_property, ys:academicDegree_property, ys:height_property, ys:sponsor_property, ys:givenName_property, ys:instrument_property, ys:knowsLanguage_property, ys:worksFor_property, ys:location_property, ys:nativeLanguage_property, ys:fieldOfWork_property, ys:representedBy_property, ys:memberOf_property, ys:beliefSystem_property, ys:doctoralAdvisor_property, ys:candidateIn_property, ys:slogan_property, ys:playsIn_property, ys:familyName_property, ys:partner_property, ys:burialPlace_property, ys:medicalSpecialty_property, ys:studentOf_property, ys:spouse_property, ys:deathCause_property ;
+        a rdfs:Class .
+
+schema:Organization a sh:NodeShape ;
+        rdfs:subClassOf schema:Thing ;
+        owl:disjointWith schema:Event, schema:Product, schema:CreativeWork, schema:Taxon, schema:BioChemEntity, schema:Intangible, schema:Person ;
+        rdfs:label "Organization"@en ;
+        ys:fromClass wd:Q895526, wd:Q43229, wd:Q155076, wd:Q167037 ;
+        sh:property ys:officialLanguage_property, ys:requiredMaxAge_property, ys:artDirector_property, ys:interestedIn_property, ys:floruit_property, ys:notableWork_property, ys:influencedBy_property, ys:numberOfEmployees_property, ys:creator_property, ys:award_property, ys:leiCode_property, ys:sponsor_property, ys:requiredMinAge_property, ys:address_property, ys:location_property, ys:logo_property, ys:endDate_property, ys:ownedBy_property, ys:fieldOfWork_property, ys:leader_property, ys:currency_property, ys:representedBy_property, ys:memberOf_property, ys:beliefSystem_property, ys:geo_property, ys:startDate_property, ys:slogan_property, ys:playsIn_property, ys:postalCode_property, ys:about_property, ys:duns_property, ys:locationCreated_property, ys:medicalSpecialty_property ;
+        a rdfs:Class .
+
+schema:Event a sh:NodeShape ;
+        rdfs:subClassOf schema:Thing ;
+        owl:disjointWith schema:Organization, schema:Product, schema:Place, schema:CreativeWork, schema:Taxon, schema:BioChemEntity, schema:Intangible, schema:Person ;
+        rdfs:label "Event"@en ;
+        ys:fromClass wd:Q2334719, wd:Q11514315, wd:Q1656682, wd:Q1689296, wd:Q115431196 ;
+        sh:property ys:deathNumber_property, ys:participant_property, ys:officialLanguage_property, ys:requiredMaxAge_property, ys:artDirector_property, ys:hasCause_property, ys:influencedBy_property, ys:creator_property, ys:maximumAttendeeCapacity_property, ys:sponsor_property, ys:requiredMinAge_property, ys:address_property, ys:location_property, ys:logo_property, ys:endDate_property, ys:publishedOn_property, ys:ownedBy_property, ys:performer_property, ys:winner_property, ys:leader_property, ys:representedBy_property, ys:beliefSystem_property, ys:organizer_property, ys:inLanguage_property, ys:startDate_property, ys:slogan_property, ys:about_property, ys:locationCreated_property ;
+        a rdfs:Class .
+
+schema:Taxon a sh:NodeShape ;
+        rdfs:subClassOf schema:Thing ;
+        owl:disjointWith schema:Event, schema:Organization, schema:Product, schema:Place, schema:CreativeWork, schema:BioChemEntity, schema:Intangible, schema:Person ;
+        rdfs:label "Taxon"@en ;
+        ys:fromClass wd:Q16521 ;
+        sh:property ys:color_property, ys:eggIncubationPeriod_property, ys:dielCycle_property, ys:location_property, ys:length_property, ys:height_property, ys:width_property, ys:mass_property, ys:parentTaxon_property, ys:lifeExpectancy_property, ys:afflicts_property, ys:consumes_property ;
+        a rdfs:Class .
+
+schema:BioChemEntity a sh:NodeShape ;
+        rdfs:subClassOf schema:Thing ;
+        owl:disjointWith schema:Event, schema:Organization, schema:Place, schema:CreativeWork, schema:Taxon, schema:Intangible, schema:Person ;
+        rdfs:label "Biological or chemical entity"@en ;
+        ys:fromClass wd:Q10683158, wd:Q55568967, wd:Q43460564 ;
+        sh:property ys:interacts_property, ys:color_property, ys:chemicalStructure_property, ys:mass_property ;
+        a rdfs:Class .
+
+schema:Thing a sh:NodeShape ;
+        rdfs:label "Thing"@en ;
+        sh:property ys:namedAfter_property, ys:url_property, ys:follows_property, ys:image_property, ys:siteLinks_property, ys:sameAs_property, ys:comment_property, ys:alternateName_property, ys:appearsIn_property, ys:partOf_property, ys:type_property, ys:label_property ;
+        a rdfs:Class .
+
+schema:Place a sh:NodeShape ;
+        rdfs:subClassOf schema:Thing ;
+        owl:disjointWith schema:Event, schema:BioChemEntity, schema:Taxon, schema:Intangible, schema:Person ;
+        rdfs:label "Place"@en ;
+        ys:fromClass wd:Q82794 ;
+        sh:property ys:creator_property, ys:location_property, ys:area_property, ys:lowestPoint_property, ys:startDate_property, ys:neighbor_property, ys:endDate_property, ys:elevation_property, ys:height_property, ys:width_property, ys:mass_property, ys:length_property, ys:highestPoint_property, ys:material_property, ys:geo_property ;
+        a rdfs:Class .
+

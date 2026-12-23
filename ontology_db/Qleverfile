@@ -1,0 +1,24 @@
+# Qleverfile for YAGO 4.6
+
+[data]
+NAME         = yago-4.6
+GET_DATA_CMD = curl --location --continue-at - --remote-name-all https://yago-knowledge.org/data/yago4.6/yago-4.6-facts.zip https://yago-knowledge.org/data/yago4.6/yago-4.6-beyond-wikipedia.zip https://yago-knowledge.org/data/yago4.6/yago-4.6-taxonomy.zip https://yago-knowledge.org/data/yago4.6/yago-4.6-schema.zip
+DESCRIPTION  = "Full dump from https://yago-knowledge.org/data/yago-4.6, version 03.08.2026"
+
+[index]
+INPUT_FILES     = yago-4.6-*.zip
+CAT_INPUT_FILES = for f in ${INPUT_FILES}; do unzip -p "$$f"; done
+SETTINGS_JSON   = { "languages-internal": ["en"], "locale": { "language": "en", "country": "US", "ignore-punctuation": true }, "ascii-prefixes-only": false, "num-triples-per-batch": 5000000 }
+STXXL_MEMORY    = 10G
+FORMAT          = ttl
+
+[server]
+PORT               = 9004
+ACCESS_TOKEN       = ${data:NAME}
+MEMORY_FOR_QUERIES = 30G
+
+[runtime]
+SYSTEM = native
+
+[ui]
+UI_CONFIG = yago-4

@@ -1,0 +1,8 @@
+/assistant_db/
+/ontology_db/*
+!/ontology_db/Qleverfile
+/tmp/
+CLAUDE.md
+wikienv/
+*.csv
+/context_markdowns/

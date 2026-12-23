@@ -1,0 +1,12 @@
+{{define "content"}}<p>hello world</p>
+<button class="api" data-url="/api/triples">QLever triples</button>
+<button class="api" data-url="/api/navigation">SQLite navigation</button>
+
+<script src="/static/jquery-3.7.1.min.js"></script>
+<script>
+  $(".api").on("click", function () {
+    $.getJSON($(this).data("url"))
+      .done(data => console.log(data))
+      .fail(xhr => console.error(xhr.status, xhr.responseText));
+  });
+</script>{{end}}
