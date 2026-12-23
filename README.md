@@ -119,7 +119,6 @@ Details are in [`exploratory_scripts/README.md`](exploratory_scripts/README.md).
 
 | Document | Content |
 |---|---|
-| [`CLAUDE.md`](CLAUDE.md) | Rules for Claude Code (not in Git) |
 | [`DB_knowledge.md`](DB_knowledge.md) | Findings about the graph, hierarchy and query speed |
 | [`project_directions.md`](project_directions.md) | Project directions |
 | [`context_markdowns/How2Query.md`](context_markdowns/How2Query.md) | Querying QLever with curl and Python |
