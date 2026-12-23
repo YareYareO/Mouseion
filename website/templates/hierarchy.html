@@ -1,0 +1,7 @@
+{{define "content"}}<style>
+  li { list-style: none; }
+  {{- if .Lazy}}
+  li { content-visibility: auto; contain-intrinsic-size: auto 1.5em; }
+  {{- end}}
+</style>
+{{.Tree}}{{end}}

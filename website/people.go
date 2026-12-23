@@ -176,5 +176,42 @@ func (s *server) people(w http.ResponseWriter, r *http.Request) {
 	for _, b := range result.Results.Bindings {
 		people = append(people, b.Person.Value)
 	}
-	writeJSON(w, http.StatusOK, map[string]any{"people": people, "query": query})
+	comments, ok := s.englishComments(w, r, people)
+	if !ok {
+		return
+	}
+	writeJSON(w, http.StatusOK, map[string]any{"people": people, "comments": comments, "query": query})
+}
+
+func (s *server) englishComments(w http.ResponseWriter, r *http.Request, people []string) (map[string]string, bool) {
+	comments := make(map[string]string, len(people))
+	if len(people) == 0 {
+		return comments, true
+	}
+	query := prefixHeader() + "SELECT ?person ?comment WHERE { VALUES ?person { <" + strings.Join(people, "> <") +
+		"> } ?person rdfs:comment ?comment . FILTER(LANG(?comment) = \"en\") }"
+
+	resp, ok := s.queryQLever(w, r, query)
+	if !ok {
+		return nil, false
+	}
+	defer resp.Body.Close()
+
+	var result struct {
+		Results struct {
+			Bindings []struct {
+				Person, Comment struct {
+					Value string `json:"value"`
+				}
+			} `json:"bindings"`
+		} `json:"results"`
+	}
+	if err := json.NewDecoder(resp.Body).Decode(&result); err != nil {
+		writeError(w, http.StatusBadGateway, "invalid qlever response", err)
+		return nil, false
+	}
+	for _, b := range result.Results.Bindings {
+		comments[b.Person.Value] = b.Comment.Value
+	}
+	return comments, true
 }

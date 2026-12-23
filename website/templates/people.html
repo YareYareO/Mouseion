@@ -18,6 +18,8 @@
 
 <script src="/static/jquery-3.7.1.min.js"></script>
 <script>
+  const cleanIRI = iri => iri.slice(iri.lastIndexOf("/") + 1).replace(/_/g, " ");
+
   $(".suggest").each(function () {
     const input = $(this);
     const list = $("#" + input.attr("list"));
@@ -28,8 +30,8 @@
       if (request) {
         request.abort();
       }
-      const q = input.val().trim();
-      if (q.length < 2) {
+      const q = input.val().trimStart();
+      if (q.trim().length < 2) {
         list.empty();
         return;
       }
@@ -67,7 +69,11 @@
       .done(data => {
         console.log(data);
         $("#status").text(data.people.length + " results");
-        data.people.forEach(person => $("<li>").text(person).appendTo("#results"));
+        data.people.forEach(person => {
+          const button = $("<button>", { type: "button" }).text("open").on("click", () => window.open("/entity?" + $.param({ iri: person }), "_blank"));
+          const comment = data.comments[person];
+          $("<li>").text(cleanIRI(person) + (comment ? ": " + comment : "") + " ").append(button).appendTo("#results");
+        });
       })
       .fail(xhr => $("#status").text(xhr.responseJSON ? xhr.responseJSON.error : "request failed"));
   });

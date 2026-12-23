@@ -1,0 +1,13 @@
+{{define "term"}}{{if .IsEntity}}<a href="/entity?iri={{.Value}}" target="_blank">{{.String}}</a>{{else}}{{.String}}{{end}}{{end}}
+{{define "content"}}<p><strong>{{.Name}}</strong></p>
+{{range .Sections}}
+<h2>{{.Title}} ({{len .Triples}}{{if .Truncated}}+{{end}})</h2>
+{{if .Truncated}}<p>Only the first {{$.Limit}} triples are shown.</p>{{end}}
+{{$section := .}}
+<table>
+  <tr>{{if .Subject}}<th>subject</th>{{end}}<th>predicate</th>{{if .Object}}<th>object</th>{{end}}</tr>
+  {{range .Triples}}
+  <tr>{{if $section.Subject}}<td>{{template "term" .S}}</td>{{end}}<td>{{.P}}</td>{{if $section.Object}}<td>{{with .WebAddress}}<a href="{{.}}" target="_blank" rel="noopener noreferrer">{{.}}</a>{{else}}{{template "term" .O}}{{end}}</td>{{end}}</tr>
+  {{end}}
+</table>
+{{end}}{{end}}

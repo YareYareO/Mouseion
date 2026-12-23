@@ -28,7 +28,7 @@ func (s *server) suggest(w http.ResponseWriter, r *http.Request) {
 	}
 
 	suggestions := make([]string, 0, suggestLimit)
-	prefix := strings.TrimSpace(r.URL.Query().Get("q"))
+	prefix := strings.TrimLeft(r.URL.Query().Get("q"), " ")
 	if utf8.RuneCountInString(prefix) < suggestMinLength {
 		writeJSON(w, http.StatusOK, suggestions)
 		return
