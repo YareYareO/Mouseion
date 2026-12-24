@@ -50,6 +50,14 @@ var predicatePrefixes = map[string]string{
 	"representedBy":   "yago",
 	"studentOf":       "yago",
 	"sportNumber":     "yago",
+	"location":        "schema",
+	"organizer":       "schema",
+	"startDate":       "schema",
+	"endDate":         "schema",
+	"follows":         "yago",
+	"partOf":          "yago",
+	"participant":     "yago",
+	"winner":          "yago",
 }
 
 func prefixed(predicate string) string {

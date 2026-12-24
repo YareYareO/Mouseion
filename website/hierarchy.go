@@ -6,6 +6,7 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"fmt"
 	"html"
 	"html/template"
 	"log"
@@ -20,14 +21,12 @@ import (
 	"unicode/utf8"
 )
 
-const personClass = "http://schema.org/Person"
-
 const hierarchyQuery = `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX schema: <http://schema.org/>
 SELECT ?child ?parent WHERE {
-  ?child rdfs:subClassOf* schema:Person .
+  ?child rdfs:subClassOf* %[1]s .
   ?child rdfs:subClassOf ?parent .
-  ?parent rdfs:subClassOf* schema:Person .
+  ?parent rdfs:subClassOf* %[1]s .
 }`
 
 type classInfo struct {
@@ -40,27 +39,34 @@ type edge struct {
 	child, parent string
 }
 
-type hierarchyPage struct {
-	title     string
-	minAmount int64
-	mu        sync.Mutex
-	plain     []byte
-	zipped    []byte
-	built     time.Time
+func classIRI(prefixedName string) string {
+	prefix, name, _ := strings.Cut(prefixedName, ":")
+	return prefixes[prefix] + name
 }
 
-func contractHierarchy(classes map[string]classInfo, edges []edge, minAmount int64) []edge {
+type hierarchyPage struct {
+	title      string
+	kind       pageKind
+	categories categorySet
+	minAmount  int64
+	mu         sync.Mutex
+	plain      []byte
+	zipped     []byte
+	built      time.Time
+}
+
+func contractHierarchy(classes map[string]classInfo, edges []edge, minAmount int64, root string) []edge {
 	parents := make(map[string][]string)
 	for _, e := range edges {
 		parents[e.child] = append(parents[e.child], e.parent)
 	}
 	shown := func(iri string) bool {
-		return iri == personClass || classes[iri].amount > minAmount
+		return iri == root || classes[iri].amount > minAmount
 	}
 
 	var contracted []edge
 	for child := range classes {
-		if child == personClass || !shown(child) {
+		if child == root || !shown(child) {
 			continue
 		}
 		seen := map[string]bool{child: true}
@@ -96,7 +102,7 @@ func capitalize(name string) string {
 	return string(unicode.ToUpper(first)) + name[size:]
 }
 
-func renderHierarchy(classes map[string]classInfo, edges []edge) template.HTML {
+func renderHierarchy(classes map[string]classInfo, edges []edge, root string, categories categorySet) template.HTML {
 	children := make(map[string][]string)
 	for _, e := range edges {
 		if e.child != e.parent {
@@ -115,8 +121,8 @@ func renderHierarchy(classes map[string]classInfo, edges []edge) template.HTML {
 		})
 	}
 
-	owner := map[string]string{personClass: ""}
-	queue := []string{personClass}
+	owner := map[string]string{root: ""}
+	queue := []string{root}
 	for i := 0; i < len(queue); i++ {
 		for _, child := range children[queue[i]] {
 			if _, seen := owner[child]; !seen {
@@ -150,17 +156,17 @@ func renderHierarchy(classes map[string]classInfo, edges []edge) template.HTML {
 		out.WriteString("</li>\n")
 	}
 	groups := make(map[string][]string)
-	for _, child := range children[personClass] {
-		name := category(className(child, classes))
+	for _, child := range children[root] {
+		name := categories.category(className(child, classes))
 		groups[name] = append(groups[name], child)
 	}
 
-	out.WriteString("<p><strong>" + html.EscapeString(className(personClass, classes)))
-	if info := classes[personClass]; info.listed {
+	out.WriteString("<p><strong>" + html.EscapeString(className(root, classes)))
+	if info := classes[root]; info.listed {
 		out.WriteString(" (" + strconv.FormatInt(info.amount, 10) + ")")
 	}
 	out.WriteString("</strong></p>\n<ul>\n")
-	for _, group := range categoryOrder {
+	for _, group := range categories.order {
 		list := groups[group]
 		if len(list) == 0 {
 			continue
@@ -170,7 +176,7 @@ func renderHierarchy(classes map[string]classInfo, edges []edge) template.HTML {
 		})
 		out.WriteString("<li><details><summary>" + html.EscapeString(group) + "</summary><ul>\n")
 		for _, child := range list {
-			write(child, personClass)
+			write(child, root)
 		}
 		out.WriteString("</ul></details></li>\n")
 	}
@@ -178,8 +184,8 @@ func renderHierarchy(classes map[string]classInfo, edges []edge) template.HTML {
 	return template.HTML(out.String())
 }
 
-func (s *server) personTypes(ctx context.Context) (map[string]classInfo, error) {
-	rows, err := s.db.QueryContext(ctx, `SELECT value, COALESCE(label, ''), amount FROM "type" WHERE is_person = 1`)
+func (s *server) classTypes(ctx context.Context, flag string) (map[string]classInfo, error) {
+	rows, err := s.db.QueryContext(ctx, `SELECT value, COALESCE(label, ''), amount FROM "type" WHERE `+flag+` = 1`)
 	if err != nil {
 		return nil, err
 	}
@@ -197,8 +203,8 @@ func (s *server) personTypes(ctx context.Context) (map[string]classInfo, error) 
 	return classes, rows.Err()
 }
 
-func (s *server) subclassEdges(ctx context.Context) ([]edge, error) {
-	form := url.Values{"query": {hierarchyQuery}}
+func (s *server) subclassEdges(ctx context.Context, root string) ([]edge, error) {
+	form := url.Values{"query": {fmt.Sprintf(hierarchyQuery, root)}}
 	req, err := http.NewRequestWithContext(ctx, http.MethodPost, s.qleverURL, strings.NewReader(form.Encode()))
 	if err != nil {
 		return nil, err
@@ -241,16 +247,17 @@ func (s *server) buildHierarchy(ctx context.Context, page *hierarchyPage) error 
 		return nil
 	}
 
-	classes, err := s.personTypes(ctx)
+	classes, err := s.classTypes(ctx, page.kind.flag)
 	if err != nil {
 		return err
 	}
-	edges, err := s.subclassEdges(ctx)
+	edges, err := s.subclassEdges(ctx, page.kind.root)
 	if err != nil {
 		return err
 	}
+	root := classIRI(page.kind.root)
 	if page.minAmount > 0 {
-		edges = contractHierarchy(classes, edges, page.minAmount)
+		edges = contractHierarchy(classes, edges, page.minAmount, root)
 	}
 
 	tmpl, err := template.ParseFS(templateFS, "templates/layout.html", "templates/hierarchy.html")
@@ -258,7 +265,7 @@ func (s *server) buildHierarchy(ctx context.Context, page *hierarchyPage) error 
 		return err
 	}
 	var plain, zipped bytes.Buffer
-	data := map[string]any{"Title": page.title, "Tree": renderHierarchy(classes, edges), "Lazy": page.minAmount == 0}
+	data := map[string]any{"Title": page.title, "Tree": renderHierarchy(classes, edges, root, page.categories), "Lazy": page.minAmount == 0}
 	if err := tmpl.ExecuteTemplate(&plain, "layout", data); err != nil {
 		return err
 	}
@@ -273,7 +280,7 @@ func (s *server) buildHierarchy(ctx context.Context, page *hierarchyPage) error 
 	return nil
 }
 
-func (s *server) personHierarchy(page *hierarchyPage) http.HandlerFunc {
+func (s *server) hierarchy(page *hierarchyPage) http.HandlerFunc {
 	go func() {
 		if err := s.buildHierarchy(context.Background(), page); err != nil {
 			log.Printf("build %s: %v", page.title, err)

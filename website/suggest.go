@@ -12,16 +12,10 @@ const (
 	suggestLimit     = 10
 )
 
-func personFilter(name string) string {
-	if name == "type" {
-		return " AND is_person = 1"
-	}
-	return ""
-}
-
 func (s *server) suggest(w http.ResponseWriter, r *http.Request) {
 	name := r.URL.Query().Get("field")
-	known := slices.ContainsFunc(personFields, func(f field) bool { return f.Name == name && !f.Range })
+	kind := kindOf(r)
+	known := slices.ContainsFunc(kind.fields, func(f field) bool { return f.Name == name && !f.Range })
 	if !known {
 		writeJSON(w, http.StatusBadRequest, map[string]string{"error": "unknown field"})
 		return
@@ -38,9 +32,9 @@ func (s *server) suggest(w http.ResponseWriter, r *http.Request) {
 	if isTextField(name) {
 		column = "value"
 	}
-	query := `SELECT DISTINCT ` + column + ` FROM "` + name + `"` +
-		` WHERE ` + column + ` COLLATE NOCASE >= ? AND ` + column + ` COLLATE NOCASE < ?` + personFilter(name) +
-		` LIMIT ?`
+	query := `SELECT ` + column + ` FROM "` + name + `"` +
+		` WHERE ` + column + ` COLLATE NOCASE >= ? AND ` + column + ` COLLATE NOCASE < ?` + kind.typeFilter(name) +
+		` GROUP BY ` + column + ` ORDER BY SUM(amount) DESC LIMIT ?`
 
 	rows, err := s.db.QueryContext(r.Context(), query, prefix, prefix+string(utf8.MaxRune), suggestLimit)
 	if err != nil {

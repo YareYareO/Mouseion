@@ -19,12 +19,13 @@ var errNoValue = errors.New("no usable value found")
 
 func (s *server) random(w http.ResponseWriter, r *http.Request) {
 	name := r.URL.Query().Get("field")
-	index := slices.IndexFunc(personFields, func(f field) bool { return f.Name == name })
+	kind := kindOf(r)
+	index := slices.IndexFunc(kind.fields, func(f field) bool { return f.Name == name })
 	if index < 0 {
 		writeJSON(w, http.StatusBadRequest, map[string]string{"error": "unknown field"})
 		return
 	}
-	f := personFields[index]
+	f := kind.fields[index]
 
 	for range randomAttempts {
 		if f.Range {
@@ -76,7 +77,7 @@ func (s *server) randomValue(w http.ResponseWriter, r *http.Request, name string
 		return "", false
 	}
 	var value sql.NullString
-	err := s.db.QueryRowContext(r.Context(), `SELECT `+column+` FROM "`+name+`" WHERE id >= ?`+filter+personFilter(name)+` ORDER BY id LIMIT 1`, rand.Int64N(maxID)+1).Scan(&value)
+	err := s.db.QueryRowContext(r.Context(), `SELECT `+column+` FROM "`+name+`" WHERE id >= ?`+filter+kindOf(r).typeFilter(name)+` ORDER BY id LIMIT 1`, rand.Int64N(maxID)+1).Scan(&value)
 	if err != nil && !errors.Is(err, sql.ErrNoRows) {
 		writeError(w, http.StatusInternalServerError, "sqlite read failed", err)
 		return "", false

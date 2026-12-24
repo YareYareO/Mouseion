@@ -9,7 +9,7 @@ import requests
 
 ENDPOINT = "http://localhost:9004"
 BATCH_SIZE = 50000
-DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assistant_db", "yago4_6_values.db")
+DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assistant_db", "assistant.db")
 
 PREFIXES = {
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",

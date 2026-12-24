@@ -25,11 +25,11 @@ type server struct {
 	client    *http.Client
 }
 
-func page(title, file string, fields []field) http.HandlerFunc {
+func page(title, file string, form any) http.HandlerFunc {
 	tmpl := template.Must(template.ParseFS(templateFS, "templates/layout.html", "templates/"+file))
 	return func(w http.ResponseWriter, r *http.Request) {
 		var buf bytes.Buffer
-		if err := tmpl.ExecuteTemplate(&buf, "layout", map[string]any{"Title": title, "Fields": fields}); err != nil {
+		if err := tmpl.ExecuteTemplate(&buf, "layout", map[string]any{"Title": title, "Form": form}); err != nil {
 			log.Printf("render %s: %v", file, err)
 			http.Error(w, "internal server error", http.StatusInternalServerError)
 			return
@@ -41,7 +41,7 @@ func page(title, file string, fields []field) http.HandlerFunc {
 
 func main() {
 	addr := flag.String("addr", "localhost:8080", "listen address")
-	dbPath := flag.String("db", "../assistant_db/yago4_6_values.db", "path to the SQLite database")
+	dbPath := flag.String("db", "../assistant_db/assistant.db", "path to the SQLite database")
 	qleverURL := flag.String("qlever", "http://localhost:9004", "QLever endpoint")
 	flag.Parse()
 
@@ -62,16 +62,21 @@ func main() {
 
 	mux := http.NewServeMux()
 	mux.HandleFunc("GET /{$}", page("Home", "home.html", nil))
-	mux.HandleFunc("GET /people", page("People", "people.html", personFields))
-	mux.HandleFunc("GET /person-hierarchy", s.personHierarchy(&hierarchyPage{title: "Person Hierarchy", minAmount: 100}))
-	mux.HandleFunc("GET /person-hierarchy-full", s.personHierarchy(&hierarchyPage{title: "Person Hierarchy Full"}))
+	mux.HandleFunc("GET /people", page("People", "search.html", peopleForm))
+	mux.HandleFunc("GET /events", page("Event", "search.html", eventForm))
+	mux.HandleFunc("GET /person-hierarchy", s.hierarchy(&hierarchyPage{title: "Person Hierarchy", kind: peopleKind, categories: peopleCategories, minAmount: 100}))
+	mux.HandleFunc("GET /person-hierarchy-full", s.hierarchy(&hierarchyPage{title: "Person Hierarchy Full", kind: peopleKind, categories: peopleCategories}))
+	mux.HandleFunc("GET /event-hierarchy", s.hierarchy(&hierarchyPage{title: "Event Hierarchy", kind: eventKind, categories: eventCategories, minAmount: 100}))
+	mux.HandleFunc("GET /event-hierarchy-full", s.hierarchy(&hierarchyPage{title: "Event Hierarchy Full", kind: eventKind, categories: eventCategories}))
 	mux.HandleFunc("GET /entity", s.entity())
 	mux.Handle("GET /static/", http.FileServerFS(staticFS))
 	mux.HandleFunc("GET /api/triples", s.triples)
 	mux.HandleFunc("GET /api/navigation", s.navigation)
 	mux.HandleFunc("GET /api/people", s.people)
+	mux.HandleFunc("GET /api/events", s.events)
 	mux.HandleFunc("GET /api/random", s.random)
 	mux.HandleFunc("GET /api/suggest", s.suggest)
+	mux.HandleFunc("GET /api/range", s.labelRange)
 
 	srv := &http.Server{
 		Addr:              *addr,

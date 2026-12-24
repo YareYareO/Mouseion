@@ -1,0 +1,135 @@
+{{define "field"}}<p>
+    {{if .Range}}
+    <label>{{.Name}} from year <input type="text" name="{{.Name}}_from" size="6"></label>
+    <label>to year <input type="text" name="{{.Name}}_to" size="6"></label>
+    {{else}}
+    <label>{{.Name}} <input type="text" name="{{.Name}}" size="30" class="suggest" list="list-{{.Name}}" autocomplete="off"></label>
+    <datalist id="list-{{.Name}}"></datalist>
+    {{end}}
+    <button type="button" class="random" data-field="{{.Name}}">randomize</button>
+    {{if .Slider}}
+    <span class="range" data-field="{{.Name}}">
+      <label>from: rarest <input type="range" class="range-from" min="0" max="100" value="100"> most common <output>100%</output></label>
+      <button type="button" class="range-load">get options</button>
+      <select class="range-options" aria-label="{{.Name}} options"><option value="">no options loaded</option></select>
+    </span>
+    {{end}}
+  </p>{{end}}
+{{define "content"}}<form id="search" data-kind="{{.Form.Kind}}" data-default-type="{{.Form.DefaultType}}">
+  {{range .Form.Open}}
+  <fieldset>
+    <legend>{{.Title}}</legend>
+    {{range .Fields}}{{template "field" .}}{{end}}
+  </fieldset>
+  {{end}}
+  {{if .Form.Collapsed}}
+  <details>
+  <summary>More filters</summary>
+  {{range .Form.Collapsed}}
+  <details>
+    <summary>{{.Title}}</summary>
+    {{range .Fields}}{{template "field" .}}{{end}}
+  </details>
+  {{end}}
+  </details>
+  {{end}}
+  <label>sort by
+    <select name="sort">
+      <option value="alphabetical">Alphabetical</option>
+      <option value="importance">Importance</option>
+    </select>
+  </label>
+  <button type="submit">Search</button>
+</form>
+<p id="status"></p>
+<ul id="results"></ul>
+
+<script src="/static/jquery-3.7.1.min.js"></script>
+<script>
+  const cleanIRI = iri => iri.slice(iri.lastIndexOf("/") + 1).replace(/_/g, " ");
+
+  const kind = $("#search").data("kind");
+
+  $(".suggest").each(function () {
+    const input = $(this);
+    const list = $("#" + input.attr("list"));
+    let timer;
+    let request;
+    input.on("input", function () {
+      clearTimeout(timer);
+      if (request) {
+        request.abort();
+      }
+      const q = input.val().trimStart();
+      if (q.trim().length < 2) {
+        list.empty();
+        return;
+      }
+      timer = setTimeout(function () {
+        request = $.getJSON("/api/suggest", { kind: kind, field: input.attr("name"), q: q })
+          .done(suggestions => {
+            list.empty();
+            suggestions.forEach(suggestion => $("<option>").val(suggestion).appendTo(list));
+          });
+      }, 200);
+    });
+  });
+
+  $(".random").on("click", function () {
+    const field = $(this).data("field");
+    const inputs = $(this).closest("p").find("input[type=text]");
+    $.getJSON("/api/random", { kind: kind, field: field })
+      .done(data => {
+        if ("value" in data) {
+          inputs.val(data.value);
+        } else {
+          inputs.eq(0).val(data.from);
+          inputs.eq(1).val(data.to);
+        }
+      })
+      .fail(xhr => $("#status").text(xhr.responseJSON ? xhr.responseJSON.error : "request failed"));
+  });
+
+  $(".range-from").on("input", function () {
+    $(this).next("output").text(this.value + "%");
+  });
+
+  $(".range-load").on("click", function () {
+    const range = $(this).closest(".range");
+    const select = range.find(".range-options");
+    const params = { kind: kind, field: range.data("field"), from: range.find(".range-from").val() };
+    $.getJSON("/api/range", params)
+      .done(labels => {
+        select.empty().append($("<option>").val("").text(labels.length + " options, choose one"));
+        labels.forEach(label => $("<option>").val(label).text(label).appendTo(select));
+      })
+      .fail(xhr => $("#status").text(xhr.responseJSON ? xhr.responseJSON.error : "request failed"));
+  });
+
+  $(".range-options").on("change", function () {
+    if (this.value !== "") {
+      $(this).closest("p").find("input[type=text]").val(this.value);
+    }
+  });
+
+  $("#search").on("submit", function (event) {
+    event.preventDefault();
+    const inputs = $(this).serializeArray().filter(input => input.value.trim() !== "");
+    if (!inputs.some(input => input.name === "type")) {
+      inputs.push({ name: "type", value: $(this).data("default-type") });
+    }
+    $("#results").empty();
+    $("#status").text("searching...");
+    $.getJSON("/api/" + kind, $.param(inputs))
+      .done(data => {
+        console.log(data);
+        $("#status").text(data[kind].length + " results");
+        data[kind].forEach(entity => {
+          const button = $("<button>", { type: "button" }).text("open").on("click", () => window.open("/entity?" + $.param({ iri: entity }), "_blank"));
+          const comment = data.comments[entity];
+          $("<li>").text(cleanIRI(entity) + (comment ? ": " + comment : "") + " ").append(button).appendTo("#results");
+        });
+      })
+      .fail(xhr => $("#status").text(xhr.responseJSON ? xhr.responseJSON.error : "request failed"));
+  });
+</script>{{end}}

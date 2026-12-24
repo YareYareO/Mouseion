@@ -9,11 +9,12 @@ import (
 	"strings"
 )
 
-const peopleLimit = 100
+const peopleLimit = 20
 
 type field struct {
-	Name  string
-	Range bool
+	Name   string
+	Range  bool
+	Slider bool
 }
 
 var personFields = buildPersonFields()
@@ -37,11 +38,11 @@ func buildPersonFields() []field {
 }
 
 func isRangeField(name string) bool {
-	return name == "birthDate" || name == "deathDate" || name == "floruit"
+	return name == "birthDate" || name == "deathDate" || name == "floruit" || name == "startDate" || name == "endDate"
 }
 
 func isPlaceField(name string) bool {
-	return name == "birthPlace" || name == "deathPlace" || name == "burialPlace"
+	return name == "birthPlace" || name == "deathPlace" || name == "burialPlace" || name == "location"
 }
 
 func isTextField(name string) bool {
@@ -52,7 +53,7 @@ func literal(value string) string {
 	return `"` + strings.NewReplacer(`\`, `\\`, `"`, `\"`, "\n", `\n`, "\r", `\r`).Replace(value) + `"`
 }
 
-func yearRange(values map[string][]string, f field, v string) (string, int, error) {
+func yearRange(values map[string][]string, subject string, f field, v string) (string, int, error) {
 	var conditions []string
 	var years []int
 	known := 0
@@ -82,17 +83,30 @@ func yearRange(values map[string][]string, f field, v string) (string, int, erro
 	if len(years) == 2 && years[0] > years[1] {
 		return "", 0, errors.New(f.Name + " start year is after end year")
 	}
-	return "  ?person " + prefixed(f.Name) + " " + v + " .\n  FILTER(" + strings.Join(conditions, " && ") + ")\n", known, nil
+	return "  " + subject + " " + prefixed(f.Name) + " " + v + " .\n  FILTER(" + strings.Join(conditions, " && ") + ")\n", known, nil
 }
 
 func buildPeopleQuery(values map[string][]string) (string, error) {
+	return buildSearchQuery(peopleKind, values)
+}
+
+func buildSearchQuery(kind pageKind, values map[string][]string) (string, error) {
+	subject := kind.variable
 	var where strings.Builder
 	known := 0
 	typed := false
 	placed := false
-	for i, f := range personFields {
+	order := ""
+	if inputs, ok := values["sort"]; ok {
+		known++
+		order = inputs[0]
+		if order != "" && order != "alphabetical" && order != "importance" {
+			return "", errors.New("sort must be alphabetical or importance")
+		}
+	}
+	for i, f := range kind.fields {
 		if f.Range {
-			clause, count, err := yearRange(values, f, "?v"+strconv.Itoa(i))
+			clause, count, err := yearRange(values, subject, f, "?v"+strconv.Itoa(i))
 			if err != nil {
 				return "", err
 			}
@@ -111,13 +125,13 @@ func buildPeopleQuery(values map[string][]string) (string, error) {
 				continue
 			}
 			if isTextField(f.Name) {
-				where.WriteString("  ?person " + prefixed(f.Name) + " " + literal(value) + " .\n")
+				where.WriteString("  " + subject + " " + prefixed(f.Name) + " " + literal(value) + " .\n")
 				continue
 			}
 			v := "?v" + strconv.Itoa(i) + "_" + strconv.Itoa(j)
 			if f.Name == "type" {
 				t := "?t" + strconv.Itoa(j)
-				where.WriteString("  " + v + " rdfs:label " + literal(value) + "@en .\n  " + v + " rdfs:subClassOf* schema:Person .\n  " + t + " rdfs:subClassOf* " + v + " .\n  ?person rdf:type " + t + " .\n")
+				where.WriteString("  " + v + " rdfs:label " + literal(value) + "@en .\n  " + v + " rdfs:subClassOf* " + kind.root + " .\n  " + t + " rdfs:subClassOf* " + v + " .\n  " + subject + " rdf:type " + t + " .\n")
 				typed = true
 				continue
 			}
@@ -126,7 +140,7 @@ func buildPeopleQuery(values map[string][]string) (string, error) {
 				path += "/yago:is_inside"
 				placed = true
 			}
-			where.WriteString("  " + v + " rdfs:label " + literal(value) + "@en .\n  ?person " + path + " " + v + " .\n")
+			where.WriteString("  " + v + " rdfs:label " + literal(value) + "@en .\n  " + subject + " " + path + " " + v + " .\n")
 		}
 	}
 	if known != len(values) {
@@ -138,15 +152,28 @@ func buildPeopleQuery(values map[string][]string) (string, error) {
 	switch {
 	case typed:
 	case placed:
-		where.WriteString("  FILTER EXISTS { ?person rdf:type ?t . ?t rdfs:subClassOf* schema:Person . }\n")
+		where.WriteString("  FILTER EXISTS { " + subject + " rdf:type ?t . ?t rdfs:subClassOf* " + kind.root + " . }\n")
 	default:
-		where.WriteString("  ?person rdf:type ?t .\n  ?t rdfs:subClassOf* schema:Person .\n")
+		where.WriteString("  " + subject + " rdf:type ?t .\n  ?t rdfs:subClassOf* " + kind.root + " .\n")
 	}
-	return prefixHeader() + "SELECT DISTINCT ?person WHERE {\n" + where.String() + "} LIMIT " + strconv.Itoa(peopleLimit), nil
+	selected, suffix := subject, ""
+	if order == "importance" {
+		where.WriteString("  " + subject + " yago:connectionCount ?connections .\n")
+		selected, suffix = subject+" ?connections", " ORDER BY DESC(?connections) "+subject
+	}
+	return prefixHeader() + "SELECT DISTINCT " + selected + " WHERE {\n" + where.String() + "}" + suffix + " LIMIT " + strconv.Itoa(peopleLimit), nil
 }
 
 func (s *server) people(w http.ResponseWriter, r *http.Request) {
-	query, err := buildPeopleQuery(r.URL.Query())
+	s.search(w, r, peopleKind)
+}
+
+func (s *server) events(w http.ResponseWriter, r *http.Request) {
+	s.search(w, r, eventKind)
+}
+
+func (s *server) search(w http.ResponseWriter, r *http.Request, kind pageKind) {
+	query, err := buildSearchQuery(kind, r.URL.Query())
 	if err != nil {
 		writeJSON(w, http.StatusBadRequest, map[string]string{"error": err.Error()})
 		return
@@ -160,10 +187,8 @@ func (s *server) people(w http.ResponseWriter, r *http.Request) {
 
 	var result struct {
 		Results struct {
-			Bindings []struct {
-				Person struct {
-					Value string `json:"value"`
-				} `json:"person"`
+			Bindings []map[string]struct {
+				Value string `json:"value"`
 			} `json:"bindings"`
 		} `json:"results"`
 	}
@@ -174,13 +199,13 @@ func (s *server) people(w http.ResponseWriter, r *http.Request) {
 
 	people := make([]string, 0, len(result.Results.Bindings))
 	for _, b := range result.Results.Bindings {
-		people = append(people, b.Person.Value)
+		people = append(people, b[kind.variable[1:]].Value)
 	}
 	comments, ok := s.englishComments(w, r, people)
 	if !ok {
 		return
 	}
-	writeJSON(w, http.StatusOK, map[string]any{"people": people, "comments": comments, "query": query})
+	writeJSON(w, http.StatusOK, map[string]any{kind.name: people, "comments": comments, "query": query})
 }
 
 func (s *server) englishComments(w http.ResponseWriter, r *http.Request, people []string) (map[string]string, bool) {

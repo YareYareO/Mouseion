@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Rebuilds the data: YAGO 4.6 download -> QLever index -> QLever server -> SQLite database -> indexes.
+# Rebuilds the data: YAGO 4.6 download -> QLever index -> QLever server -> SQLite database -> indexes -> is_inside triples and connection counts -> re-index.
 # Usage: bash recreate_db_scripts/reproduce.sh [--reindex]
 # Needs: qlever 0.7.0 (qlever-control and qlever-bin), sqlite3, python3 with venv, curl, unzip.
-# Resources: up to 30 GB RAM for queries (see ontology_db/Qleverfile) and about 20 GB of free disk space.
+# Resources: up to 30 GB RAM for queries (see ontology_db/Qleverfile) and at least 30 GB of free disk space.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 QLEVER_DIR="$ROOT/ontology_db"
 VENV="$ROOT/recreate_db_scripts/wikienv"
-DB="$ROOT/assistant_db/yago4_6_values.db"
+DB="$ROOT/assistant_db/assistant.db"
 ENDPOINT="http://localhost:9004"
 
 REINDEX=0
@@ -84,6 +84,32 @@ mkdir -p assistant_db
 
 step "creating the SQLite indexes"
 sqlite3 -bail "$DB" < recreate_db_scripts/create_indexes.sql
+
+ADDED=0
+add_triples() {
+    local zip="$QLEVER_DIR/$1" script="$2"
+    shift 2
+    if [ -f "$zip" ]; then
+        step "$zip exists, skipping (delete it to recreate)"
+        return
+    fi
+    step "running $script"
+    "$VENV/bin/python" "recreate_db_scripts/$script" --endpoint "$ENDPOINT" "$@"
+    ADDED=1
+}
+
+add_triples yago-4.6-is-inside.zip add_is_inside.py
+add_triples yago-4.6-connection-count.zip add_connection_count.py --db "$DB"
+
+if [ "$ADDED" = 1 ]; then
+    step "re-indexing with the added triples"
+    cd "$QLEVER_DIR"
+    qlever stop
+    qlever index --overwrite-existing
+    qlever start
+    server_up || fail "QLever does not answer on $ENDPOINT"
+    cd "$ROOT"
+fi
 
 step "done"
 sqlite3 "$DB" "SELECT count(*) || ' predicates' FROM table_navigation; SELECT count(*) || ' indexes' FROM sqlite_master WHERE type = 'index';"

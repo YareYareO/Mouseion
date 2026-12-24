@@ -4,7 +4,17 @@ import "regexp"
 
 const otherCategory = "Other"
 
-var categoryOrder = []string{
+type categorySet struct {
+	order []string
+	rules []categoryRule
+}
+
+type categoryRule struct {
+	category string
+	pattern  *regexp.Regexp
+}
+
+var peopleCategories = categorySet{order: []string{
 	"Sports and games",
 	"Arts, design and crafts",
 	"Music and dance",
@@ -21,12 +31,7 @@ var categoryOrder = []string{
 	"Nobility and honours",
 	"Fictional, mythical and disputed",
 	otherCategory,
-}
-
-var categoryRules = []struct {
-	category string
-	pattern  *regexp.Regexp
-}{
+}, rules: []categoryRule{
 	{"Fictional, mythical and disputed", words(`fictional|hypothetical|disputed|god|goddess|deity|mytholog\w*|legendary|character`)},
 	{"Sports and games", words(`\w*player|\w*ball\w*|sport\w*|athlete|cricketer|golfer|curler|\w*gamer|chess|boxer|wrestler|swimmer|cyclist|skier|skater|rower|runner|racer|jockey|coach|referee|umpire|horse trainer|champion|snooker|fencer|gymnast|mountaineer|archer|climber`)},
 	{"Religion", words(`catholic|priest|bishop|archbishop|cardinal|pastor|deacon|missionary|religious|muhaddith|anglican|lutheran|orthodox|rabbi|imam|monk|nun|clergy\w*|theolog\w*|astrologer|coadjutor|preacher|abbot|saint`)},
@@ -42,15 +47,42 @@ var categoryRules = []struct {
 	{"Politics, government and activism", words(`politician|official|deputy|senator|president|member of|minister|ministry|mayor|activist|revolutionary|bureaucrat|beamter|\w*beamter|government|secretary|chair|administrator|sovereign|ruler|elector|functionary|diplomat|leader|commies|amtmann|amtshauptmann|oberamtmann|embetsperson|befallningsman|public|chamberlain|court|black rod`)},
 	{"Business, finance and work", words(`business\w*|executive|manager|director|accountant|banker|merchant|shopkeeper|laborer|employee|worker|tax\w*|finances|logistician|clerical|collector|waste|peasant|farmer|homemaker|housewife|pensioner|retired|unemployed|expert`)},
 	{"Nobility and honours", words(`aristocra\w*|gentry|noble\w*|lady in waiting|hero|medal|cross|geheimrat|knight`)},
-}
+}}
+
+var eventCategories = categorySet{order: []string{
+	"Sports and games",
+	"Music and releases",
+	"Festivals and celebrations",
+	"Exhibitions and shows",
+	"Conferences, meetings and learning",
+	"Politics and protest",
+	"Crime and justice",
+	"Accidents and incidents",
+	"Ceremonies and processions",
+	"Historical periods",
+	"Event formats",
+	otherCategory,
+}, rules: []categoryRule{
+	{"Politics and protest", words(`elections?|political|party conference|state visit|demonstration|protest`)},
+	{"Crime and justice", words(`murder|criminal|lawsuit|pogrom|witchcraft|cold case`)},
+	{"Accidents and incidents", words(`crash|incident|accident|disaster`)},
+	{"Festivals and celebrations", words(`festival|carnival|fair|romería|pageant|pride parade|party`)},
+	{"Ceremonies and processions", words(`ceremony|pastoral|processional`)},
+	{"Music and releases", words(`concert|music|rapping|album|single`)},
+	{"Exhibitions and shows", words(`exhibition|show|performance`)},
+	{"Sports and games", words(`olympic|olympiad|championship|sports?|games?|competition`)},
+	{"Conferences, meetings and learning", words(`conference|meeting|summit|congress|workshop|hackathon|webinar|talk|camp`)},
+	{"Historical periods", words(`year|era`)},
+	{"Event formats", words(`recurring|in person|online|hybrid`)},
+}}
 
 func words(alternatives string) *regexp.Regexp {
 	return regexp.MustCompile(`(?i)(^|[^\pL])(` + alternatives + `)($|[^\pL])`)
 }
 
-func category(name string) string {
+func (c categorySet) category(name string) string {
 	name = separators.ReplaceAllString(name, " ")
-	for _, rule := range categoryRules {
+	for _, rule := range c.rules {
 		if rule.pattern.MatchString(name) {
 			return rule.category
 		}

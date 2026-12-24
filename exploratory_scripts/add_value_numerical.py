@@ -1,7 +1,7 @@
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path(__file__).resolve().parent.parent / "assistant_db" / "yago4_6_values.db"
+DB_PATH = Path(__file__).resolve().parent.parent / "assistant_db" / "assistant.db"
 TABLES = ["birthDate", "deathDate", "floruit", "startDate", "endDate"]
 COLUMN = "value_numerical"
 YEAR = "[0-9][0-9][0-9][0-9]"
