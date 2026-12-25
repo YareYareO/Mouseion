@@ -1,0 +1,211 @@
+:root {
+  color-scheme: dark;
+}
+
+button,
+select {
+  font: inherit;
+  color: var(--font-color);
+  background-color: var(--background-color);
+  border: 1px solid var(--secondary-color);
+  padding: 0.3em 0.8em;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+input[type=text] {
+  width: auto;
+  max-width: 100%;
+}
+
+input[type=range] {
+  accent-color: var(--primary-color);
+  vertical-align: middle;
+}
+
+fieldset {
+  margin-bottom: var(--global-line-height);
+}
+
+summary {
+  cursor: pointer;
+}
+
+td {
+  overflow-wrap: anywhere;
+}
+
+.name,
+summary {
+  color: var(--name-color);
+}
+
+button.random,
+button.random:hover:not(:disabled) {
+  color: transparent;
+  background: linear-gradient(90deg, var(--name-color), var(--options-color), var(--search-color));
+  -webkit-background-clip: text;
+  background-clip: text;
+  border-color: var(--secondary-color);
+  font-weight: 700;
+}
+
+button.random:hover:not(:disabled) {
+  border-color: var(--font-color);
+}
+
+button.range-load,
+select.range-options {
+  color: var(--options-color);
+  border-color: var(--options-color);
+}
+
+button.range-load:hover:not(:disabled) {
+  color: var(--background-color);
+  background: var(--options-color);
+  border-color: var(--options-color);
+}
+
+button[type=submit] {
+  color: var(--background-color);
+  background: var(--search-color);
+  border-color: var(--search-color);
+  font-weight: 700;
+}
+
+button[type=submit]:hover:not(:disabled) {
+  color: var(--search-color);
+  background: var(--background-color);
+  border-color: var(--search-color);
+}
+
+#results th,
+#results td,
+.listing th,
+.listing td {
+  border: none;
+  text-align: left;
+}
+
+#results thead th,
+.listing thead th {
+  font-weight: 700;
+  border-bottom: 3px solid var(--font-color);
+}
+
+#results th:last-child,
+#results td:last-child {
+  width: 8em;
+  min-width: 8em;
+  white-space: nowrap;
+}
+
+#results th:first-child,
+#results td:first-child {
+  width: 30%;
+}
+
+#results tbody tr + tr td,
+.listing tbody tr + tr.group td {
+  border-top: 0.5px solid color-mix(in srgb, var(--font-color) 45%, var(--background-color));
+}
+
+#actions {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+table tbody tr td.p0 {
+  color: #c47f73;
+}
+
+table tbody tr td.p1 {
+  color: #c09a55;
+}
+
+table tbody tr td.p2 {
+  color: #5fa3b3;
+}
+
+table tbody tr td.p3 {
+  color: #bd7a9f;
+}
+
+table tbody tr td.p4 {
+  color: #9585bd;
+}
+
+.listing .predicate,
+.listing td[class^=p] {
+  width: 25%;
+}
+
+.listing tbody td:first-child:not([class]) {
+  font-weight: inherit;
+  color: inherit;
+}
+
+.listing tbody td[rowspan] {
+  vertical-align: middle;
+  font-weight: 700;
+}
+
+#results button,
+.related button {
+  color: color-mix(in srgb, var(--name-color) 65%, var(--background-color));
+}
+
+button.range-load,
+button.range-load:hover:not(:disabled) {
+  border-color: var(--secondary-color);
+}
+
+#results button:hover:not(:disabled) {
+  color: var(--primary-color);
+}
+
+.related button {
+  color: color-mix(in srgb, var(--search-color) 65%, var(--background-color));
+}
+
+.related button:hover:not(:disabled) {
+  color: var(--search-color);
+  border-color: var(--search-color);
+}
+
+.range label,
+button.range-load,
+select.range-options {
+  color: color-mix(in srgb, var(--options-color) 82%, var(--background-color));
+}
+
+button.range-load,
+select.range-options {
+  border-color: var(--secondary-color);
+}
+
+button.range-load:hover:not(:disabled),
+select.range-options:hover {
+  color: var(--options-color);
+  background: var(--background-color);
+  border-color: var(--options-color);
+}
+
+.range,
+.related:not(:empty) {
+  display: block;
+  margin-top: 10px;
+}
+
+.name {
+  color: #b4a0e5;
+}

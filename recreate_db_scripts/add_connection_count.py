@@ -100,7 +100,7 @@ def collect_entities(db, work, endpoint, token):
 def add_counts(work, endpoint, token, predicates):
     for direction, pattern in direction_patterns(predicates).items():
         print(f"counting {direction} links", flush=True)
-        rows = stream(endpoint, token, "?e (COUNT(DISTINCT ?other) AS ?n)", pattern, "GROUP BY ?e")
+        rows = stream(endpoint, token, "?e (COUNT(DISTINCT ?p) AS ?n)", pattern, "GROUP BY ?e")
         work.executemany(
             "UPDATE entity SET total = total + ? WHERE iri = ?",
             ((number(row[1]), row[0]) for row in rows),
@@ -114,7 +114,7 @@ def preview(endpoint, token, predicates, names):
         parts = []
         for direction, pattern in direction_patterns(predicates).items():
             bound = f"VALUES ?e {{ <{PREFIXES['yago']}{name}> }} {pattern}"
-            rows = query(endpoint, token, f"SELECT (COUNT(DISTINCT ?other) AS ?n) WHERE {{ {bound} }}")
+            rows = query(endpoint, token, f"SELECT (COUNT(DISTINCT ?p) AS ?n) WHERE {{ {bound} }}")
             found = int(rows[0]["n"]["value"])
             total += found
             parts.append(f"{direction} {found}")

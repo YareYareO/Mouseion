@@ -11,10 +11,13 @@ import (
 
 const peopleLimit = 20
 
+const maxPage = 1000000
+
 type field struct {
-	Name   string
-	Range  bool
-	Slider bool
+	Name    string
+	Range   bool
+	Slider  bool
+	Related bool
 }
 
 var personFields = buildPersonFields()
@@ -42,7 +45,7 @@ func isRangeField(name string) bool {
 }
 
 func isPlaceField(name string) bool {
-	return name == "birthPlace" || name == "deathPlace" || name == "burialPlace" || name == "location"
+	return name == "birthPlace" || name == "deathPlace" || name == "burialPlace" || name == "location" || name == "locationCreated"
 }
 
 func isTextField(name string) bool {
@@ -86,29 +89,34 @@ func yearRange(values map[string][]string, subject string, f field, v string) (s
 	return "  " + subject + " " + prefixed(f.Name) + " " + v + " .\n  FILTER(" + strings.Join(conditions, " && ") + ")\n", known, nil
 }
 
-func buildPeopleQuery(values map[string][]string) (string, error) {
-	return buildSearchQuery(peopleKind, values)
-}
-
-func buildSearchQuery(kind pageKind, values map[string][]string) (string, error) {
+func buildSearchQuery(kind pageKind, values map[string][]string) (query, countQuery string, err error) {
 	subject := kind.variable
 	var where strings.Builder
 	known := 0
 	typed := false
 	placed := false
 	order := ""
+	page := 1
+	if inputs, ok := values["page"]; ok {
+		known++
+		n, err := strconv.Atoi(inputs[0])
+		if err != nil || n < 1 || n > maxPage {
+			return "", "", errors.New("page must be a number from 1 to " + strconv.Itoa(maxPage))
+		}
+		page = n
+	}
 	if inputs, ok := values["sort"]; ok {
 		known++
 		order = inputs[0]
 		if order != "" && order != "alphabetical" && order != "importance" {
-			return "", errors.New("sort must be alphabetical or importance")
+			return "", "", errors.New("sort must be alphabetical or importance")
 		}
 	}
 	for i, f := range kind.fields {
 		if f.Range {
 			clause, count, err := yearRange(values, subject, f, "?v"+strconv.Itoa(i))
 			if err != nil {
-				return "", err
+				return "", "", err
 			}
 			known += count
 			where.WriteString(clause)
@@ -144,10 +152,10 @@ func buildSearchQuery(kind pageKind, values map[string][]string) (string, error)
 		}
 	}
 	if known != len(values) {
-		return "", errors.New("unknown parameter")
+		return "", "", errors.New("unknown parameter")
 	}
 	if where.Len() == 0 {
-		return "", errors.New("fill in at least one field")
+		return "", "", errors.New("fill in at least one field")
 	}
 	switch {
 	case typed:
@@ -161,7 +169,11 @@ func buildSearchQuery(kind pageKind, values map[string][]string) (string, error)
 		where.WriteString("  " + subject + " yago:connectionCount ?connections .\n")
 		selected, suffix = subject+" ?connections", " ORDER BY DESC(?connections) "+subject
 	}
-	return prefixHeader() + "SELECT DISTINCT " + selected + " WHERE {\n" + where.String() + "}" + suffix + " LIMIT " + strconv.Itoa(peopleLimit), nil
+	pattern := " WHERE {\n" + where.String() + "}"
+	query = prefixHeader() + "SELECT DISTINCT " + selected + pattern + suffix +
+		" LIMIT " + strconv.Itoa(peopleLimit) + " OFFSET " + strconv.Itoa((page-1)*peopleLimit)
+	countQuery = prefixHeader() + "SELECT (COUNT(DISTINCT " + subject + ") AS ?total)" + pattern
+	return query, countQuery, nil
 }
 
 func (s *server) people(w http.ResponseWriter, r *http.Request) {
@@ -172,8 +184,20 @@ func (s *server) events(w http.ResponseWriter, r *http.Request) {
 	s.search(w, r, eventKind)
 }
 
+func (s *server) works(w http.ResponseWriter, r *http.Request) {
+	s.search(w, r, workKind)
+}
+
+func (s *server) places(w http.ResponseWriter, r *http.Request) {
+	s.search(w, r, placeKind)
+}
+
+func (s *server) organizations(w http.ResponseWriter, r *http.Request) {
+	s.search(w, r, organizationKind)
+}
+
 func (s *server) search(w http.ResponseWriter, r *http.Request, kind pageKind) {
-	query, err := buildSearchQuery(kind, r.URL.Query())
+	query, countQuery, err := buildSearchQuery(kind, r.URL.Query())
 	if err != nil {
 		writeJSON(w, http.StatusBadRequest, map[string]string{"error": err.Error()})
 		return
@@ -205,7 +229,38 @@ func (s *server) search(w http.ResponseWriter, r *http.Request, kind pageKind) {
 	if !ok {
 		return
 	}
-	writeJSON(w, http.StatusOK, map[string]any{kind.name: people, "comments": comments, "query": query})
+	total, ok := s.countResults(w, r, countQuery)
+	if !ok {
+		return
+	}
+	writeJSON(w, http.StatusOK, map[string]any{kind.name: people, "comments": comments, "total": total, "pageSize": peopleLimit, "query": query})
+}
+
+func (s *server) countResults(w http.ResponseWriter, r *http.Request, query string) (int, bool) {
+	resp, ok := s.queryQLever(w, r, query)
+	if !ok {
+		return 0, false
+	}
+	defer resp.Body.Close()
+
+	var result struct {
+		Results struct {
+			Bindings []struct {
+				Total struct {
+					Value int `json:"value,string"`
+				}
+			} `json:"bindings"`
+		} `json:"results"`
+	}
+	err := json.NewDecoder(resp.Body).Decode(&result)
+	if err == nil && len(result.Results.Bindings) != 1 {
+		err = errors.New("no count returned")
+	}
+	if err != nil {
+		writeError(w, http.StatusBadGateway, "invalid qlever response", err)
+		return 0, false
+	}
+	return result.Results.Bindings[0].Total.Value, true
 }
 
 func (s *server) englishComments(w http.ResponseWriter, r *http.Request, people []string) (map[string]string, bool) {

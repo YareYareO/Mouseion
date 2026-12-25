@@ -1,0 +1,2210 @@
+Abbasid caliph	http://yago-knowledge.org/resource/Abbasid_Caliph
+Academic librarian	http://yago-knowledge.org/resource/Academic_librarian
+Academician of Chinese Academy of Engineering	http://yago-knowledge.org/resource/Academician_of_Chinese_Academy_of_Engineering
+Academician of the Chinese Academy of Sciences	http://yago-knowledge.org/resource/Academician_of_the_Chinese_Academy_of_Sciences
+Accordionist	http://yago-knowledge.org/resource/Accordionist
+Accountant	http://yago-knowledge.org/resource/Accountant
+Activist	http://yago-knowledge.org/resource/Activist
+Actor	http://yago-knowledge.org/resource/Actor
+Actuary	http://yago-knowledge.org/resource/Actuary
+Adjudicator	http://yago-knowledge.org/resource/Adjudicator
+Adjunct professor	http://yago-knowledge.org/resource/Adjunct_professor
+Administrative assistant	http://yago-knowledge.org/resource/Administrative_assistant
+Advokat	http://yago-knowledge.org/resource/Advokat
+Aerospace engineer	http://yago-knowledge.org/resource/Aerospace_engineer
+Africanist (discipline)	http://yago-knowledge.org/resource/Africanist_discipline
+Agricultural engineer	http://yago-knowledge.org/resource/Agricultural_engineer
+Agriculturist	http://yago-knowledge.org/resource/Agriculturist
+Aide-de-camp	http://yago-knowledge.org/resource/Aide-de-camp
+Aircraft maintenance technician	http://yago-knowledge.org/resource/Aircraft_maintenance_technician
+Alcalde	http://yago-knowledge.org/resource/Alcalde
+Amateur radio operator	http://yago-knowledge.org/resource/Amateur_radio_operator
+Ambassador	http://yago-knowledge.org/resource/Ambassador
+American football player	http://yago-knowledge.org/resource/American_Football_Player
+Americanist	http://yago-knowledge.org/resource/Americanist
+Amtmann	http://yago-knowledge.org/resource/Amtmann
+Amtshauptmann	http://yago-knowledge.org/resource/Amtshauptmann
+Anarchist	http://yago-knowledge.org/resource/Anarchist
+Anchorite	http://yago-knowledge.org/resource/Anchorite
+Ancient Roman politician	http://yago-knowledge.org/resource/Ancient_Roman_Politician
+Angel investor	http://yago-knowledge.org/resource/Angel_investor
+Anglican bishop	http://yago-knowledge.org/resource/Anglican_Bishop
+Anglican priest	http://yago-knowledge.org/resource/Anglican_priest
+Animation director	http://yago-knowledge.org/resource/Animation_director
+Animator	http://yago-knowledge.org/resource/Animator
+Announcer	http://yago-knowledge.org/resource/Announcer
+Anthropologist	http://yago-knowledge.org/resource/Anthropologist
+Anti-abortion activist	http://yago-knowledge.org/resource/Anti-abortion_activist
+Anti-fascist	http://yago-knowledge.org/resource/Anti-fascist
+Antipope	http://yago-knowledge.org/resource/Antipope
+Antiquarian	http://yago-knowledge.org/resource/Antiquarian
+Apologist	http://yago-knowledge.org/resource/Apologist
+Applied mathematician	http://yago-knowledge.org/resource/Applied_mathematician
+Arabist	http://yago-knowledge.org/resource/Arabist
+Arborist	http://yago-knowledge.org/resource/Arborist
+Archaeologist	http://yago-knowledge.org/resource/Archaeologist
+Archbishop	http://yago-knowledge.org/resource/Archbishop
+Archbishop of Toulouse	http://yago-knowledge.org/resource/Archbishop_of_Toulouse
+Archer	http://yago-knowledge.org/resource/Archer
+Architect	http://yago-knowledge.org/resource/Architect
+Architectural engineer (PE)	http://yago-knowledge.org/resource/Architectural_engineer_PE
+Architectural historian	http://yago-knowledge.org/resource/Architectural_historian
+Archivist	http://yago-knowledge.org/resource/Archivist
+Aristocracy (class)	http://yago-knowledge.org/resource/Aristocracy_class
+Arkansas state senator	http://yago-knowledge.org/resource/Arkansas_State_Senator
+Art critic	http://yago-knowledge.org/resource/Art_critic
+Art dealer	http://yago-knowledge.org/resource/Art_dealer
+Art director	http://yago-knowledge.org/resource/Art_director
+Art historian	http://yago-knowledge.org/resource/Art_historian
+Art theorist	http://yago-knowledge.org/resource/Art_theorist
+Artisan	http://yago-knowledge.org/resource/Artisan
+Artist	http://yago-knowledge.org/resource/Artist
+Artistic director	http://yago-knowledge.org/resource/Artistic_director
+Assessor (law)	http://yago-knowledge.org/resource/Assessor_law
+Assistant coach	http://yago-knowledge.org/resource/Assistant_coach
+Assistant director	http://yago-knowledge.org/resource/Assistant_director
+Assistant professor	http://yago-knowledge.org/resource/Assistant_professor
+Assistant secretary	http://yago-knowledge.org/resource/Assistant_secretary
+Associate professor	http://yago-knowledge.org/resource/Associate_professor
+Association football player	http://yago-knowledge.org/resource/Association_football_player
+Assyriologist	http://yago-knowledge.org/resource/Assyriologist
+Astrobiologist	http://yago-knowledge.org/resource/Astrobiologist
+Astrologer	http://yago-knowledge.org/resource/Astrologer
+Astronomer	http://yago-knowledge.org/resource/Astronomer
+Athletic director	http://yago-knowledge.org/resource/Athletic_director
+Attaché	http://yago-knowledge.org/resource/Attaché
+Attorney General of New York	http://yago-knowledge.org/resource/Attorney_General_of_New_York
+Attorney at law	http://yago-knowledge.org/resource/Attorney_at_law
+Attorney general	http://yago-knowledge.org/resource/Attorney_general
+Auctioneer	http://yago-knowledge.org/resource/Auctioneer
+Audio engineer	http://yago-knowledge.org/resource/Audio_engineer
+Auditor	http://yago-knowledge.org/resource/Auditor
+Australian rules football coach	http://yago-knowledge.org/resource/Australian_Rules_Football_Coach
+Australian rules football player	http://yago-knowledge.org/resource/Australian_Rules_Football_Player
+Author	http://yago-knowledge.org/resource/Author
+Auto Racer	http://yago-knowledge.org/resource/Auto_Racer
+Autobiographer	http://yago-knowledge.org/resource/Autobiographer
+Auxiliary bishop	http://yago-knowledge.org/resource/Auxiliary_bishop
+Av Beit Din	http://yago-knowledge.org/resource/Av_Beit_Din
+Bacteriologist	http://yago-knowledge.org/resource/Bacteriologist
+Badminton player	http://yago-knowledge.org/resource/Badminton_player
+Bailiff	http://yago-knowledge.org/resource/Bailiff
+Baker	http://yago-knowledge.org/resource/Baker
+Ballerina	http://yago-knowledge.org/resource/Ballerina
+Ballet dancer	http://yago-knowledge.org/resource/Ballet_dancer
+Bandleader	http://yago-knowledge.org/resource/Bandleader
+Bandmaster	http://yago-knowledge.org/resource/Bandmaster
+Banjoist	http://yago-knowledge.org/resource/Banjoist
+Bank officer	http://yago-knowledge.org/resource/Bank_officer
+Bank teller	http://yago-knowledge.org/resource/Bank_teller
+Banker	http://yago-knowledge.org/resource/Banker
+Barber	http://yago-knowledge.org/resource/Barber
+Bard	http://yago-knowledge.org/resource/Bard
+Baron	http://yago-knowledge.org/resource/Baron
+Baronet	http://yago-knowledge.org/resource/Baronet
+Barrister	http://yago-knowledge.org/resource/Barrister
+Bartender	http://yago-knowledge.org/resource/Bartender
+Baseball player	http://yago-knowledge.org/resource/Baseball_player
+Basketball player	http://yago-knowledge.org/resource/Basketball_player
+Bassist	http://yago-knowledge.org/resource/Bassist
+Bassoonist	http://yago-knowledge.org/resource/Bassoonist
+Beamter	http://yago-knowledge.org/resource/Beamter
+Beauty queen	http://yago-knowledge.org/resource/Beauty_queen
+Benefactor (law)	http://yago-knowledge.org/resource/Benefactor_law
+Bible translator	http://yago-knowledge.org/resource/Bible_Translator
+Bibliographer	http://yago-knowledge.org/resource/Bibliographer
+Biochemist	http://yago-knowledge.org/resource/Biochemist
+Biographer	http://yago-knowledge.org/resource/Biographer
+Biologist	http://yago-knowledge.org/resource/Biologist
+Biomedical scientist	http://yago-knowledge.org/resource/Biomedical_scientist
+Biostatistician	http://yago-knowledge.org/resource/Biostatistician
+Bishop of Vic	http://yago-knowledge.org/resource/Bishop_Of_Vic
+Bishops in the Catholic Church	http://yago-knowledge.org/resource/Bishops_in_the_Catholic_Church
+Black Rod	http://yago-knowledge.org/resource/Black_Rod
+Blogger	http://yago-knowledge.org/resource/Blogger
+Board member	http://yago-knowledge.org/resource/Board_member
+Boat builder	http://yago-knowledge.org/resource/Boat_builder
+Bodyguard	http://yago-knowledge.org/resource/Bodyguard
+Bookbinder	http://yago-knowledge.org/resource/Bookbinder
+Bookmaker	http://yago-knowledge.org/resource/Bookmaker
+Botanical illustrator	http://yago-knowledge.org/resource/Botanical_illustrator
+Botanist	http://yago-knowledge.org/resource/Botanist
+Breakdancer	http://yago-knowledge.org/resource/Breakdancer
+Brewmaster	http://yago-knowledge.org/resource/Brewmaster
+Bricklayer	http://yago-knowledge.org/resource/Bricklayer
+Broker	http://yago-knowledge.org/resource/Broker
+Buddhologist	http://yago-knowledge.org/resource/Buddhologist
+Building engineer	http://yago-knowledge.org/resource/Building_engineer
+Bullfighter	http://yago-knowledge.org/resource/Bullfighter
+Bureaucrat	http://yago-knowledge.org/resource/Bureaucrat
+Burgomaster	http://yago-knowledge.org/resource/Burgomaster
+Bus driver	http://yago-knowledge.org/resource/Bus_driver
+Business analyst	http://yago-knowledge.org/resource/Business_analyst
+Business executive	http://yago-knowledge.org/resource/Business_executive
+Business magnate	http://yago-knowledge.org/resource/Business_magnate
+Business manager	http://yago-knowledge.org/resource/Business_manager
+Business theorist	http://yago-knowledge.org/resource/Business_theorist
+Businessperson	http://yago-knowledge.org/resource/Businessperson
+Butcher	http://yago-knowledge.org/resource/Butcher
+Butler	http://yago-knowledge.org/resource/Butler
+Byzantine emperor	http://yago-knowledge.org/resource/Byzantine_emperor
+Byzantine empress	http://yago-knowledge.org/resource/Byzantine_Empress
+Cacique	http://yago-knowledge.org/resource/Cacique
+Calligrapher	http://yago-knowledge.org/resource/Calligrapher
+Calvinist bishop	http://yago-knowledge.org/resource/Calvinist_Bishop
+Calypsonian	http://yago-knowledge.org/resource/Calypsonian
+Camera operator	http://yago-knowledge.org/resource/Camera_operator
+Campaign manager	http://yago-knowledge.org/resource/Campaign_manager
+Canadian football player	http://yago-knowledge.org/resource/Canadian_Football_Player
+Cantor (Christianity)	http://yago-knowledge.org/resource/Cantor_Christianity
+Captain (armed forces)	http://yago-knowledge.org/resource/Captain_armed_forces
+Cardinal (Catholic Church)	http://yago-knowledge.org/resource/Cardinal_Catholic_Church
+Carpenter	http://yago-knowledge.org/resource/Carpenter
+Cartographer	http://yago-knowledge.org/resource/Cartographer
+Cartoonist	http://yago-knowledge.org/resource/Cartoonist
+Cashier	http://yago-knowledge.org/resource/Cashier
+Casting director	http://yago-knowledge.org/resource/Casting_director
+Cathedral dean	http://yago-knowledge.org/resource/Cathedral_dean
+Catholic cleric	http://yago-knowledge.org/resource/Catholic_Cleric
+Catholic deacon	http://yago-knowledge.org/resource/Catholic_Deacon
+Catholic missionary	http://yago-knowledge.org/resource/Catholic_Missionary
+Catholic monk	http://yago-knowledge.org/resource/Catholic_Monk
+Catholic priest	http://yago-knowledge.org/resource/Catholic_priest
+Catholic theologian	http://yago-knowledge.org/resource/Catholic_Theologian
+Celebrity chef	http://yago-knowledge.org/resource/Celebrity_chef
+Cellist	http://yago-knowledge.org/resource/Cellist
+Celticist	http://yago-knowledge.org/resource/Celticist
+Certified Public Accountant	http://yago-knowledge.org/resource/Certified_Public_Accountant
+Chair (officer)	http://yago-knowledge.org/resource/Chair_officer
+Chamberlain (office)	http://yago-knowledge.org/resource/Chamberlain_office
+Chancellor	http://yago-knowledge.org/resource/Chancellor
+Chansonnier (singer)	http://yago-knowledge.org/resource/Chansonnier_singer
+Chartered Surveyor	http://yago-knowledge.org/resource/Chartered_Surveyor
+Chartered accountant	http://yago-knowledge.org/resource/Chartered_accountant
+Chauffeur	http://yago-knowledge.org/resource/Chauffeur
+Chef	http://yago-knowledge.org/resource/Chef_Q3499072
+Chemical engineer	http://yago-knowledge.org/resource/Chemical_engineer
+Chemical technologist	http://yago-knowledge.org/resource/Chemical_technologist
+Chemist	http://yago-knowledge.org/resource/Chemist
+Chess composer	http://yago-knowledge.org/resource/Chess_composer
+Chess player	http://yago-knowledge.org/resource/Chess_player
+Chevalier of the Legion of Honour	http://yago-knowledge.org/resource/Chevalier_of_the_Legion_of_Honour
+Chief Rabbi	http://yago-knowledge.org/resource/Chief_Rabbi
+Chief executive officer	http://yago-knowledge.org/resource/Chief_executive_officer
+Chief financial officer	http://yago-knowledge.org/resource/Chief_financial_officer
+Chief human resources officer	http://yago-knowledge.org/resource/Chief_human_resources_officer
+Chief information officer	http://yago-knowledge.org/resource/Chief_information_officer
+Chief judge (United States)	http://yago-knowledge.org/resource/Chief_judge_United_States
+Chief justice	http://yago-knowledge.org/resource/Chief_justice
+Chief marketing officer	http://yago-knowledge.org/resource/Chief_marketing_officer
+Chief of Staff	http://yago-knowledge.org/resource/Chief_Of_Staff_Q707492
+Chief of police	http://yago-knowledge.org/resource/Chief_of_police
+Chief operating officer	http://yago-knowledge.org/resource/Chief_operating_officer
+Chief scientific officer	http://yago-knowledge.org/resource/Chief_scientific_officer
+Chief technology officer	http://yago-knowledge.org/resource/Chief_technology_officer
+Child actor	http://yago-knowledge.org/resource/Child_actor
+Chocolatier	http://yago-knowledge.org/resource/Chocolatier
+Choreographer	http://yago-knowledge.org/resource/Choreographer
+Christian theologian	http://yago-knowledge.org/resource/Christian_theologian
+Churchwarden	http://yago-knowledge.org/resource/Churchwarden
+Cinematographer	http://yago-knowledge.org/resource/Cinematographer
+Circuit judge (England and Wales)	http://yago-knowledge.org/resource/Circuit_judge_England_and_Wales
+Circus performer	http://yago-knowledge.org/resource/Circus_performer
+City Architect	http://yago-knowledge.org/resource/City_Architect
+City manager	http://yago-knowledge.org/resource/City_manager
+Civil engineer	http://yago-knowledge.org/resource/Civil_engineer
+Clarinetist	http://yago-knowledge.org/resource/Clarinetist
+Classical guitarist	http://yago-knowledge.org/resource/Classical_guitarist
+Classical pianist	http://yago-knowledge.org/resource/Classical_pianist
+Cleaner	http://yago-knowledge.org/resource/Cleaner
+Clerical worker	http://yago-knowledge.org/resource/Clerical_worker
+Clerk	http://yago-knowledge.org/resource/Clerk
+Climate activist	http://yago-knowledge.org/resource/Climate_activist
+Clinical biologist	http://yago-knowledge.org/resource/Clinical_biologist
+Clockmaker	http://yago-knowledge.org/resource/Clockmaker
+Cloth merchant	http://yago-knowledge.org/resource/Cloth_merchant
+Clown	http://yago-knowledge.org/resource/Clown
+Cnidariologist	http://yago-knowledge.org/resource/Cnidariologist
+Co-driver	http://yago-knowledge.org/resource/Co-driver
+Coach (sport)	http://yago-knowledge.org/resource/Coach_sport
+Coadjutor	http://yago-knowledge.org/resource/Coadjutor
+Coadjutor bishop	http://yago-knowledge.org/resource/Coadjutor_bishop
+Colonel	http://yago-knowledge.org/resource/Colonel
+Colorist	http://yago-knowledge.org/resource/Colorist
+Columnist	http://yago-knowledge.org/resource/Columnist
+Combatant	http://yago-knowledge.org/resource/Combatant
+Comedian	http://yago-knowledge.org/resource/Comedian
+Comics artist	http://yago-knowledge.org/resource/Comics_artist
+Comics creator	http://yago-knowledge.org/resource/Comics_creator
+Commandant	http://yago-knowledge.org/resource/Commandant
+Commander-in-chief	http://yago-knowledge.org/resource/Commander-in-chief
+Commercial director	http://yago-knowledge.org/resource/Commercial_director
+Commissioner	http://yago-knowledge.org/resource/Commissioner
+Communications manager	http://yago-knowledge.org/resource/Communications_manager
+Communist	http://yago-knowledge.org/resource/Communist
+Community leader	http://yago-knowledge.org/resource/Community_leader
+Composer	http://yago-knowledge.org/resource/Composer
+Comptroller	http://yago-knowledge.org/resource/Comptroller
+Computational scientist	http://yago-knowledge.org/resource/Computational_scientist
+Computer (occupation)	http://yago-knowledge.org/resource/Computer_occupation
+Computer scientist	http://yago-knowledge.org/resource/Computer_scientist
+Conceptual artist	http://yago-knowledge.org/resource/Conceptual_artist
+Conchologist	http://yago-knowledge.org/resource/Conchologist
+Concierge	http://yago-knowledge.org/resource/Concierge
+Concubine	http://yago-knowledge.org/resource/Concubine
+Condottiero	http://yago-knowledge.org/resource/Condottiero
+Conductor (music)	http://yago-knowledge.org/resource/Conductor_music
+Confessor	http://yago-knowledge.org/resource/Confessor
+Conquistador	http://yago-knowledge.org/resource/Conquistador
+Constable	http://yago-knowledge.org/resource/Constable
+Construction worker	http://yago-knowledge.org/resource/Construction_worker
+Consul (representative)	http://yago-knowledge.org/resource/Consul_representative
+Consul general	http://yago-knowledge.org/resource/Consul_general
+Consulting engineer	http://yago-knowledge.org/resource/Consulting_engineer
+Content creator	http://yago-knowledge.org/resource/Content_creator
+Cook (profession)	http://yago-knowledge.org/resource/Cook_profession
+Cooper (profession)	http://yago-knowledge.org/resource/Cooper_profession
+Coppersmith	http://yago-knowledge.org/resource/Coppersmith
+Cordwainer	http://yago-knowledge.org/resource/Cordwainer
+Cornetist	http://yago-knowledge.org/resource/Cornetist
+Coroner	http://yago-knowledge.org/resource/Coroner
+Corrector	http://yago-knowledge.org/resource/Corrector
+Cosmetologist	http://yago-knowledge.org/resource/Cosmetologist
+Cosmologist	http://yago-knowledge.org/resource/Cosmologist
+Costume designer	http://yago-knowledge.org/resource/Costume_designer
+Councillor of State	http://yago-knowledge.org/resource/Councillor_Of_State
+Counsel	http://yago-knowledge.org/resource/Counsel
+Counselor (diplomat)	http://yago-knowledge.org/resource/Counselor_diplomat
+Count	http://yago-knowledge.org/resource/Count
+County court judge	http://yago-knowledge.org/resource/County_court_judge
+Courier	http://yago-knowledge.org/resource/Courier
+Court clerk	http://yago-knowledge.org/resource/Court_clerk
+Cowboy	http://yago-knowledge.org/resource/Cowboy
+Coxswain (rowing)	http://yago-knowledge.org/resource/Coxswain_rowing
+Creative director	http://yago-knowledge.org/resource/Creative_director
+Cricketer	http://yago-knowledge.org/resource/Cricketer
+Crime boss	http://yago-knowledge.org/resource/Crime_boss
+Criminologist	http://yago-knowledge.org/resource/Criminologist
+Critic	http://yago-knowledge.org/resource/Critic
+Crown prince	http://yago-knowledge.org/resource/Crown_prince
+Crystallographer	http://yago-knowledge.org/resource/Crystallographer
+Cultural critic	http://yago-knowledge.org/resource/Cultural_critic
+Cultural manager	http://yago-knowledge.org/resource/Cultural_manager
+Curate	http://yago-knowledge.org/resource/Curate
+Curator	http://yago-knowledge.org/resource/Curator
+Currier	http://yago-knowledge.org/resource/Currier
+Customs officer	http://yago-knowledge.org/resource/Customs_officer
+Cynologist	http://yago-knowledge.org/resource/Cynologist
+Czechoslovak legionary	http://yago-knowledge.org/resource/Czechoslovak_Legionary
+DJ producer	http://yago-knowledge.org/resource/Dj_Producer
+Daimyo	http://yago-knowledge.org/resource/Daimyo
+Dancer	http://yago-knowledge.org/resource/Dancer
+Data scientist	http://yago-knowledge.org/resource/Data_scientist
+Dayan (rabbinic judge)	http://yago-knowledge.org/resource/Dayan_rabbinic_judge
+Dean (education)	http://yago-knowledge.org/resource/Dean_education
+Defence minister	http://yago-knowledge.org/resource/Defence_minister
+Deputy (legislator)	http://yago-knowledge.org/resource/Deputy_legislator
+Deputy mayor	http://yago-knowledge.org/resource/Deputy_mayor
+Deputy prime minister	http://yago-knowledge.org/resource/Deputy_prime_minister
+Deputy to the Sejm of the Polish–Lithuanian Commonwealth	http://yago-knowledge.org/resource/Deputy_To_The_Sejm_Of_The_Polish-Lithuanian_Commonwealth
+Design engineer	http://yago-knowledge.org/resource/Design_engineer
+Designer	http://yago-knowledge.org/resource/Designer
+Despot (court title)	http://yago-knowledge.org/resource/Despot_court_title
+Detective	http://yago-knowledge.org/resource/Detective
+Diarist	http://yago-knowledge.org/resource/Diarist
+Digital artist	http://yago-knowledge.org/resource/Digital_artist
+Diocesan bishop	http://yago-knowledge.org/resource/Diocesan_bishop
+Diplomat	http://yago-knowledge.org/resource/Diplomat
+Directeur sportif	http://yago-knowledge.org/resource/Directeur_sportif
+Director general	http://yago-knowledge.org/resource/Director_general
+Director of audiography	http://yago-knowledge.org/resource/Director_of_audiography
+Director of communications	http://yago-knowledge.org/resource/Director_of_communications
+Disc jockey	http://yago-knowledge.org/resource/Disc_jockey
+Dissident	http://yago-knowledge.org/resource/Dissident
+District attorney	http://yago-knowledge.org/resource/District_attorney
+Docent	http://yago-knowledge.org/resource/Docent
+Dockworker	http://yago-knowledge.org/resource/Dockworker
+Documentarian	http://yago-knowledge.org/resource/Documentarian
+Dog breeder	http://yago-knowledge.org/resource/Dog_breeder
+Dog trainer	http://yago-knowledge.org/resource/Dog_trainer
+Doge of Venice	http://yago-knowledge.org/resource/Doge_of_Venice
+Domestic worker	http://yago-knowledge.org/resource/Domestic_worker
+Donor	http://yago-knowledge.org/resource/Donor
+Double agent	http://yago-knowledge.org/resource/Double_agent
+Double bassist	http://yago-knowledge.org/resource/Double_bassist
+Drafter	http://yago-knowledge.org/resource/Drafter
+Drag performer	http://yago-knowledge.org/resource/Drag_performer
+Drag queen	http://yago-knowledge.org/resource/Drag_queen
+Dramaturge	http://yago-knowledge.org/resource/Dramaturge
+Draper	http://yago-knowledge.org/resource/Draper
+Drawer (artist)	http://yago-knowledge.org/resource/Drawer_artist
+Dressmaker	http://yago-knowledge.org/resource/Dressmaker
+Driver (person)	http://yago-knowledge.org/resource/Driver_person
+Drug lord	http://yago-knowledge.org/resource/Drug_lord
+Drummer	http://yago-knowledge.org/resource/Drummer
+Dub (filming)	http://yago-knowledge.org/resource/Dub_filming
+Duke	http://yago-knowledge.org/resource/Duke
+Dux	http://yago-knowledge.org/resource/Dux
+Dyer (occupation)	http://yago-knowledge.org/resource/Dyer_occupation
+Earth scientist	http://yago-knowledge.org/resource/Earth_scientist
+Eastern Orthodox monk	http://yago-knowledge.org/resource/Eastern_Orthodox_Monk
+Eastern Orthodox priest	http://yago-knowledge.org/resource/Eastern_Orthodox_Priest
+Ecologist	http://yago-knowledge.org/resource/Ecologist
+Econometrician	http://yago-knowledge.org/resource/Econometrician
+Economist	http://yago-knowledge.org/resource/Economist
+Editor	http://yago-knowledge.org/resource/Editor
+Editor-in-chief	http://yago-knowledge.org/resource/Editor-in-chief
+Editorial cartoonist	http://yago-knowledge.org/resource/Editorial_cartoonist
+Educational consultant	http://yago-knowledge.org/resource/Educational_consultant
+Educational theorist	http://yago-knowledge.org/resource/Educational_theorist
+Educator	http://yago-knowledge.org/resource/Educator
+Egyptologist	http://yago-knowledge.org/resource/Egyptologist
+Electrical engineer	http://yago-knowledge.org/resource/Electrical_engineer
+Electrician	http://yago-knowledge.org/resource/Electrician
+Electronic engineer	http://yago-knowledge.org/resource/Electronic_engineer
+Electronic musician	http://yago-knowledge.org/resource/Electronic_musician
+Electronics technician	http://yago-knowledge.org/resource/Electronics_technician
+Embryologist	http://yago-knowledge.org/resource/Embryologist
+Emergency physician	http://yago-knowledge.org/resource/Emergency_physician
+Emeritus	http://yago-knowledge.org/resource/Emeritus
+Emir	http://yago-knowledge.org/resource/Emir
+Emperor	http://yago-knowledge.org/resource/Emperor
+Employee	http://yago-knowledge.org/resource/Employee
+Empress consort	http://yago-knowledge.org/resource/Empress_consort
+Engineer	http://yago-knowledge.org/resource/Engineer
+Engineering technician	http://yago-knowledge.org/resource/Engineering_technician
+English teacher	http://yago-knowledge.org/resource/English_Teacher_Q101444631
+Engraver	http://yago-knowledge.org/resource/Engraver
+Entertainer	http://yago-knowledge.org/resource/Entertainer
+Entomologist	http://yago-knowledge.org/resource/Entomologist
+Environmentalist	http://yago-knowledge.org/resource/Environmentalist
+Envoy (title)	http://yago-knowledge.org/resource/Envoy_title
+Episcopal Co-Prince	http://yago-knowledge.org/resource/Episcopal_Co-Prince
+Esperantist	http://yago-knowledge.org/resource/Esperantist
+Essayist	http://yago-knowledge.org/resource/Essayist
+European champion	http://yago-knowledge.org/resource/European_Champion
+Evolutionary biologist	http://yago-knowledge.org/resource/Evolutionary_biologist
+Executioner	http://yago-knowledge.org/resource/Executioner
+Executive director	http://yago-knowledge.org/resource/Executive_director
+Executive officer	http://yago-knowledge.org/resource/Executive_officer
+Executive producer	http://yago-knowledge.org/resource/Executive_producer
+Experimental physicist	http://yago-knowledge.org/resource/Experimental_physicist
+Explorer	http://yago-knowledge.org/resource/Explorer
+FIFA referee	http://yago-knowledge.org/resource/FIFA_referee
+Factor (agent)	http://yago-knowledge.org/resource/Factor_agent
+Fan (person)	http://yago-knowledge.org/resource/Fan_person
+Fantasy author	http://yago-knowledge.org/resource/Fantasy_author
+Farmworker	http://yago-knowledge.org/resource/Farmworker
+Fashion designer	http://yago-knowledge.org/resource/Fashion_designer
+Fashion editor	http://yago-knowledge.org/resource/Fashion_editor
+Feminist	http://yago-knowledge.org/resource/Feminist
+Fetish model	http://yago-knowledge.org/resource/Fetish_model
+Fiddler	http://yago-knowledge.org/resource/Fiddler
+Film actor	http://yago-knowledge.org/resource/Film_actor
+Film critic	http://yago-knowledge.org/resource/Film_critic
+Film director	http://yago-knowledge.org/resource/Film_director
+Film editor	http://yago-knowledge.org/resource/Film_editor
+Film producer	http://yago-knowledge.org/resource/Film_producer
+Film scholar	http://yago-knowledge.org/resource/Film_scholar
+Film theorist	http://yago-knowledge.org/resource/Film_theorist
+Finance minister	http://yago-knowledge.org/resource/Finance_minister
+Financial analyst	http://yago-knowledge.org/resource/Financial_analyst
+Financier	http://yago-knowledge.org/resource/Financier
+Fireman (steam engine)	http://yago-knowledge.org/resource/Fireman_steam_engine
+Fisherman	http://yago-knowledge.org/resource/Fisherman
+Fishmonger	http://yago-knowledge.org/resource/Fishmonger
+Fitness model (person)	http://yago-knowledge.org/resource/Fitness_model_person
+Flautist	http://yago-knowledge.org/resource/Flautist
+Flight attendant	http://yago-knowledge.org/resource/Flight_attendant
+Flight instructor	http://yago-knowledge.org/resource/Flight_instructor
+Florist	http://yago-knowledge.org/resource/Florist
+Food critic	http://yago-knowledge.org/resource/Food_critic
+Foreign Service officer	http://yago-knowledge.org/resource/Foreign_Service_officer
+Foreign minister	http://yago-knowledge.org/resource/Foreign_minister
+Forensic scientist	http://yago-knowledge.org/resource/Forensic_scientist
+Forester	http://yago-knowledge.org/resource/Forester
+Fortune teller	http://yago-knowledge.org/resource/Fortune_teller
+Freedom fighter	http://yago-knowledge.org/resource/Freedom_fighter
+Freelancer	http://yago-knowledge.org/resource/Freelancer
+French horn player	http://yago-knowledge.org/resource/French_Horn_Player
+French resistance fighter	http://yago-knowledge.org/resource/French_Resistance_Fighter
+French teacher	http://yago-knowledge.org/resource/French_Teacher
+Functionary	http://yago-knowledge.org/resource/Functionary
+Funeral director	http://yago-knowledge.org/resource/Funeral_director
+Furrier	http://yago-knowledge.org/resource/Furrier
+Futurist	http://yago-knowledge.org/resource/Futurist
+Gaelic football player	http://yago-knowledge.org/resource/Gaelic_Football_Player
+Gaffer (occupation)	http://yago-knowledge.org/resource/Gaffer_occupation
+Game designer	http://yago-knowledge.org/resource/Game_designer
+Game show host	http://yago-knowledge.org/resource/Game_show_host
+Gamer	http://yago-knowledge.org/resource/Gamer
+Garden designer	http://yago-knowledge.org/resource/Garden_designer
+Gardener	http://yago-knowledge.org/resource/Gardener
+Geheimrat	http://yago-knowledge.org/resource/Geheimrat
+Gemologist	http://yago-knowledge.org/resource/Gemologist
+Genealogist	http://yago-knowledge.org/resource/Genealogist
+General counsel	http://yago-knowledge.org/resource/General_counsel
+General manager	http://yago-knowledge.org/resource/General_manager
+Geneticist	http://yago-knowledge.org/resource/Geneticist
+Gentry	http://yago-knowledge.org/resource/Gentry
+Geodesist	http://yago-knowledge.org/resource/Geodesist
+Geographer	http://yago-knowledge.org/resource/Geographer
+Geologist	http://yago-knowledge.org/resource/Geologist
+Geopolitical analyst	http://yago-knowledge.org/resource/Geopolitical_analyst
+Geotechnical engineer	http://yago-knowledge.org/resource/Geotechnical_engineer
+German teacher	http://yago-knowledge.org/resource/German_Teacher
+Germanist	http://yago-knowledge.org/resource/Germanist
+Gestapo employee	http://yago-knowledge.org/resource/Gestapo_Employee
+Ghostwriter	http://yago-knowledge.org/resource/Ghostwriter
+Glass engraver	http://yago-knowledge.org/resource/Glass_engraver
+Glazier	http://yago-knowledge.org/resource/Glazier
+Go player	http://yago-knowledge.org/resource/Go_player
+Goalkeeper coach	http://yago-knowledge.org/resource/Goalkeeper_coach
+God (male deity)	http://yago-knowledge.org/resource/God_male_deity
+Goldsmith	http://yago-knowledge.org/resource/Goldsmith
+Golfer	http://yago-knowledge.org/resource/Golfer
+Gothi	http://yago-knowledge.org/resource/Gothi
+Governess	http://yago-knowledge.org/resource/Governess
+Governor	http://yago-knowledge.org/resource/Governor
+Governor of Bermuda	http://yago-knowledge.org/resource/Governor_of_Bermuda
+Governor of Jamaica	http://yago-knowledge.org/resource/Governor_Of_Jamaica
+Governor of the Bank of England	http://yago-knowledge.org/resource/Governor_of_the_Bank_of_England
+Governor-general	http://yago-knowledge.org/resource/Governor-general
+Graffiti artist	http://yago-knowledge.org/resource/Graffiti_artist
+Grand Cordon of the Order of the Crown of Thailand	http://yago-knowledge.org/resource/Grand_Cordon_Of_The_Order_Of_The_Crown_Of_Thailand
+Grand Master of the Teutonic Knights	http://yago-knowledge.org/resource/Grand_Master_of_the_Teutonic_Order
+Grand ayatollah	http://yago-knowledge.org/resource/Grand_ayatollah
+Grand vizier	http://yago-knowledge.org/resource/Grand_vizier
+Graphic designer	http://yago-knowledge.org/resource/Graphic_designer
+Gravure idol	http://yago-knowledge.org/resource/Gravure_idol
+Greek-Catholic priest	http://yago-knowledge.org/resource/Greek-Catholic_Priest
+Grocer	http://yago-knowledge.org/resource/Grocer
+Guide	http://yago-knowledge.org/resource/Guide
+Guitarist	http://yago-knowledge.org/resource/Guitarist
+Gunsmith	http://yago-knowledge.org/resource/Gunsmith
+Guru	http://yago-knowledge.org/resource/Guru
+Gyōji	http://yago-knowledge.org/resource/Gyōji
+Hacker	http://yago-knowledge.org/resource/Hacker
+Hairdresser	http://yago-knowledge.org/resource/Hairdresser
+Handball player	http://yago-knowledge.org/resource/Handball_player
+Handicraft	http://yago-knowledge.org/resource/Handicraft
+Harpist	http://yago-knowledge.org/resource/Harpist
+Harpsichordist	http://yago-knowledge.org/resource/Harpsichordist
+Hawker (trade)	http://yago-knowledge.org/resource/Hawker_trade
+Hazzan	http://yago-knowledge.org/resource/Hazzan
+Head coach	http://yago-knowledge.org/resource/Head_coach
+Head of government	http://yago-knowledge.org/resource/Head_of_government
+Head of state	http://yago-knowledge.org/resource/Head_of_state
+Head teacher	http://yago-knowledge.org/resource/Head_teacher
+Health economist	http://yago-knowledge.org/resource/Health_economist
+Hebraist	http://yago-knowledge.org/resource/Hebraist
+Hegumen	http://yago-knowledge.org/resource/Hegumen
+Herald	http://yago-knowledge.org/resource/Herald
+Herder	http://yago-knowledge.org/resource/Herder
+Hermit	http://yago-knowledge.org/resource/Hermit
+Hero of Socialist Labour	http://yago-knowledge.org/resource/Hero_of_Socialist_Labour
+Hero of Ukraine	http://yago-knowledge.org/resource/Hero_of_Ukraine
+Hero of the Soviet Union	http://yago-knowledge.org/resource/Hero_of_the_Soviet_Union
+Hieromonk	http://yago-knowledge.org/resource/Hieromonk
+High Court judge (England and Wales)	http://yago-knowledge.org/resource/High_Court_judge_England_and_Wales
+High King of Ireland	http://yago-knowledge.org/resource/High_King_of_Ireland
+High Sheriff of Cumberland	http://yago-knowledge.org/resource/Sheriff_of_Cumberland
+High Sheriff of Denbighshire	http://yago-knowledge.org/resource/High_Sheriff_of_Denbighshire
+High Sheriff of Devon	http://yago-knowledge.org/resource/High_Sheriff_of_Devon
+High Sheriff of Essex	http://yago-knowledge.org/resource/High_Sheriff_of_Essex
+High Sheriff of Kent	http://yago-knowledge.org/resource/High_Sheriff_of_Kent
+High Sheriff of Norfolk	http://yago-knowledge.org/resource/High_Sheriff_of_Norfolk
+High Sheriff of Northamptonshire	http://yago-knowledge.org/resource/High_Sheriff_of_Northamptonshire
+High Sheriff of Oxfordshire	http://yago-knowledge.org/resource/High_Sheriff_of_Oxfordshire
+High Sheriff of Radnorshire	http://yago-knowledge.org/resource/High_Sheriff_of_Radnorshire
+High Sheriff of Rutland	http://yago-knowledge.org/resource/High_Sheriff_of_Rutland
+High Sheriff of Yorkshire	http://yago-knowledge.org/resource/Sheriff_of_Yorkshire
+High commissioner (Commonwealth)	http://yago-knowledge.org/resource/High_commissioner_Commonwealth
+High sheriff	http://yago-knowledge.org/resource/High_sheriff
+Hispanist	http://yago-knowledge.org/resource/Hispanist
+Historian	http://yago-knowledge.org/resource/Historian
+History teacher	http://yago-knowledge.org/resource/History_teacher
+Hofmeister (office)	http://yago-knowledge.org/resource/Hofmeister_office
+Homemaker	http://yago-knowledge.org/resource/Homemaker
+Homeopath	http://yago-knowledge.org/resource/Homeopath
+Honorary consul	http://yago-knowledge.org/resource/Honorary_consul
+Horn player	http://yago-knowledge.org/resource/Horn_player
+Horse trainer	http://yago-knowledge.org/resource/Horse_trainer
+Horse-breeder	http://yago-knowledge.org/resource/Horse-breeder
+Horticulturist	http://yago-knowledge.org/resource/Horticulturist
+Hotel manager	http://yago-knowledge.org/resource/Hotel_manager
+Housekeeper (domestic worker)	http://yago-knowledge.org/resource/Housekeeper_domestic_worker
+Housewife	http://yago-knowledge.org/resource/Housewife
+Human rights defender	http://yago-knowledge.org/resource/Human_rights_defender
+Humorist	http://yago-knowledge.org/resource/Humorist
+Hymnwriter	http://yago-knowledge.org/resource/Hymnwriter
+IT consultant	http://yago-knowledge.org/resource/It_Consultant
+IT specialist	http://yago-knowledge.org/resource/It_Specialist
+Ice dancer	http://yago-knowledge.org/resource/Ice_dancer
+Ice hockey player	http://yago-knowledge.org/resource/Ice_hockey_player
+Illustrator	http://yago-knowledge.org/resource/Illustrator
+Imam	http://yago-knowledge.org/resource/Imam
+Impostor	http://yago-knowledge.org/resource/Impostor
+Impresario	http://yago-knowledge.org/resource/Impresario
+Impressionist (entertainment)	http://yago-knowledge.org/resource/Impressionist_entertainment
+Indologist	http://yago-knowledge.org/resource/Indologist
+Industrial engineer	http://yago-knowledge.org/resource/Industrial_engineer
+Influencer	http://yago-knowledge.org/resource/Influencer
+Informant	http://yago-knowledge.org/resource/Informant
+Information professional	http://yago-knowledge.org/resource/Information_professional
+Information scientist	http://yago-knowledge.org/resource/Information_scientist
+Inker	http://yago-knowledge.org/resource/Inker
+Innovator	http://yago-knowledge.org/resource/Innovator
+Inquisitor	http://yago-knowledge.org/resource/Inquisitor
+Inspector general	http://yago-knowledge.org/resource/Inspector_general
+Instrumentalist	http://yago-knowledge.org/resource/Instrumentalist
+Insurance broker	http://yago-knowledge.org/resource/Insurance_broker
+Intellectual	http://yago-knowledge.org/resource/Intellectual
+Intelligence officer	http://yago-knowledge.org/resource/Intelligence_officer
+Intendant	http://yago-knowledge.org/resource/Intendant
+Interior minister	http://yago-knowledge.org/resource/Interior_minister
+Internet celebrity	http://yago-knowledge.org/resource/Internet_celebrity
+Investigative journalist	http://yago-knowledge.org/resource/Investigative_journalist
+Investor	http://yago-knowledge.org/resource/Investor
+Ironmaster	http://yago-knowledge.org/resource/Ironmaster
+Ironworker	http://yago-knowledge.org/resource/Ironworker
+Islamic jurist	http://yago-knowledge.org/resource/Faqīh
+Islamicist	http://yago-knowledge.org/resource/Islamicist
+Japanese idol	http://yago-knowledge.org/resource/Japanese_idol
+Jazz drummer	http://yago-knowledge.org/resource/Jazz_drummer
+Jazz guitarist	http://yago-knowledge.org/resource/Jazz_guitarist
+Jazz musician	http://yago-knowledge.org/resource/Jazz_musician
+Jazz pianist	http://yago-knowledge.org/resource/Jazz_pianist
+Jazz saxophonist	http://yago-knowledge.org/resource/Jazz_saxophonist
+Jester	http://yago-knowledge.org/resource/Jester
+Jewelry designer	http://yago-knowledge.org/resource/Jewelry_designer
+Jiedushi	http://yago-knowledge.org/resource/Jiedushi
+Jockey	http://yago-knowledge.org/resource/Jockey
+Joiner	http://yago-knowledge.org/resource/Joiner
+Journalist	http://yago-knowledge.org/resource/Journalist
+Judaic scholar	http://yago-knowledge.org/resource/Judaic_Scholar
+Judge	http://yago-knowledge.org/resource/Judge
+Judge royal	http://yago-knowledge.org/resource/Judge_royal
+Judicial officer	http://yago-knowledge.org/resource/Judicial_officer
+Judicial vicar	http://yago-knowledge.org/resource/Judicial_vicar
+Jurist	http://yago-knowledge.org/resource/Jurist
+Justice minister	http://yago-knowledge.org/resource/Justice_minister
+Justice of the peace	http://yago-knowledge.org/resource/Justice_of_the_peace
+Justiciar	http://yago-knowledge.org/resource/Justiciar
+Kabbalist	http://yago-knowledge.org/resource/Kabbalist
+Kammermusiker	http://yago-knowledge.org/resource/Kammermusiker
+Kapellmeister	http://yago-knowledge.org/resource/Kapellmeister
+Keyboardist	http://yago-knowledge.org/resource/Keyboardist
+Khagan	http://yago-knowledge.org/resource/Khagan
+Khan (title)	http://yago-knowledge.org/resource/Khan_title
+King	http://yago-knowledge.org/resource/King
+King of Anuradhapura	http://yago-knowledge.org/resource/King_Of_Anuradhapura
+King of Assyria	http://yago-knowledge.org/resource/King_of_Assyria
+King of Kush	http://yago-knowledge.org/resource/King_Of_Kush
+King of Munster	http://yago-knowledge.org/resource/King_Of_Munster
+Knight	http://yago-knowledge.org/resource/Knight
+Knight of the Garter	http://yago-knowledge.org/resource/Knight_Of_The_Garter
+Knight of the Military Order of William, 4th class	http://yago-knowledge.org/resource/Knight_Of_The_Military_Order_Of_William_4Th_Class
+Knight of the Order of Christ	http://yago-knowledge.org/resource/Knight_Of_The_Order_Of_Christ
+Knight of the Order of Polonia Restituta	http://yago-knowledge.org/resource/Knight_Of_The_Order_Of_Polonia_Restituta
+Knight of the Order of the Dannebrog	http://yago-knowledge.org/resource/Knight_Of_The_Order_Of_The_Dannebrog
+Knight of the Order of the Elephant	http://yago-knowledge.org/resource/Knight_of_the_Elephant
+Knyaz	http://yago-knowledge.org/resource/Knyaz
+Kuni no miyatsuko	http://yago-knowledge.org/resource/Kuni_no_miyatsuko
+Laboratory technician	http://yago-knowledge.org/resource/Laboratory_technician
+Laborer	http://yago-knowledge.org/resource/Laborer
+Lady-in-waiting	http://yago-knowledge.org/resource/Lady-in-waiting
+Landesrat	http://yago-knowledge.org/resource/Landesrat
+Landscape architect	http://yago-knowledge.org/resource/Landscape_architect
+Latin Catholic priest	http://yago-knowledge.org/resource/Latin_Catholic_Priest
+Law clerk	http://yago-knowledge.org/resource/Law_clerk
+Lawspeaker	http://yago-knowledge.org/resource/Lawspeaker
+Lead vocalist	http://yago-knowledge.org/resource/Lead_vocalist
+Lector (academics)	http://yago-knowledge.org/resource/Lector_academics
+Lecturer	http://yago-knowledge.org/resource/Lecturer
+Legal profession	http://yago-knowledge.org/resource/Legal_profession
+Legate (ancient Rome)	http://yago-knowledge.org/resource/Legate_ancient_Rome
+Legionnaire of Legion of Merit	http://yago-knowledge.org/resource/Legionnaire_Of_Legion_Of_Merit
+Legislator	http://yago-knowledge.org/resource/Legislator
+Lensmann	http://yago-knowledge.org/resource/Lensmann
+Lepidopterist	http://yago-knowledge.org/resource/Lepidopterist
+Letterer	http://yago-knowledge.org/resource/Letterer
+Lexicographer	http://yago-knowledge.org/resource/Lexicographer
+Library curator	http://yago-knowledge.org/resource/Library_curator
+Librettist	http://yago-knowledge.org/resource/Librettist
+Lieutenant	http://yago-knowledge.org/resource/Lieutenant
+Lieutenant Governor of Nova Scotia	http://yago-knowledge.org/resource/Lieutenant_Governor_of_Nova_Scotia
+Lieutenant general	http://yago-knowledge.org/resource/Lieutenant_general
+Lifeguard	http://yago-knowledge.org/resource/Lifeguard
+Line producer	http://yago-knowledge.org/resource/Line_producer
+Linguist	http://yago-knowledge.org/resource/Linguist
+Literary agent	http://yago-knowledge.org/resource/Literary_agent
+Literary editor	http://yago-knowledge.org/resource/Literary_editor
+Lobbyist	http://yago-knowledge.org/resource/Lobbyist
+Location manager	http://yago-knowledge.org/resource/Location_manager
+Locksmith	http://yago-knowledge.org/resource/Locksmith
+Logician	http://yago-knowledge.org/resource/Logician
+Lord Marshal (Sweden)	http://yago-knowledge.org/resource/Lord_Marshal_Sweden
+Lord Mayor of Cardiff	http://yago-knowledge.org/resource/Lord_Mayor_of_Cardiff
+Lord Mayor of Dublin	http://yago-knowledge.org/resource/Lord_Mayor_of_Dublin
+Lord Provost of Edinburgh	http://yago-knowledge.org/resource/Lord_Provost_of_Edinburgh
+Lord of the manor	http://yago-knowledge.org/resource/Lord_of_the_manor
+Lumberjack	http://yago-knowledge.org/resource/Lumberjack
+Lutenist	http://yago-knowledge.org/resource/Lutenist
+Lutheran pastor	http://yago-knowledge.org/resource/Lutheran_Pastor
+Lutheran theologian	http://yago-knowledge.org/resource/Lutheran_Theologian
+Luthier	http://yago-knowledge.org/resource/Luthier
+Lyricist	http://yago-knowledge.org/resource/Lyricist
+MC (hip hop)	http://yago-knowledge.org/resource/MC_hip_hop
+Machinist	http://yago-knowledge.org/resource/Machinist
+Maestro	http://yago-knowledge.org/resource/Maestro
+Magician (paranormal)	http://yago-knowledge.org/resource/Magician_paranormal
+Magister equitum	http://yago-knowledge.org/resource/Magister_equitum
+Magister militum	http://yago-knowledge.org/resource/Magister_militum
+Magistrate	http://yago-knowledge.org/resource/Magistrate
+Maid	http://yago-knowledge.org/resource/Maid
+Mail carrier	http://yago-knowledge.org/resource/Mail_carrier
+Major (rank)	http://yago-knowledge.org/resource/Major_rank
+Major general	http://yago-knowledge.org/resource/Major_general
+Make-up artist	http://yago-knowledge.org/resource/Make-up_artist
+Manager (association football)	http://yago-knowledge.org/resource/Manager_association_football
+Mandarin (bureaucrat)	http://yago-knowledge.org/resource/Mandarin_bureaucrat
+Manga artist	http://yago-knowledge.org/resource/Manga_artist
+Maquis (World War II)	http://yago-knowledge.org/resource/Maquis_World_War_II
+Margrave	http://yago-knowledge.org/resource/Margrave
+Marine biologist	http://yago-knowledge.org/resource/Marine_biologist
+Marine officer	http://yago-knowledge.org/resource/Marine_Officer
+Marineoffizier	http://yago-knowledge.org/resource/Marineoffizier
+Maritime pilot	http://yago-knowledge.org/resource/Maritime_pilot
+Marketer	http://yago-knowledge.org/resource/Marketer
+Marquess	http://yago-knowledge.org/resource/Marquess
+Massage therapist	http://yago-knowledge.org/resource/Massage_therapist
+Master craftsman	http://yago-knowledge.org/resource/Master_craftsman
+Master mariner	http://yago-knowledge.org/resource/Master_mariner
+Master of ceremonies	http://yago-knowledge.org/resource/Master_of_ceremonies
+Mastering engineer	http://yago-knowledge.org/resource/Mastering_engineer
+Matador	http://yago-knowledge.org/resource/Matador
+Mathematical physicist	http://yago-knowledge.org/resource/Mathematical_physicist
+Mathematician	http://yago-knowledge.org/resource/Mathematician
+Matron	http://yago-knowledge.org/resource/Matron
+Mayor	http://yago-knowledge.org/resource/Mayor
+Mayor of Antwerp	http://yago-knowledge.org/resource/Mayor_Of_Antwerp
+Mayor of Galway	http://yago-knowledge.org/resource/Mayor_of_Galway
+Mayor of Lisbon	http://yago-knowledge.org/resource/Mayor_Of_Lisbon
+Mechanic	http://yago-knowledge.org/resource/Mechanic
+Mechanical engineer	http://yago-knowledge.org/resource/Mechanical_engineer
+Mechanician	http://yago-knowledge.org/resource/Mechanician
+Medalist	http://yago-knowledge.org/resource/Medalist
+Medical director	http://yago-knowledge.org/resource/Medical_director
+Medical laboratory scientist	http://yago-knowledge.org/resource/Medical_laboratory_scientist
+Medical physicist	http://yago-knowledge.org/resource/Medical_physicist
+Medical technologist	http://yago-knowledge.org/resource/Medical_technologist
+Medium (spirituality)	http://yago-knowledge.org/resource/Medium_spirituality
+Member of the Chhattisgarh Legislative Assembly	http://yago-knowledge.org/resource/Member_Of_The_Chhattisgarh_Legislative_Assembly
+Member of the Gujarat Legislative Assembly	http://yago-knowledge.org/resource/Member_Of_The_Gujarat_Legislative_Assembly
+Member of the Karnataka Legislative Assembly	http://yago-knowledge.org/resource/Member_Of_The_Karnataka_Legislative_Assembly
+Member of the Legislative Assembly (India)	http://yago-knowledge.org/resource/Member_of_the_Legislative_Assembly_India
+Member of the London Assembly	http://yago-knowledge.org/resource/Member_Of_The_London_Assembly
+Member of the National Assembly	http://yago-knowledge.org/resource/Member_Of_The_National_Assembly_Q17510786
+Member of the Parliament of Catalonia	http://yago-knowledge.org/resource/Member_Of_The_Parliament_Of_Catalonia
+Member of the Rajasthan Legislative Assembly	http://yago-knowledge.org/resource/Member_Of_The_Rajasthan_Legislative_Assembly
+Member of the Senate of Pakistan	http://yago-knowledge.org/resource/Member_of_the_Senate_of_Pakistan
+Mentalist	http://yago-knowledge.org/resource/Mentalist
+Mercenary	http://yago-knowledge.org/resource/Mercenary
+Merchant	http://yago-knowledge.org/resource/Merchant
+Metahuman	http://yago-knowledge.org/resource/Metahuman
+Meteorologist	http://yago-knowledge.org/resource/Meteorologist
+Metrologist	http://yago-knowledge.org/resource/Metrologist
+Metropolitan bishop	http://yago-knowledge.org/resource/Metropolitan_bishop
+Microbiologist	http://yago-knowledge.org/resource/Microbiologist
+Microscopist	http://yago-knowledge.org/resource/Microscopist
+Militant	http://yago-knowledge.org/resource/Militant
+Military attaché	http://yago-knowledge.org/resource/Military_attaché
+Military tribune	http://yago-knowledge.org/resource/Military_tribune
+Military volunteer	http://yago-knowledge.org/resource/Military_volunteer
+Militia	http://yago-knowledge.org/resource/Militia
+Miller	http://yago-knowledge.org/resource/Miller
+Mining engineer	http://yago-knowledge.org/resource/Mining_engineer
+Minister (government)	http://yago-knowledge.org/resource/Minister_government
+Minister of Agriculture and Food (Norway)	http://yago-knowledge.org/resource/Minister_of_Agriculture_and_Food_Norway
+Minister of Construction	http://yago-knowledge.org/resource/Minister_Of_Construction_Q11065521
+Minister of Defence (Norway)	http://yago-knowledge.org/resource/Minister_of_Defence_Norway
+Minister of Education	http://yago-knowledge.org/resource/Minister_Of_Education_Q23901442
+Minister of Finance	http://yago-knowledge.org/resource/Minister_Of_Finance_Q20677341
+Minister of Foreign Affairs (Portugal)	http://yago-knowledge.org/resource/Minister_of_Foreign_Affairs_Portugal
+Minister of Foreign Affairs of Ecuador	http://yago-knowledge.org/resource/Minister_Of_Foreign_Affairs_Of_Ecuador
+Minister of Justice	http://yago-knowledge.org/resource/Minister_Of_Justice_Q10896986
+Minister of Public Works (South Australia)	http://yago-knowledge.org/resource/Minister_of_Public_Works_South_Australia
+Minister of State	http://yago-knowledge.org/resource/Minister_of_State
+Minister of War (France)	http://yago-knowledge.org/resource/Minister_of_War_France
+Minister of health	http://yago-knowledge.org/resource/Minister_of_health
+Minister of labour	http://yago-knowledge.org/resource/Minister_of_labour
+Minister without portfolio	http://yago-knowledge.org/resource/Minister_without_portfolio
+Mixing engineer	http://yago-knowledge.org/resource/Mixing_engineer
+Model (person)	http://yago-knowledge.org/resource/Model_person
+Model maker	http://yago-knowledge.org/resource/Model_maker
+Monarch	http://yago-knowledge.org/resource/Monarch
+Moneyer	http://yago-knowledge.org/resource/Moneyer
+Motivational speaker	http://yago-knowledge.org/resource/Motivational_speaker
+Mountain guide	http://yago-knowledge.org/resource/Mountain_guide
+Mufti	http://yago-knowledge.org/resource/Mufti
+Muhaddith	http://yago-knowledge.org/resource/Muhaddith
+Mujahideen	http://yago-knowledge.org/resource/Mujahideen
+Multi-instrumentalist	http://yago-knowledge.org/resource/Multi-instrumentalist
+Municipal clerk	http://yago-knowledge.org/resource/Municipal_clerk
+Muralist	http://yago-knowledge.org/resource/Muralist
+Murderer	http://yago-knowledge.org/resource/Murderer
+Music critic	http://yago-knowledge.org/resource/Music_critic
+Music director	http://yago-knowledge.org/resource/Music_director
+Music editor (filmmaking)	http://yago-knowledge.org/resource/Music_editor_filmmaking
+Music executive	http://yago-knowledge.org/resource/Music_executive
+Music promoter	http://yago-knowledge.org/resource/Music_promoter
+Music teacher	http://yago-knowledge.org/resource/Music_teacher
+Music theorist	http://yago-knowledge.org/resource/Music_theorist
+Music video director	http://yago-knowledge.org/resource/Music_video_director
+Musician	http://yago-knowledge.org/resource/Musician
+Musicologist	http://yago-knowledge.org/resource/Musicologist
+Myriapodologist	http://yago-knowledge.org/resource/Myriapodologist
+Mythological king	http://yago-knowledge.org/resource/Mythological_king
+NASCAR team owner	http://yago-knowledge.org/resource/Nascar_Team_Owner
+Nanny	http://yago-knowledge.org/resource/Nanny
+Nanoscientist	http://yago-knowledge.org/resource/Nanoscientist
+National Hero of Indonesia	http://yago-knowledge.org/resource/National_Hero_of_Indonesia
+National People's Congress deputy	http://yago-knowledge.org/resource/National_People_S_Congress_Deputy
+Naturalist	http://yago-knowledge.org/resource/Naturalist
+Naval aviator (United States)	http://yago-knowledge.org/resource/Naval_aviator_United_States
+Naval officer	http://yago-knowledge.org/resource/Naval_officer
+Naval surgeon	http://yago-knowledge.org/resource/Naval_surgeon
+Navigator	http://yago-knowledge.org/resource/Navigator
+Neuropsychologist	http://yago-knowledge.org/resource/Neuropsychologist
+Neuroscientist	http://yago-knowledge.org/resource/Neuroscientist
+New Testament scholar	http://yago-knowledge.org/resource/New_Testament_Scholar
+New media artist	http://yago-knowledge.org/resource/New_media_artist
+News presenter	http://yago-knowledge.org/resource/News_presenter
+Ninja	http://yago-knowledge.org/resource/Ninja
+Non-executive director	http://yago-knowledge.org/resource/Non-executive_director
+Notary	http://yago-knowledge.org/resource/Notary
+Novelist	http://yago-knowledge.org/resource/Novelist
+Nuclear engineer	http://yago-knowledge.org/resource/Nuclear_engineer
+Numismatist	http://yago-knowledge.org/resource/Numismatist
+Nurse educator	http://yago-knowledge.org/resource/Nurse_educator
+Nurse scientist	http://yago-knowledge.org/resource/Nurse_scientist
+Nōgaku artist	http://yago-knowledge.org/resource/Nōgaku_Artist
+Oberstudienrat	http://yago-knowledge.org/resource/Oberstudienrat
+Oboist	http://yago-knowledge.org/resource/Oboist
+Observer (meteorological)	http://yago-knowledge.org/resource/Observer_meteorological
+Occultist	http://yago-knowledge.org/resource/Occultist
+Oceanographer	http://yago-knowledge.org/resource/Oceanographer
+Officer (armed forces)	http://yago-knowledge.org/resource/Officer_armed_forces
+Ombudsman	http://yago-knowledge.org/resource/Ombudsman
+Online streamer	http://yago-knowledge.org/resource/Online_streamer
+Opera singer	http://yago-knowledge.org/resource/Opera_singer
+Operator (profession)	http://yago-knowledge.org/resource/Operator_profession
+Oracle	http://yago-knowledge.org/resource/Oracle
+Orator	http://yago-knowledge.org/resource/Orator
+Order of St. Vladimir, 3rd class	http://yago-knowledge.org/resource/Order_Of_St_Vladimir_3Rd_Class
+Organist	http://yago-knowledge.org/resource/Organist
+Ornithologist	http://yago-knowledge.org/resource/Ornithologist
+Orthodox theologian	http://yago-knowledge.org/resource/Orthodox_theologian
+Owarai tarento	http://yago-knowledge.org/resource/Owarai_tarento
+Pacifist	http://yago-knowledge.org/resource/Pacifist
+Page (servant)	http://yago-knowledge.org/resource/Page_servant
+Painter	http://yago-knowledge.org/resource/Painter
+Paleontologist	http://yago-knowledge.org/resource/Paleontologist
+Pamphleteer	http://yago-knowledge.org/resource/Pamphleteer
+Pan American champion	http://yago-knowledge.org/resource/Pan_American_Champion
+Papermaker	http://yago-knowledge.org/resource/Papermaker
+Papyrologist	http://yago-knowledge.org/resource/Papyrologist
+Paralegal	http://yago-knowledge.org/resource/Paralegal
+Paralympic silver medal	http://yago-knowledge.org/resource/Paralympic_Silver_Medal
+Park ranger	http://yago-knowledge.org/resource/Park_ranger
+Partisan (military)	http://yago-knowledge.org/resource/Partisan_military
+Party leader	http://yago-knowledge.org/resource/Party_leader
+Party organizer	http://yago-knowledge.org/resource/Party_organizer
+Party secretary	http://yago-knowledge.org/resource/Party_secretary
+Pastry chef	http://yago-knowledge.org/resource/Pastry_chef
+Patriarch of Alexandria	http://yago-knowledge.org/resource/Patriarch_of_Alexandria
+Patriarch of Aquileia	http://yago-knowledge.org/resource/Patriarch_Of_Aquileia
+Patron of the arts	http://yago-knowledge.org/resource/Patron_of_the_arts
+Peace activist	http://yago-knowledge.org/resource/Peace_activist
+Peasant	http://yago-knowledge.org/resource/Peasant
+Pedagogue	http://yago-knowledge.org/resource/Pedagogue
+Peddler	http://yago-knowledge.org/resource/Peddler
+Pensioner	http://yago-knowledge.org/resource/Pensioner
+People's Deputy of Ukraine	http://yago-knowledge.org/resource/People_s_Deputy_of_Ukraine
+Percussionist	http://yago-knowledge.org/resource/Percussionist
+Performance artist	http://yago-knowledge.org/resource/Performance_artist
+Performing artist	http://yago-knowledge.org/resource/Performing_artist
+Perfumer	http://yago-knowledge.org/resource/Perfumer
+Permanent Secretary (Denmark)	http://yago-knowledge.org/resource/Permanent_Secretary_Denmark
+Permanent representative to the United Nations	http://yago-knowledge.org/resource/Permanent_representative_to_the_United_Nations
+Personal assistant	http://yago-knowledge.org/resource/Personal_assistant
+Petroleum geologist	http://yago-knowledge.org/resource/Petroleum_geologist
+Pharmacologist	http://yago-knowledge.org/resource/Pharmacologist
+Philanthropist	http://yago-knowledge.org/resource/Philanthropist
+Philologist	http://yago-knowledge.org/resource/Philologist
+Philosopher	http://yago-knowledge.org/resource/Philosopher
+Philosopher of law	http://yago-knowledge.org/resource/Philosopher_of_law
+Philosopher of science	http://yago-knowledge.org/resource/Philosopher_of_science
+Photographer	http://yago-knowledge.org/resource/Photographer
+Photojournalist	http://yago-knowledge.org/resource/Photojournalist
+Physical chemist	http://yago-knowledge.org/resource/Physical_chemist
+Physical education teacher	http://yago-knowledge.org/resource/Physical_education_teacher
+Physician writer	http://yago-knowledge.org/resource/Physician_writer
+Physician-scientist	http://yago-knowledge.org/resource/Physician-scientist
+Physicist	http://yago-knowledge.org/resource/Physicist
+Physiologist	http://yago-knowledge.org/resource/Physiologist
+Pianist	http://yago-knowledge.org/resource/Pianist
+Piano teacher	http://yago-knowledge.org/resource/Piano_teacher
+Pilgrim	http://yago-knowledge.org/resource/Pilgrim
+Pirate	http://yago-knowledge.org/resource/Pirate
+Plant breeder	http://yago-knowledge.org/resource/Plant_breeder
+Plant geneticist	http://yago-knowledge.org/resource/Plant_geneticist
+Plasterer	http://yago-knowledge.org/resource/Plasterer
+Playback singer	http://yago-knowledge.org/resource/Playback_singer
+Playwright	http://yago-knowledge.org/resource/Playwright
+Plumber	http://yago-knowledge.org/resource/Plumber
+Podcaster	http://yago-knowledge.org/resource/Podcaster
+Poet	http://yago-knowledge.org/resource/Poet
+Police commissioner	http://yago-knowledge.org/resource/Police_commissioner
+Police officer	http://yago-knowledge.org/resource/Police_officer
+Political activist	http://yago-knowledge.org/resource/Political_activist
+Political analyst	http://yago-knowledge.org/resource/Political_analyst
+Political candidate	http://yago-knowledge.org/resource/Political_candidate
+Political commissar	http://yago-knowledge.org/resource/Political_commissar
+Political historian	http://yago-knowledge.org/resource/Political_historian
+Political pundit	http://yago-knowledge.org/resource/Political_pundit
+Political scientist	http://yago-knowledge.org/resource/Political_scientist
+Political theorist	http://yago-knowledge.org/resource/Political_theorist
+Politician	http://yago-knowledge.org/resource/Politician
+Polyglot	http://yago-knowledge.org/resource/Polyglot
+Polygraph (author)	http://yago-knowledge.org/resource/Polygraph_author
+Polymath	http://yago-knowledge.org/resource/Polymath
+Pop singer	http://yago-knowledge.org/resource/Pop_singer
+Pope	http://yago-knowledge.org/resource/Pope
+Pornographic film actor	http://yago-knowledge.org/resource/Pornographic_film_actor
+Postal worker	http://yago-knowledge.org/resource/Postal_worker
+Poster artist	http://yago-knowledge.org/resource/Poster_artist
+Postmaster	http://yago-knowledge.org/resource/Postmaster
+Praefectus urbi	http://yago-knowledge.org/resource/Praefectus_urbi
+Praetor	http://yago-knowledge.org/resource/Praetor
+Praetorian prefect	http://yago-knowledge.org/resource/Praetorian_prefect
+Preacher	http://yago-knowledge.org/resource/Preacher
+Precentor	http://yago-knowledge.org/resource/Precentor
+Preceptor	http://yago-knowledge.org/resource/Preceptor
+Prefect	http://yago-knowledge.org/resource/Prefect
+President (corporate title)	http://yago-knowledge.org/resource/President_corporate_title
+President of Communal Council	http://yago-knowledge.org/resource/President_Of_Communal_Council
+President of the Council	http://yago-knowledge.org/resource/President_Of_The_Council
+Press agent	http://yago-knowledge.org/resource/Press_agent
+Press secretary	http://yago-knowledge.org/resource/Press_secretary
+Pretender	http://yago-knowledge.org/resource/Pretender
+Prime Minister of Japan	http://yago-knowledge.org/resource/Prime_Minister_of_Japan
+Prime Minister of the United Kingdom	http://yago-knowledge.org/resource/Prime_Minister_of_the_United_Kingdom
+Prime minister	http://yago-knowledge.org/resource/Prime_minister
+Prince	http://yago-knowledge.org/resource/Prince
+Prince-bishop	http://yago-knowledge.org/resource/Prince-bishop
+Princess	http://yago-knowledge.org/resource/Princess
+Principal (academia)	http://yago-knowledge.org/resource/Principal_academia
+Principal dancer	http://yago-knowledge.org/resource/Principal_dancer
+Principal investigator	http://yago-knowledge.org/resource/Principal_investigator
+Printmaker	http://yago-knowledge.org/resource/Printmaker
+Prison officer	http://yago-knowledge.org/resource/Prison_officer
+Prison warden	http://yago-knowledge.org/resource/Prison_warden
+Private investigator	http://yago-knowledge.org/resource/Private_investigator
+Private secretary	http://yago-knowledge.org/resource/Private_secretary
+Privateer	http://yago-knowledge.org/resource/Privateer
+Proconsul	http://yago-knowledge.org/resource/Proconsul
+Procureur général	http://yago-knowledge.org/resource/Procureur_général
+Product manager	http://yago-knowledge.org/resource/Product_manager
+Production assistant	http://yago-knowledge.org/resource/Production_assistant
+Production coordinator	http://yago-knowledge.org/resource/Production_coordinator
+Production designer	http://yago-knowledge.org/resource/Production_designer
+Production sound mixer	http://yago-knowledge.org/resource/Production_sound_mixer
+Professional gamer	http://yago-knowledge.org/resource/Professional_gamer
+Professional golfer	http://yago-knowledge.org/resource/Professional_golfer
+Professor	http://yago-knowledge.org/resource/Professor
+Professor (highest academic rank)	http://yago-knowledge.org/resource/Professor_highest_academic_rank
+Professor emeritus	http://yago-knowledge.org/resource/Professor_emeritus
+Program director	http://yago-knowledge.org/resource/Program_director
+Programmer	http://yago-knowledge.org/resource/Programmer
+Project manager	http://yago-knowledge.org/resource/Project_manager
+Promoter (entertainment)	http://yago-knowledge.org/resource/Promoter_entertainment
+Propagandist	http://yago-knowledge.org/resource/Propagandist
+Property master	http://yago-knowledge.org/resource/Property_master
+Prophet	http://yago-knowledge.org/resource/Prophet
+Protestant theologian	http://yago-knowledge.org/resource/Protestant_Theologian
+Protistologist	http://yago-knowledge.org/resource/Protistologist
+Protoiereus	http://yago-knowledge.org/resource/Protoiereus
+Provincial superior	http://yago-knowledge.org/resource/Provincial_superior
+Provost (education)	http://yago-knowledge.org/resource/Provost_education
+Provost of Aberdeen	http://yago-knowledge.org/resource/Provost_Of_Aberdeen
+Psychic	http://yago-knowledge.org/resource/Psychic
+Psycholinguist	http://yago-knowledge.org/resource/Psycholinguist
+Public Prosecutor (France)	http://yago-knowledge.org/resource/Public_Prosecutor_France
+Public relations officer	http://yago-knowledge.org/resource/Public_relations_officer
+Publicist	http://yago-knowledge.org/resource/Publicist
+Pundit	http://yago-knowledge.org/resource/Pundit
+Puppet designer	http://yago-knowledge.org/resource/Puppet_designer
+Puppeteer	http://yago-knowledge.org/resource/Puppeteer
+Qadi	http://yago-knowledge.org/resource/Qadi
+Quaestor	http://yago-knowledge.org/resource/Quaestor
+Quantity surveyor	http://yago-knowledge.org/resource/Quantity_surveyor
+Queen consort	http://yago-knowledge.org/resource/Queen_consort
+Queen regnant	http://yago-knowledge.org/resource/Queen_regnant
+Qāriʾ	http://yago-knowledge.org/resource/Qāriʾ
+Rabbi	http://yago-knowledge.org/resource/Rabbi
+Racing driver	http://yago-knowledge.org/resource/Racing_driver
+Radio operator	http://yago-knowledge.org/resource/Radio_operator
+Radio personality	http://yago-knowledge.org/resource/Radio_personality
+Radio producer	http://yago-knowledge.org/resource/Radio_producer
+Radiographer	http://yago-knowledge.org/resource/Radiographer
+Rapper	http://yago-knowledge.org/resource/Rapper
+Real estate agent	http://yago-knowledge.org/resource/Real_estate_agent
+Rebbe	http://yago-knowledge.org/resource/Rebbe
+Recluse	http://yago-knowledge.org/resource/Recluse
+Record producer	http://yago-knowledge.org/resource/Record_producer
+Recorder (judge)	http://yago-knowledge.org/resource/Recorder_judge
+Recorder player	http://yago-knowledge.org/resource/Recorder_player
+Recording artist	http://yago-knowledge.org/resource/Recording_artist
+Rector (academia)	http://yago-knowledge.org/resource/Rector_academia
+Referee (association football)	http://yago-knowledge.org/resource/Referee_association_football
+Regent	http://yago-knowledge.org/resource/Regent
+Regierungspräsident (Germany)	http://yago-knowledge.org/resource/Regierungspräsident_Germany
+Renaissance humanist	http://yago-knowledge.org/resource/Renaissance_Humanist
+Reporter	http://yago-knowledge.org/resource/Reporter
+Rescuer	http://yago-knowledge.org/resource/Rescuer
+Research assistant	http://yago-knowledge.org/resource/Research_assistant
+Research associate	http://yago-knowledge.org/resource/Research_associate
+Research professor	http://yago-knowledge.org/resource/Research_professor
+Respondent	http://yago-knowledge.org/resource/Respondent
+Retailer	http://yago-knowledge.org/resource/Retailer
+Revolutionary	http://yago-knowledge.org/resource/Revolutionary
+Roboticist	http://yago-knowledge.org/resource/Roboticist
+Roman Catholic Bishop of Badajoz	http://yago-knowledge.org/resource/Roman_Catholic_Bishop_Of_Badajoz
+Roman Catholic Bishop of Huesca	http://yago-knowledge.org/resource/Roman_Catholic_Bishop_Of_Huesca
+Roman Catholic Bishop of León	http://yago-knowledge.org/resource/Roman_Catholic_Bishop_Of_León
+Roman Catholic Bishop of Strasbourg	http://yago-knowledge.org/resource/Roman_Catholic_Bishop_Of_Strasbourg
+Roman Catholic Bishop of Zamora	http://yago-knowledge.org/resource/Roman_Catholic_Bishop_Of_Zamora
+Roman consul	http://yago-knowledge.org/resource/Roman_consul
+Roman dictator	http://yago-knowledge.org/resource/Roman_dictator
+Roman emperor	http://yago-knowledge.org/resource/Roman_emperor
+Roman governor	http://yago-knowledge.org/resource/Roman_governor
+Rosh yeshiva	http://yago-knowledge.org/resource/Rosh_yeshiva
+Rower	http://yago-knowledge.org/resource/Rower
+Russian studies scholar	http://yago-knowledge.org/resource/Russian_Studies_Scholar
+SOE agent	http://yago-knowledge.org/resource/Soe_Agent
+Sacristan	http://yago-knowledge.org/resource/Sacristan
+Salaryman	http://yago-knowledge.org/resource/Salaryman
+Samurai	http://yago-knowledge.org/resource/Samurai_Q38142
+Sanshikan	http://yago-knowledge.org/resource/Sanshikan
+Sanskrit scholar	http://yago-knowledge.org/resource/Sanskrit_Scholar
+Satrap	http://yago-knowledge.org/resource/Satrap
+Saxophonist	http://yago-knowledge.org/resource/Saxophonist
+Scenographer	http://yago-knowledge.org/resource/Scenographer
+Scholar	http://yago-knowledge.org/resource/Scholar
+Science communicator	http://yago-knowledge.org/resource/Science_communicator
+Scientist	http://yago-knowledge.org/resource/Scientist
+Scottish clan chief	http://yago-knowledge.org/resource/Scottish_clan_chief
+Scout (sport)	http://yago-knowledge.org/resource/Scout_sport
+Scout leader	http://yago-knowledge.org/resource/Scout_leader
+Scrabble player	http://yago-knowledge.org/resource/Scrabble_Player
+Screenwriter	http://yago-knowledge.org/resource/Screenwriter
+Script supervisor	http://yago-knowledge.org/resource/Script_supervisor
+Sculptor	http://yago-knowledge.org/resource/Sculptor
+Seaman (rank)	http://yago-knowledge.org/resource/Seaman_rank
+Secretary	http://yago-knowledge.org/resource/Secretary
+Secretary of state	http://yago-knowledge.org/resource/Secretary_of_state
+Secretary-General	http://yago-knowledge.org/resource/Secretary-General
+Security guard	http://yago-knowledge.org/resource/Security_guard
+Security hacker	http://yago-knowledge.org/resource/Security_hacker
+Seigneur	http://yago-knowledge.org/resource/Seigneur
+Senator	http://yago-knowledge.org/resource/Senator
+Seneschal	http://yago-knowledge.org/resource/Seneschal
+Senior advisor	http://yago-knowledge.org/resource/Senior_advisor
+Senior lecturer	http://yago-knowledge.org/resource/Senior_lecturer
+Serial killer	http://yago-knowledge.org/resource/Serial_killer
+Set decorator	http://yago-knowledge.org/resource/Set_decorator
+Settler	http://yago-knowledge.org/resource/Settler
+Sheikh	http://yago-knowledge.org/resource/Sheikh
+Shepherd	http://yago-knowledge.org/resource/Shepherd
+Sheriff	http://yago-knowledge.org/resource/Sheriff
+Sheriff of Cambridgeshire and Huntingdonshire	http://yago-knowledge.org/resource/Sheriff_of_Cambridgeshire_and_Huntingdonshire
+Ship-owner	http://yago-knowledge.org/resource/Ship-owner
+Shopkeeper	http://yago-knowledge.org/resource/Shopkeeper
+Short story writer	http://yago-knowledge.org/resource/Short_story_writer
+Showgirl	http://yago-knowledge.org/resource/Showgirl
+Silver Medal of Military Valour	http://yago-knowledge.org/resource/Silver_Medal_of_Military_Valor
+Silver medal	http://yago-knowledge.org/resource/Silver_medal
+Silversmith	http://yago-knowledge.org/resource/Silversmith
+Sim	http://yago-knowledge.org/resource/Sim_Q2286914
+Singer	http://yago-knowledge.org/resource/Singer
+Singer-songwriter	http://yago-knowledge.org/resource/Singer-songwriter
+Sitarist	http://yago-knowledge.org/resource/Sitarist
+Skald	http://yago-knowledge.org/resource/Skald
+Skateboarder	http://yago-knowledge.org/resource/Skateboarder
+Sniper	http://yago-knowledge.org/resource/Sniper
+Social activist	http://yago-knowledge.org/resource/Social_activist
+Social anthropologist	http://yago-knowledge.org/resource/Social_anthropologist
+Social reformer	http://yago-knowledge.org/resource/Social_reformer
+Socialist	http://yago-knowledge.org/resource/Socialist
+Socialite	http://yago-knowledge.org/resource/Socialite
+Sociologist	http://yago-knowledge.org/resource/Sociologist
+Software architect	http://yago-knowledge.org/resource/Software_architect
+Software developer	http://yago-knowledge.org/resource/Software_developer
+Software engineer	http://yago-knowledge.org/resource/Software_engineer
+Sommelier	http://yago-knowledge.org/resource/Sommelier
+Songwriter	http://yago-knowledge.org/resource/Songwriter
+Sophist	http://yago-knowledge.org/resource/Sophist
+Sound editor (filmmaking)	http://yago-knowledge.org/resource/Sound_editor_filmmaking
+Sovereign	http://yago-knowledge.org/resource/Sovereign
+Speaker (politics)	http://yago-knowledge.org/resource/Speaker_politics
+Special agent	http://yago-knowledge.org/resource/Special_agent
+Special effects artist	http://yago-knowledge.org/resource/Special_Effects_Artist
+Special effects supervisor	http://yago-knowledge.org/resource/Special_effects_supervisor
+Speechwriter	http://yago-knowledge.org/resource/Speechwriter
+Spelman (music)	http://yago-knowledge.org/resource/Spelman_music
+Spokesperson	http://yago-knowledge.org/resource/Spokesperson
+Sport cyclist	http://yago-knowledge.org/resource/Sport_cyclist
+Sport shooter	http://yago-knowledge.org/resource/Sport_shooter
+Sporting director	http://yago-knowledge.org/resource/Sporting_director
+Sports agent	http://yago-knowledge.org/resource/Sports_agent
+Sports analyst	http://yago-knowledge.org/resource/Sports_analyst
+Sports commentator	http://yago-knowledge.org/resource/Sports_commentator
+Sports journalist	http://yago-knowledge.org/resource/Sports_journalist
+Spree killer	http://yago-knowledge.org/resource/Spree_killer
+Spy	http://yago-knowledge.org/resource/Spy
+Squire	http://yago-knowledge.org/resource/Squire
+Stage actor	http://yago-knowledge.org/resource/Stage_actor
+Stage magician	http://yago-knowledge.org/resource/Stage_magician
+Stamp dealer	http://yago-knowledge.org/resource/Stamp_dealer
+Stand-up comedian	http://yago-knowledge.org/resource/Stand-up_comedian
+State Secretary (Norway)	http://yago-knowledge.org/resource/State_Secretary_Norway
+Station master	http://yago-knowledge.org/resource/Station_master
+Statistician	http://yago-knowledge.org/resource/Statistician
+Stenographer	http://yago-knowledge.org/resource/Stenographer
+Stockbroker	http://yago-knowledge.org/resource/Stockbroker
+Stonemason	http://yago-knowledge.org/resource/Stonemason
+Strategos	http://yago-knowledge.org/resource/Strategos
+Street artist	http://yago-knowledge.org/resource/Street_artist
+Stripper	http://yago-knowledge.org/resource/Stripper
+Structural engineer	http://yago-knowledge.org/resource/Structural_engineer
+Studienrat (Germany)	http://yago-knowledge.org/resource/Studienrat_Germany
+Stunt coordinator	http://yago-knowledge.org/resource/Stunt_coordinator
+Stunt performer	http://yago-knowledge.org/resource/Stunt_performer
+Substitute (elections)	http://yago-knowledge.org/resource/Substitute_elections
+Suffragette	http://yago-knowledge.org/resource/Suffragette
+Suffragist	http://yago-knowledge.org/resource/Suffragist
+Sultan	http://yago-knowledge.org/resource/Sultan
+Superintendent (Christianity)	http://yago-knowledge.org/resource/Superintendent_Christianity
+Superior general (Christianity)	http://yago-knowledge.org/resource/Superior_general_Christianity
+Supermodel	http://yago-knowledge.org/resource/Supermodel
+Supervisor	http://yago-knowledge.org/resource/Supervisor
+Surveyor	http://yago-knowledge.org/resource/Surveyor
+Switchboard operator	http://yago-knowledge.org/resource/Switchboard_operator
+Syriac Patriarch of Antioch	http://yago-knowledge.org/resource/Syriac_Patriarch_Of_Antioch
+System administrator	http://yago-knowledge.org/resource/System_administrator
+Systems analyst	http://yago-knowledge.org/resource/Systems_analyst
+Tailor	http://yago-knowledge.org/resource/Tailor
+Talent agent	http://yago-knowledge.org/resource/Talent_agent
+Talent manager	http://yago-knowledge.org/resource/Talent_manager
+Tanner (occupation)	http://yago-knowledge.org/resource/Tanner_occupation
+Tattoo artist	http://yago-knowledge.org/resource/Tattoo_artist
+Tax collector	http://yago-knowledge.org/resource/Tax_collector
+Taxidermist	http://yago-knowledge.org/resource/Taxidermist
+Teacher	http://yago-knowledge.org/resource/Teacher
+Teaching assistant	http://yago-knowledge.org/resource/Teaching_assistant
+Technical director	http://yago-knowledge.org/resource/Technical_director
+Technical writer	http://yago-knowledge.org/resource/Technical_writer
+Technician	http://yago-knowledge.org/resource/Technician
+Technology specialist	http://yago-knowledge.org/resource/Technology_specialist
+Telecommunications company	http://yago-knowledge.org/resource/Telecommunications_company
+Telegraphist	http://yago-knowledge.org/resource/Telegraphist
+Television actor	http://yago-knowledge.org/resource/Television_actor
+Television director	http://yago-knowledge.org/resource/Television_director
+Television personality	http://yago-knowledge.org/resource/Television_personality
+Television presenter	http://yago-knowledge.org/resource/Television_presenter
+Television producer	http://yago-knowledge.org/resource/Television_producer
+Tennis player	http://yago-knowledge.org/resource/Tennis_player
+Theater manager	http://yago-knowledge.org/resource/Theater_manager
+Theatrical producer	http://yago-knowledge.org/resource/Theatrical_producer
+Theologian	http://yago-knowledge.org/resource/Theologian
+Theoretical chemist	http://yago-knowledge.org/resource/Theoretical_chemist
+Theoretical physicist	http://yago-knowledge.org/resource/Theoretical_physicist
+Tibetologist	http://yago-knowledge.org/resource/Tibetologist
+TikToker	http://yago-knowledge.org/resource/TikToker
+Titular bishop	http://yago-knowledge.org/resource/Titular_bishop
+Tour guide	http://yago-knowledge.org/resource/Tour_guide
+Trade unionist	http://yago-knowledge.org/resource/Trade_unionist
+Trader (finance)	http://yago-knowledge.org/resource/Trader_finance
+Train driver	http://yago-knowledge.org/resource/Train_driver
+Transgender activist	http://yago-knowledge.org/resource/Transgender_activist
+Translator	http://yago-knowledge.org/resource/Translator
+Trapper	http://yago-knowledge.org/resource/Trapper
+Treasurer	http://yago-knowledge.org/resource/Treasurer
+Tribune of the plebs	http://yago-knowledge.org/resource/Tribune_of_the_plebs
+Trombonist	http://yago-knowledge.org/resource/Trombonist
+Troubadour	http://yago-knowledge.org/resource/Troubadour
+Trumpeter	http://yago-knowledge.org/resource/Trumpeter
+Tubist	http://yago-knowledge.org/resource/Tubist
+Turkologist	http://yago-knowledge.org/resource/Turkologist
+Tutoring	http://yago-knowledge.org/resource/Tutoring
+Twitch streamer	http://yago-knowledge.org/resource/Twitch_streamer
+Typesetter	http://yago-knowledge.org/resource/Typesetter
+Tyrant	http://yago-knowledge.org/resource/Tyrant
+Ulama	http://yago-knowledge.org/resource/Ulama
+Undersecretary	http://yago-knowledge.org/resource/Undersecretary
+Undersecretary of State	http://yago-knowledge.org/resource/Undersecretary_Italy
+Union organizer	http://yago-knowledge.org/resource/Union_organizer
+Unit still photographer	http://yago-knowledge.org/resource/Unit_still_photographer
+United Nations official	http://yago-knowledge.org/resource/United_Nations_Official
+United States Attorney	http://yago-knowledge.org/resource/United_States_Attorney
+United States Secretary of the Treasury	http://yago-knowledge.org/resource/United_States_Secretary_of_the_Treasury
+United States federal judge	http://yago-knowledge.org/resource/United_States_federal_judge
+Unranked	http://yago-knowledge.org/resource/Unranked
+Urban planner	http://yago-knowledge.org/resource/Urban_planner
+Valencian pilota player	http://yago-knowledge.org/resource/Valencian_Pilota_Player
+Valet	http://yago-knowledge.org/resource/Valet
+Vedette (cabaret)	http://yago-knowledge.org/resource/Vedette_cabaret
+Ventriloquist	http://yago-knowledge.org/resource/Ventriloquist
+Vibraphonist	http://yago-knowledge.org/resource/Vibraphonist
+Vicar general	http://yago-knowledge.org/resource/Vicar_general
+Vice president	http://yago-knowledge.org/resource/Vice_president
+Vice-Chancellor of the University of Oxford	http://yago-knowledge.org/resource/Vice-Chancellor_Of_The_University_Of_Oxford
+Vice-chancellor	http://yago-knowledge.org/resource/Vice-chancellor
+Video blogger	http://yago-knowledge.org/resource/Video_blogger
+Video game artist	http://yago-knowledge.org/resource/Video_game_artist
+Video game designer	http://yago-knowledge.org/resource/Video_game_designer
+Video game producer	http://yago-knowledge.org/resource/Video_game_producer
+Video game programmer	http://yago-knowledge.org/resource/Video_game_programmer
+Video game writer	http://yago-knowledge.org/resource/Video_game_writer
+Videographer	http://yago-knowledge.org/resource/Videographer
+Vigneron	http://yago-knowledge.org/resource/Vigneron
+Violinist	http://yago-knowledge.org/resource/Violinist
+Violist	http://yago-knowledge.org/resource/Violist
+Virologist	http://yago-knowledge.org/resource/Virologist
+Visual artist	http://yago-knowledge.org/resource/Visual_artist
+Visual effects supervisor	http://yago-knowledge.org/resource/Visual_effects_supervisor
+Vizier	http://yago-knowledge.org/resource/Vizier
+Vocalist	http://yago-knowledge.org/resource/Vocalist_Q2643890
+Vocaloid producer	http://yago-knowledge.org/resource/Vocaloid_producer
+Vogt	http://yago-knowledge.org/resource/Vogt
+Voice actor	http://yago-knowledge.org/resource/Voice_actor
+Voice teacher	http://yago-knowledge.org/resource/Voice_teacher
+Voivode	http://yago-knowledge.org/resource/Voivode
+Volcanologist	http://yago-knowledge.org/resource/Volcanologist
+Volleyball player	http://yago-knowledge.org/resource/Volleyball_player
+Wali (administrative title)	http://yago-knowledge.org/resource/Wali_administrative_title
+War artist	http://yago-knowledge.org/resource/War_artist
+War correspondent	http://yago-knowledge.org/resource/War_correspondent
+Wardrobe stylist	http://yago-knowledge.org/resource/Wardrobe_stylist
+Warehouseman	http://yago-knowledge.org/resource/Warehouseman
+Warlord	http://yago-knowledge.org/resource/Warlord
+Warrior	http://yago-knowledge.org/resource/Warrior
+Warrior monk	http://yago-knowledge.org/resource/Warrior_monk
+Watchmaker	http://yago-knowledge.org/resource/Watchmaker
+Weather presenter	http://yago-knowledge.org/resource/Weather_presenter
+Weaver (occupation)	http://yago-knowledge.org/resource/Weaver_occupation
+Web developer	http://yago-knowledge.org/resource/Web_developer
+Welder	http://yago-knowledge.org/resource/Welder
+Wheelwright	http://yago-knowledge.org/resource/Wheelwright
+Whistleblower	http://yago-knowledge.org/resource/Whistleblower
+Wikimedian	http://yago-knowledge.org/resource/Wikimedian
+Wikipedian	http://yago-knowledge.org/resource/Wikipedian
+Wildlife biologist	http://yago-knowledge.org/resource/Wildlife_biologist
+Wine critic	http://yago-knowledge.org/resource/Wine_critic
+Wood engraver	http://yago-knowledge.org/resource/Wood_engraver
+Woodworker	http://yago-knowledge.org/resource/Woodworker
+World champion	http://yago-knowledge.org/resource/World_champion
+Writer	http://yago-knowledge.org/resource/Writer
+YouTuber	http://yago-knowledge.org/resource/YouTuber
+Zionist	http://yago-knowledge.org/resource/Zionist
+Zookeeper	http://yago-knowledge.org/resource/Zookeeper
+Zoologist	http://yago-knowledge.org/resource/Zoologist
+abolitionist	http://yago-knowledge.org/resource/Abolitionist
+academic administrator	http://yago-knowledge.org/resource/Academic_Administrator
+academic musician	http://yago-knowledge.org/resource/Academic_Musician
+academic technician	http://yago-knowledge.org/resource/Academic_Technician
+acarologist	http://yago-knowledge.org/resource/Acarologist
+accompanist	http://yago-knowledge.org/resource/Accompanist
+accounting academic	http://yago-knowledge.org/resource/Accounting_Academic
+acoustician	http://yago-knowledge.org/resource/Acoustician
+acrobat	http://yago-knowledge.org/resource/Acrobat
+adapter	http://yago-knowledge.org/resource/Adapter_Q61875042
+administrateur	http://yago-knowledge.org/resource/Administrateur
+administrative lawyer	http://yago-knowledge.org/resource/Administrative_Lawyer
+adventurer	http://yago-knowledge.org/resource/Adventurer_Q2873500
+advocate general	http://yago-knowledge.org/resource/Advocate_General_Q50152741
+agricultural chemist	http://yago-knowledge.org/resource/Agricultural_Chemist
+agricultural economist	http://yago-knowledge.org/resource/Agricultural_Economist
+agricultural scientist	http://yago-knowledge.org/resource/Agricultural_Scientist
+agricultural worker	http://yago-knowledge.org/resource/Agricultural_Worker
+agriculture minister	http://yago-knowledge.org/resource/Agriculture_Minister_Q10540834
+air force officer	http://yago-knowledge.org/resource/Air_Force_Officer
+alchemist	http://yago-knowledge.org/resource/Alchemist
+alderman	http://yago-knowledge.org/resource/Schepen
+algebraist	http://yago-knowledge.org/resource/Algebraist
+amateur actor	http://yago-knowledge.org/resource/Amateur_Actor
+amateur artist	http://yago-knowledge.org/resource/Amateur_Artist
+amateur astronomer	http://yago-knowledge.org/resource/Amateur_Astronomer
+amateur filmmaker	http://yago-knowledge.org/resource/Amateur_Filmmaker
+amateur historian	http://yago-knowledge.org/resource/Amateur_Historian
+amateur painter	http://yago-knowledge.org/resource/Amateur_Painter
+amateur photographer	http://yago-knowledge.org/resource/Amateur_Photographer_Q21694268
+analyst	http://yago-knowledge.org/resource/Analyst
+analytical chemist	http://yago-knowledge.org/resource/Analytical_Chemist
+anarcho-syndicalist	http://yago-knowledge.org/resource/Anarcho-Syndicalist
+animal breeder	http://yago-knowledge.org/resource/Breeder
+animal rights advocate	http://yago-knowledge.org/resource/Animal_Rights_Advocate
+animal scientist	http://yago-knowledge.org/resource/Animal_Scientist
+animal trainer	http://yago-knowledge.org/resource/Animal_Trainer
+anime director	http://yago-knowledge.org/resource/Anime_Director
+annelidologist	http://yago-knowledge.org/resource/Annelidologist
+anonymous	http://yago-knowledge.org/resource/Anonymous_Q4233718
+anthologist	http://yago-knowledge.org/resource/Anthologist
+anti-apartheid activist	http://yago-knowledge.org/resource/Anti-Apartheid_Activist
+antiquarian bookseller	http://yago-knowledge.org/resource/Antiquarian_Bookseller
+applied physicist	http://yago-knowledge.org/resource/Applied_Physicist
+aquatic ecologist	http://yago-knowledge.org/resource/Aquatic_Ecologist
+arachnologist	http://yago-knowledge.org/resource/Arachnologist
+arbitrator	http://yago-knowledge.org/resource/Arbitrator_Q105425483
+archaeologist of the Roman provinces	http://yago-knowledge.org/resource/Archaeologist_Of_The_Roman_Provinces
+archbishop of Sens	http://yago-knowledge.org/resource/Archbishop_Of_Sens
+architectural painter	http://yago-knowledge.org/resource/Architectural_Painter
+architecture critic	http://yago-knowledge.org/resource/Architecture_Critic
+armenologist	http://yago-knowledge.org/resource/Armenologist
+army officer	http://yago-knowledge.org/resource/Army_Officer
+army scout	http://yago-knowledge.org/resource/Army_Scout
+art collector	http://yago-knowledge.org/resource/Art_Collector
+art educator	http://yago-knowledge.org/resource/Art_Educator
+art writer	http://yago-knowledge.org/resource/Art_Writer
+artificial intelligence researcher	http://yago-knowledge.org/resource/Artificial_Intelligence_Researcher
+artisans	http://yago-knowledge.org/resource/Artisans
+arts administrator	http://yago-knowledge.org/resource/Arts_Administrator
+assassin	http://yago-knowledge.org/resource/Assassin_Q55983771
+assistant judge	http://yago-knowledge.org/resource/Assistant_Judge
+association football executive	http://yago-knowledge.org/resource/Association_Football_Executive
+astrophysicist	http://yago-knowledge.org/resource/Astrophysicist
+atmospheric physicist	http://yago-knowledge.org/resource/Atmospheric_Physicist
+atmospheric scientist	http://yago-knowledge.org/resource/Atmospheric_Scientist
+audio technician	http://yago-knowledge.org/resource/Audio_Technician
+automotive engineer	http://yago-knowledge.org/resource/Automotive_Engineer
+bagpiper	http://yago-knowledge.org/resource/Bagpiper_Q21550382
+ballad singer	http://yago-knowledge.org/resource/Ballad_Singer_Q12344026
+ballet teacher	http://yago-knowledge.org/resource/Ballet_Teacher
+balloonist	http://yago-knowledge.org/resource/Balloonist
+bandy player	http://yago-knowledge.org/resource/Bandy_Player
+bank employee	http://yago-knowledge.org/resource/Bank_Employee
+bank manager	http://yago-knowledge.org/resource/Bank_Manager
+basket weaver	http://yago-knowledge.org/resource/Basket_Weaver
+bass guitarist	http://yago-knowledge.org/resource/Bass_Guitarist
+beach soccer player	http://yago-knowledge.org/resource/Beach_Soccer_Player
+beach volleyball player	http://yago-knowledge.org/resource/Beach_Volleyball_Player
+beadworker	http://yago-knowledge.org/resource/Beadworker
+beatboxer	http://yago-knowledge.org/resource/Beatboxer
+beatmaker	http://yago-knowledge.org/resource/Beatmaker
+beauty pageant contestant	http://yago-knowledge.org/resource/Beauty_Pageant_Contestant
+behavior geneticist	http://yago-knowledge.org/resource/Behavior_Geneticist
+behavioral scientist	http://yago-knowledge.org/resource/Behavioral_Scientist
+bell founder	http://yago-knowledge.org/resource/Bell_Founder
+biathlete	http://yago-knowledge.org/resource/Biathlete
+biathlon coach	http://yago-knowledge.org/resource/Biathlon_Coach
+biblical scholar	http://yago-knowledge.org/resource/Biblical_Scholar
+bibliologist	http://yago-knowledge.org/resource/Bibliologist
+bibliophile	http://yago-knowledge.org/resource/Bibliophile
+bioengineer	http://yago-knowledge.org/resource/Bioengineer
+biogeochemist	http://yago-knowledge.org/resource/Biogeochemist
+biogeographer	http://yago-knowledge.org/resource/Biogeographer
+bioinformatician	http://yago-knowledge.org/resource/Bioinformatician
+biology teacher	http://yago-knowledge.org/resource/Biology_Teacher_Q104828277
+biomathematician	http://yago-knowledge.org/resource/Biomathematician
+biomechanist	http://yago-knowledge.org/resource/Biomechanist
+biomedical engineer	http://yago-knowledge.org/resource/Biomedical_Engineer
+biophysicist	http://yago-knowledge.org/resource/Biophysicist
+biotechnologist	http://yago-knowledge.org/resource/Biotechnologist
+bishop of Amiens	http://yago-knowledge.org/resource/Bishop_Of_Amiens
+bishop of Krakow	http://yago-knowledge.org/resource/Bishop_Of_Krakow
+bishop of Langres	http://yago-knowledge.org/resource/Bishop_Of_Langres
+bishop of Le Mans	http://yago-knowledge.org/resource/Bishop_Of_Le_Mans
+bishop-elect	http://yago-knowledge.org/resource/Bishop-Elect
+black-figure vase painter	http://yago-knowledge.org/resource/Black-Figure_Vase_Painter
+blackface minstrel performer	http://yago-knowledge.org/resource/Blackface_Minstrel_Performer
+blues musician	http://yago-knowledge.org/resource/Blues_Musician
+board game designer	http://yago-knowledge.org/resource/Board_Game_Designer
+bohemicist	http://yago-knowledge.org/resource/Bohemicist
+book artist	http://yago-knowledge.org/resource/Book_Artist
+book collector	http://yago-knowledge.org/resource/Book_Collector
+book designer	http://yago-knowledge.org/resource/Book_Designer
+book editor	http://yago-knowledge.org/resource/Book_Editor
+book historian	http://yago-knowledge.org/resource/Book_Historian
+book printer	http://yago-knowledge.org/resource/Book_Printer
+bookkeeper	http://yago-knowledge.org/resource/Bookkeeper_Q56224063
+bookseller	http://yago-knowledge.org/resource/Bookseller_Q998550
+botanical collector	http://yago-knowledge.org/resource/Botanical_Collector
+boxing manager	http://yago-knowledge.org/resource/Boxing_Manager
+boxing promoter	http://yago-knowledge.org/resource/Boxing_Promoter
+boxing trainer	http://yago-knowledge.org/resource/Boxing_Trainer
+brazier	http://yago-knowledge.org/resource/Brazier_Q2926103
+bridge player	http://yago-knowledge.org/resource/Bridge_Player
+broadcast journalist	http://yago-knowledge.org/resource/Broadcast_Journalist
+broadcaster	http://yago-knowledge.org/resource/Broadcaster
+broadcasting executive	http://yago-knowledge.org/resource/Broadcasting_Executive
+bryologist	http://yago-knowledge.org/resource/Bryologist
+building contractor	http://yago-knowledge.org/resource/Building_Contractor
+building manager	http://yago-knowledge.org/resource/Janitor
+building researcher	http://yago-knowledge.org/resource/Building_Researcher
+business journalist	http://yago-knowledge.org/resource/Business_Journalist
+cabaret performer	http://yago-knowledge.org/resource/Cabaretist
+cabinet-maker	http://yago-knowledge.org/resource/Ébéniste
+cadre	http://yago-knowledge.org/resource/Cadre
+café owner	http://yago-knowledge.org/resource/Café_Owner
+cancer researcher	http://yago-knowledge.org/resource/Cancer_Researcher
+canon law jurist	http://yago-knowledge.org/resource/Canon_Law_Jurist
+car dealer	http://yago-knowledge.org/resource/Car_Dealer
+car designer	http://yago-knowledge.org/resource/Car_Designer
+carcinologist	http://yago-knowledge.org/resource/Carcinologist
+caricaturist	http://yago-knowledge.org/resource/Caricaturist
+carom billiards player	http://yago-knowledge.org/resource/Carom_Billiards_Player
+carver	http://yago-knowledge.org/resource/Carver_Q1840507
+catechist	http://yago-knowledge.org/resource/Catechist
+cathedral preacher	http://yago-knowledge.org/resource/Cathedral_Preacher
+cavalry master	http://yago-knowledge.org/resource/Rittmaster
+caver	http://yago-knowledge.org/resource/Caver
+cell biologist	http://yago-knowledge.org/resource/Cell_Biologist
+ceramicist	http://yago-knowledge.org/resource/Ceramist
+chairman of the executive board	http://yago-knowledge.org/resource/Chairperson_of_the_board
+chairman of the supervisory board	http://yago-knowledge.org/resource/Chairman_Of_The_Supervisory_Board
+charity worker	http://yago-knowledge.org/resource/Charity_Worker
+cheesemaker	http://yago-knowledge.org/resource/Cheesemaker
+chemistry teacher	http://yago-knowledge.org/resource/Chemistry_Teacher
+chief officer	http://yago-knowledge.org/resource/Chief_Officer
+children's book illustrator	http://yago-knowledge.org/resource/Children_S_Book_Illustrator
+children's writer	http://yago-knowledge.org/resource/Children_s_writer
+chiropterologist	http://yago-knowledge.org/resource/Chiropterologist
+choir director	http://yago-knowledge.org/resource/Choir_Director
+choir singer	http://yago-knowledge.org/resource/Choir_Singer
+chronicler	http://yago-knowledge.org/resource/Cronista
+church historian	http://yago-knowledge.org/resource/Church_Historian
+church writer	http://yago-knowledge.org/resource/Church_Writer
+circus director	http://yago-knowledge.org/resource/Circus_Director
+civil rights advocate	http://yago-knowledge.org/resource/Civil_Rights_Advocate
+civilian official	http://yago-knowledge.org/resource/Civilian_Official
+classical archaeologist	http://yago-knowledge.org/resource/Classical_Archaeologist
+classical composer	http://yago-knowledge.org/resource/Classical_Composer
+classical philologist	http://yago-knowledge.org/resource/Classical_Philologist
+classical scholar	http://yago-knowledge.org/resource/Classical_Scholar
+classical singer	http://yago-knowledge.org/resource/Classical_Singer
+classical violinist	http://yago-knowledge.org/resource/Classical_Violinist
+climatologist	http://yago-knowledge.org/resource/Climatologist
+club DJ	http://yago-knowledge.org/resource/Club_Dj
+co-director	http://yago-knowledge.org/resource/Co-Director
+co-minister	http://yago-knowledge.org/resource/Co-Minister
+co-producer	http://yago-knowledge.org/resource/Co-Producer
+cognitive scientist	http://yago-knowledge.org/resource/Cognitive_Scientist
+collagist	http://yago-knowledge.org/resource/Collagist
+collector	http://yago-knowledge.org/resource/Collector
+college head	http://yago-knowledge.org/resource/College_Head
+colonial administrator	http://yago-knowledge.org/resource/Colonial_Administrator
+comedy writer	http://yago-knowledge.org/resource/Comedy_Writer
+comics critic	http://yago-knowledge.org/resource/Comics_Critic
+comics writer	http://yago-knowledge.org/resource/Comics_Writer
+commentator	http://yago-knowledge.org/resource/Commentator
+commercial agent	http://yago-knowledge.org/resource/Commercial_Agent
+commercial artist	http://yago-knowledge.org/resource/Commercial_Artist
+commercial lawyer	http://yago-knowledge.org/resource/Commercial_Lawyer
+communication scholar	http://yago-knowledge.org/resource/Communicologist
+communicator	http://yago-knowledge.org/resource/Communicator_Q5780518
+community organizer	http://yago-knowledge.org/resource/Community_Organizer
+company director	http://yago-knowledge.org/resource/Company_Director
+compiler	http://yago-knowledge.org/resource/Compiler_Q29514511
+computational biologist	http://yago-knowledge.org/resource/Computational_Biologist
+computational chemist	http://yago-knowledge.org/resource/Computational_Chemist
+computational linguist	http://yago-knowledge.org/resource/Computational_Linguist
+computer artist	http://yago-knowledge.org/resource/Computer_Artist
+computer engineer	http://yago-knowledge.org/resource/Computer_Engineer
+computer security engineer	http://yago-knowledge.org/resource/Computer_Security_Engineer
+concentration camp guard	http://yago-knowledge.org/resource/Concentration_Camp_Guard
+concept artist	http://yago-knowledge.org/resource/Concept_Artist
+concert singer	http://yago-knowledge.org/resource/Concert_Singer
+conde	http://yago-knowledge.org/resource/Conde_Q26241072
+confectioner	http://yago-knowledge.org/resource/Confectioner
+conservation biologist	http://yago-knowledge.org/resource/Conservation_Biologist
+conservationist	http://yago-knowledge.org/resource/Conservationist
+conspiracy theorist	http://yago-knowledge.org/resource/Conspiracy_Theorist
+constitutional lawyer	http://yago-knowledge.org/resource/Constitutional_Lawyer
+construction manager	http://yago-knowledge.org/resource/Site_manager
+construction officer	http://yago-knowledge.org/resource/Construction_Officer
+contemporary artist	http://yago-knowledge.org/resource/Contemporary_Artist
+contemporary witness	http://yago-knowledge.org/resource/Contemporary_Witness
+contract killer	http://yago-knowledge.org/resource/Hitman
+cookbook writer	http://yago-knowledge.org/resource/Cookbook_Writer
+coordinator	http://yago-knowledge.org/resource/Coordinator
+copper engraver	http://yago-knowledge.org/resource/Copper_Engraver
+copywriter	http://yago-knowledge.org/resource/Copywriter_Q14466416
+cosplayer	http://yago-knowledge.org/resource/Cosplayer
+costume historian	http://yago-knowledge.org/resource/Costume_Historian
+council member	http://yago-knowledge.org/resource/Councillor
+country singer	http://yago-knowledge.org/resource/Country_Singer_Q66763708
+county commissioner	http://yago-knowledge.org/resource/County_Commissioner
+court chaplain	http://yago-knowledge.org/resource/Court_Chaplain
+court official	http://yago-knowledge.org/resource/Court_Official
+cover artist	http://yago-knowledge.org/resource/Cover_Artist_Q27472738
+creator	http://yago-knowledge.org/resource/Creator
+crime fiction writer	http://yago-knowledge.org/resource/Crime_writer
+criminal investigator	http://yago-knowledge.org/resource/Criminal_Investigator
+criminalist	http://yago-knowledge.org/resource/Criminalist
+croquet player	http://yago-knowledge.org/resource/Croquet_Player
+crusader	http://yago-knowledge.org/resource/Crusader_Q2089763
+cryptanalyst	http://yago-knowledge.org/resource/Cryptanalyst
+cryptographer	http://yago-knowledge.org/resource/Cryptographer
+cryptologist	http://yago-knowledge.org/resource/Cryptologist
+cue sports player	http://yago-knowledge.org/resource/Cue_Sports_Player
+cult leader	http://yago-knowledge.org/resource/Cult_Leader_Q20956402
+cultural activist	http://yago-knowledge.org/resource/Cultural_Activist
+cultural anthropologist	http://yago-knowledge.org/resource/Cultural_Anthropologist
+cultural historian	http://yago-knowledge.org/resource/Cultural_Historian
+cultural studies scholar	http://yago-knowledge.org/resource/Cultural_Studies_Scholar
+cultural worker	http://yago-knowledge.org/resource/Cultural_Worker
+curler	http://yago-knowledge.org/resource/Curler
+daguerreotypist	http://yago-knowledge.org/resource/Daguerreotypist
+dance critic	http://yago-knowledge.org/resource/Dance_Critic
+dance teacher	http://yago-knowledge.org/resource/Dance_Teacher
+data analyst	http://yago-knowledge.org/resource/Data_Analyst
+decorative artist	http://yago-knowledge.org/resource/Decorative_Artist
+decorative painter	http://yago-knowledge.org/resource/Decorative_Painter
+decorator	http://yago-knowledge.org/resource/Decorator_Q22811707
+demographer	http://yago-knowledge.org/resource/Demographer
+dendrologist	http://yago-knowledge.org/resource/Dendrologist
+deputy managing director	http://yago-knowledge.org/resource/Deputy_Managing_Director
+deputy of the Supreme Soviet of the Soviet Union	http://yago-knowledge.org/resource/Deputy_Of_The_Supreme_Soviet_Of_The_Soviet_Union
+development professional	http://yago-knowledge.org/resource/Development_Professional
+developmental biologist	http://yago-knowledge.org/resource/Developmental_Biologist
+dialect writer	http://yago-knowledge.org/resource/Dialect_Writer
+dialogue writer	http://yago-knowledge.org/resource/Dialogue_Writer
+didactician	http://yago-knowledge.org/resource/Didactician
+digital humanist	http://yago-knowledge.org/resource/Digital_Humanist
+director of studies	http://yago-knowledge.org/resource/Director_Of_Studies
+disability rights activist	http://yago-knowledge.org/resource/Disability_Rights_Activist
+district judge	http://yago-knowledge.org/resource/District_Judge_Q102550517
+division manager	http://yago-knowledge.org/resource/Division_Manager
+documentary filmmaker	http://yago-knowledge.org/resource/Documentary_Filmmaker
+dollmaker	http://yago-knowledge.org/resource/Dollmaker
+drama teacher	http://yago-knowledge.org/resource/Drama_Teacher
+draughts player	http://yago-knowledge.org/resource/Draughts_Player
+dressage rider	http://yago-knowledge.org/resource/Dressage_Rider
+drug dealer	http://yago-knowledge.org/resource/Drug_Dealer
+duke of Bavaria	http://yago-knowledge.org/resource/Duke_Of_Bavaria
+ecclesiastical lawyer	http://yago-knowledge.org/resource/Ecclesiastical_Lawyer
+economic geographer	http://yago-knowledge.org/resource/Economic_Geographer
+economic historian	http://yago-knowledge.org/resource/Economic_Historian
+economics teacher	http://yago-knowledge.org/resource/Economics_Teacher
+ecotoxicologist	http://yago-knowledge.org/resource/Ecotoxicologist
+editing staff	http://yago-knowledge.org/resource/Editing_Staff
+education activist	http://yago-knowledge.org/resource/Education_Activist
+electrochemist	http://yago-knowledge.org/resource/Electrochemist_Q71126987
+electronic literature writer	http://yago-knowledge.org/resource/Electronic_Literature_Writer
+electronician	http://yago-knowledge.org/resource/Electronician
+electrotechnician	http://yago-knowledge.org/resource/Electrotechnician
+embroiderer	http://yago-knowledge.org/resource/Embroiderer
+encyclopedist	http://yago-knowledge.org/resource/Encyclopedist
+enduro rider	http://yago-knowledge.org/resource/Enduro_Rider
+energy engineer	http://yago-knowledge.org/resource/Energy_Engineer
+environmental chemist	http://yago-knowledge.org/resource/Environmental_Chemist
+environmental engineer	http://yago-knowledge.org/resource/Environmental_Engineer
+environmental scientist	http://yago-knowledge.org/resource/Environmental_Scientist
+epigrammatist	http://yago-knowledge.org/resource/Epigrammatist
+epigrapher	http://yago-knowledge.org/resource/Epigrapher
+epistemologist	http://yago-knowledge.org/resource/Epistemologist
+equestrian	http://yago-knowledge.org/resource/Equestrian
+esotericist	http://yago-knowledge.org/resource/Esotericist
+esports coach	http://yago-knowledge.org/resource/Esports_Coach
+esports commentator	http://yago-knowledge.org/resource/Esports_Commentator
+estate owner	http://yago-knowledge.org/resource/Estate_Owner
+etcher	http://yago-knowledge.org/resource/Etcher
+ethnobotanist	http://yago-knowledge.org/resource/Ethnobotanist
+ethnographer	http://yago-knowledge.org/resource/Ethnographer
+ethnologist	http://yago-knowledge.org/resource/Ethnologist
+ethnomusicologist	http://yago-knowledge.org/resource/Ethnomusicologist
+ethologist	http://yago-knowledge.org/resource/Ethologist
+evangelist	http://yago-knowledge.org/resource/Evangelist
+event producer	http://yago-knowledge.org/resource/Event_Producer
+executive vice president	http://yago-knowledge.org/resource/Executive_Vice_President
+exegete	http://yago-knowledge.org/resource/Exegete
+exhibition curator	http://yago-knowledge.org/resource/Art_curator
+experimental musician	http://yago-knowledge.org/resource/Experimental_Musician
+fabricator	http://yago-knowledge.org/resource/Fabricator_Q42855995
+factory worker	http://yago-knowledge.org/resource/Factory_Worker
+farm operator	http://yago-knowledge.org/resource/Farm_Operator
+fashion model	http://yago-knowledge.org/resource/Fashion_Model
+fashion photographer	http://yago-knowledge.org/resource/Fashion_Photographer
+feudatory	http://yago-knowledge.org/resource/Feudatory
+fiber artist	http://yago-knowledge.org/resource/Fiber_Artist
+fictional human	http://yago-knowledge.org/resource/Fictional_Human
+field hockey coach	http://yago-knowledge.org/resource/Field_Hockey_Coach
+field hockey player	http://yago-knowledge.org/resource/Field_Hockey_Player
+figure skating coach	http://yago-knowledge.org/resource/Figure_Skating_Coach
+film distributor	http://yago-knowledge.org/resource/Film_Distributor
+film exhibitor	http://yago-knowledge.org/resource/Film_Exhibitor
+film historian	http://yago-knowledge.org/resource/Film_Historian
+film journalist	http://yago-knowledge.org/resource/Film_Journalist
+film score composer	http://yago-knowledge.org/resource/Film_Score_Composer
+film studio executive	http://yago-knowledge.org/resource/Film_Studio_Executive
+filmmaker	http://yago-knowledge.org/resource/Filmmaker_Q1414443
+first deputy mayor	http://yago-knowledge.org/resource/First_Deputy_Mayor_Q33960206
+fisheries scientist	http://yago-knowledge.org/resource/Fisheries_Scientist
+fitter	http://yago-knowledge.org/resource/Fitter
+floorball player	http://yago-knowledge.org/resource/Floorball_Player
+flower painter	http://yago-knowledge.org/resource/Flower_Painter
+folk artist	http://yago-knowledge.org/resource/Folk_Artist
+folk dancer	http://yago-knowledge.org/resource/Folk_Dancer
+folk musician	http://yago-knowledge.org/resource/Folk_Musician
+folk song collector	http://yago-knowledge.org/resource/Folk_Song_Collector
+folklorist	http://yago-knowledge.org/resource/Folklorist
+food blogger	http://yago-knowledge.org/resource/Food_Blogger
+food chemist	http://yago-knowledge.org/resource/Food_Chemist_Q1810977
+food engineer	http://yago-knowledge.org/resource/Food_Engineer
+food scientist	http://yago-knowledge.org/resource/Food_Scientist
+food technologist	http://yago-knowledge.org/resource/Food_Technologist
+foreign correspondent	http://yago-knowledge.org/resource/Foreign_Correspondent
+forestry engineer	http://yago-knowledge.org/resource/Forestry_Engineer
+forestry scientist	http://yago-knowledge.org/resource/Forestry_Scientist
+freelance journalist	http://yago-knowledge.org/resource/Freelance_Journalist
+freelance writer	http://yago-knowledge.org/resource/Freelance_Writer
+fresco painter	http://yago-knowledge.org/resource/Fresco_Painter
+freshwater ecologist	http://yago-knowledge.org/resource/Freshwater_Ecologist
+fur trader	http://yago-knowledge.org/resource/Fur_Trader
+furniture designer	http://yago-knowledge.org/resource/Furniture_Designer
+furniture maker	http://yago-knowledge.org/resource/Furniture_Maker
+futsal coach	http://yago-knowledge.org/resource/Futsal_Coach
+futsal player	http://yago-knowledge.org/resource/Futsal_Player
+gallerist	http://yago-knowledge.org/resource/Gallerist
+game show contestant	http://yago-knowledge.org/resource/Game_Show_Contestant
+garden architect	http://yago-knowledge.org/resource/Garden_Architect
+gendarme	http://yago-knowledge.org/resource/Gendarme_Q19801630
+gender studies scholar	http://yago-knowledge.org/resource/Gender_Studies_Scholar
+general director	http://yago-knowledge.org/resource/General_Director
+genomicist	http://yago-knowledge.org/resource/Genomicist
+genre painter	http://yago-knowledge.org/resource/Genre_Painter
+geobotanist	http://yago-knowledge.org/resource/Geobotanist
+geochemist	http://yago-knowledge.org/resource/Geochemist
+geography teacher	http://yago-knowledge.org/resource/Geography_Teacher
+geoinformatician	http://yago-knowledge.org/resource/Geoinformatician
+geomorphologist	http://yago-knowledge.org/resource/Geomorphologist
+geophysicist	http://yago-knowledge.org/resource/Geophysicist
+gerontologist	http://yago-knowledge.org/resource/Gerontologist
+gilder	http://yago-knowledge.org/resource/Gilder_Q281795
+glaciologist	http://yago-knowledge.org/resource/Glaciologist
+glass artist	http://yago-knowledge.org/resource/Glass_Artist
+glassblower	http://yago-knowledge.org/resource/Glassblower
+glassmaker	http://yago-knowledge.org/resource/Glassmaker_Q12184432
+goalball player	http://yago-knowledge.org/resource/Goalball_Player_Q55962467
+gold miner	http://yago-knowledge.org/resource/Gold_Miner
+gospel musician	http://yago-knowledge.org/resource/Gospel_Musician
+gospel singer	http://yago-knowledge.org/resource/Gospel_Singer
+government official	http://yago-knowledge.org/resource/Government_Official
+graduate educationalist	http://yago-knowledge.org/resource/Graduate_Educationalist
+grammarian	http://yago-knowledge.org/resource/Grammarian
+graphic artist	http://yago-knowledge.org/resource/Graphic_Artist
+group activist	http://yago-knowledge.org/resource/Group_Activist
+guard	http://yago-knowledge.org/resource/Guard_Q680928
+guardia civil	http://yago-knowledge.org/resource/Guardia_Civil_Q50681172
+gymnastics coach	http://yago-knowledge.org/resource/Gymnastics_Coach
+hagiographer	http://yago-knowledge.org/resource/Hagiographer
+haiku poet	http://yago-knowledge.org/resource/Haiku_Poet
+handball coach	http://yago-knowledge.org/resource/Handball_Coach
+harness racer	http://yago-knowledge.org/resource/Harness_Racer
+harpsichord maker	http://yago-knowledge.org/resource/Harpsichord_Maker
+hatter	http://yago-knowledge.org/resource/Hatter
+head of department	http://yago-knowledge.org/resource/Head_Of_Department_Q4182948
+health activist	http://yago-knowledge.org/resource/Health_Activist
+health administrator	http://yago-knowledge.org/resource/Health_Administrator_Q26701778
+hedge fund manager	http://yago-knowledge.org/resource/Hedge_Fund_Manager
+heiress	http://yago-knowledge.org/resource/Heiress
+hellenist	http://yago-knowledge.org/resource/Hellenist
+helminthologist	http://yago-knowledge.org/resource/Helminthologist
+heraldist	http://yago-knowledge.org/resource/Heraldist
+herpetologist	http://yago-knowledge.org/resource/Herpetologist
+highway engineer	http://yago-knowledge.org/resource/Highway_Engineer
+hip hop producer	http://yago-knowledge.org/resource/Hip_Hop_Producer
+hip-hop musician	http://yago-knowledge.org/resource/Hip_hop_artist
+historian of classical antiquity	http://yago-knowledge.org/resource/Historian_Of_Classical_Antiquity
+historian of mathematics	http://yago-knowledge.org/resource/Historian_Of_Mathematics
+historian of religion	http://yago-knowledge.org/resource/Historian_Of_Religion
+historian of science	http://yago-knowledge.org/resource/Historian_Of_Science
+historian of technology	http://yago-knowledge.org/resource/Historian_Of_Technology
+historic preservationist	http://yago-knowledge.org/resource/Historic_Preservationist
+historiographer	http://yago-knowledge.org/resource/Historiographer
+honorary professor	http://yago-knowledge.org/resource/Honorary_Professor
+human geographer	http://yago-knowledge.org/resource/Human_Geographer
+human rights lawyer	http://yago-knowledge.org/resource/Human_Rights_Lawyer
+humanist	http://yago-knowledge.org/resource/Humanist
+humanitarian	http://yago-knowledge.org/resource/Humanitarian
+humanities scholar	http://yago-knowledge.org/resource/Humanities_Scholar
+hunter	http://yago-knowledge.org/resource/Hunter_Q1714828
+hydraulic engineer	http://yago-knowledge.org/resource/Hydraulist
+hydrobiologist	http://yago-knowledge.org/resource/Hydrobiologist
+hydrogeologist	http://yago-knowledge.org/resource/Hydrogeologist
+hydrographer	http://yago-knowledge.org/resource/Hydrographer
+hydrologist	http://yago-knowledge.org/resource/Hydrologist
+ice sailor	http://yago-knowledge.org/resource/Ice_Sailor
+ichthyologist	http://yago-knowledge.org/resource/Ichthyologist
+iconographer	http://yago-knowledge.org/resource/Iconographer
+illuminator	http://yago-knowledge.org/resource/Illuminator
+illusionist	http://yago-knowledge.org/resource/Illusionist
+immunologist	http://yago-knowledge.org/resource/Immunologist
+importer	http://yago-knowledge.org/resource/Importer_Q1660363
+improviser	http://yago-knowledge.org/resource/Improviser
+independence activist	http://yago-knowledge.org/resource/Independence_Activist
+indigenous rights activist	http://yago-knowledge.org/resource/Indigenous_Rights_Activist
+industrial designer	http://yago-knowledge.org/resource/Industrial_Designer
+information engineer	http://yago-knowledge.org/resource/Information_Engineer
+inline skater	http://yago-knowledge.org/resource/Inline_Skater
+inline speed skater	http://yago-knowledge.org/resource/Inline_Speed_Skater
+inorganic chemist	http://yago-knowledge.org/resource/Inorganic_Chemist
+inspector	http://yago-knowledge.org/resource/Inspector_Q11977377
+installation artist	http://yago-knowledge.org/resource/Installation_Artist
+instructor	http://yago-knowledge.org/resource/Instructor
+instrument maker	http://yago-knowledge.org/resource/Instrument_Maker
+insurance executive	http://yago-knowledge.org/resource/Insurance_Executive
+insurer	http://yago-knowledge.org/resource/Insurer
+intelligence agent	http://yago-knowledge.org/resource/Intelligence_Agent
+intelligence analyst	http://yago-knowledge.org/resource/Intelligence_Analyst
+interdisciplinary artist	http://yago-knowledge.org/resource/Interdisciplinary_Artist
+interim mayor	http://yago-knowledge.org/resource/Interim_Mayor
+interior architect	http://yago-knowledge.org/resource/Interior_Architect
+interior designer	http://yago-knowledge.org/resource/Interior_Designer
+intern	http://yago-knowledge.org/resource/Intern
+internationalist	http://yago-knowledge.org/resource/Internationalist
+interpreter	http://yago-knowledge.org/resource/Interpreter
+investigator	http://yago-knowledge.org/resource/Investigator
+investment banker	http://yago-knowledge.org/resource/Investment_Banker_Q2883465
+iranologist	http://yago-knowledge.org/resource/Iranologist
+ironmonger	http://yago-knowledge.org/resource/Ironmonger
+italianist	http://yago-knowledge.org/resource/Italianist
+japanologist	http://yago-knowledge.org/resource/Japanologist
+jazz bassist	http://yago-knowledge.org/resource/Jazz_Bassist
+jazz singer	http://yago-knowledge.org/resource/Jazz_Singer
+jazz trumpeter	http://yago-knowledge.org/resource/Jazz_Trumpeter
+jeweler	http://yago-knowledge.org/resource/Jeweler
+jihadist	http://yago-knowledge.org/resource/Jihadist
+journal editor	http://yago-knowledge.org/resource/Journal_Editor
+juggler	http://yago-knowledge.org/resource/Juggler_Q10540773
+kayaker	http://yago-knowledge.org/resource/Kayaker
+keirin cyclist	http://yago-knowledge.org/resource/Keirin_Cyclist
+kindergarten teacher	http://yago-knowledge.org/resource/Kindergarten_Teacher_Q2229927
+king of Argos	http://yago-knowledge.org/resource/King_Of_Argos
+knitter	http://yago-knowledge.org/resource/Knitter
+koreanologist	http://yago-knowledge.org/resource/Koreanologist
+korfball player	http://yago-knowledge.org/resource/Korfball_Player
+kōdanshi	http://yago-knowledge.org/resource/Kōdanshi
+labor leader	http://yago-knowledge.org/resource/Labor_Leader
+lacquerware artist	http://yago-knowledge.org/resource/Lacquerware_Artist
+land owner	http://yago-knowledge.org/resource/Land_Owner
+landscape painter	http://yago-knowledge.org/resource/Landscape_Painter
+language activist	http://yago-knowledge.org/resource/Language_Activist
+language teacher	http://yago-knowledge.org/resource/Language_Teacher
+large estate owner	http://yago-knowledge.org/resource/Large_Estate_Owner
+latinist	http://yago-knowledge.org/resource/Latinist
+law professor	http://yago-knowledge.org/resource/Law_Professor
+leatherworker	http://yago-knowledge.org/resource/Leatherworker
+legal author	http://yago-knowledge.org/resource/Legal_Author
+legal historian	http://yago-knowledge.org/resource/Legal_Historian
+legal scholar	http://yago-knowledge.org/resource/Legal_Scholar
+legionary	http://yago-knowledge.org/resource/Legionary_Q1629605
+library director	http://yago-knowledge.org/resource/Library_Director
+library scientist	http://yago-knowledge.org/resource/Library_Scientist
+lichenologist	http://yago-knowledge.org/resource/Lichenologist
+life scientist	http://yago-knowledge.org/resource/Life_Scientist
+light novelist	http://yago-knowledge.org/resource/Light_Novelist
+lighting designer	http://yago-knowledge.org/resource/Lighting_design
+limnologist	http://yago-knowledge.org/resource/Limnologist
+literary critic	http://yago-knowledge.org/resource/Literary_Critic
+literary historian	http://yago-knowledge.org/resource/Literary_Historian
+literary scholar	http://yago-knowledge.org/resource/Literary_Scholar_Q17167049
+literary theorist	http://yago-knowledge.org/resource/Literary_Theorist
+literary translator	http://yago-knowledge.org/resource/Literary_Translator
+lithographer	http://yago-knowledge.org/resource/Lithographer
+liturgist	http://yago-knowledge.org/resource/Liturgist
+local government officer	http://yago-knowledge.org/resource/Local_Government_Officer
+local government official	http://yago-knowledge.org/resource/Local_Government_Official
+local historian	http://yago-knowledge.org/resource/Local_Historian
+local politician	http://yago-knowledge.org/resource/Local_Politician
+lord mayor	http://yago-knowledge.org/resource/Lord_Mayor
+machine learning engineer	http://yago-knowledge.org/resource/Machine_Learning_Engineer
+magazine editor	http://yago-knowledge.org/resource/Magazine_Editor
+magazine writer	http://yago-knowledge.org/resource/Magazine_Writer
+magistrate	http://yago-knowledge.org/resource/Magistrate_Q16009129
+mahjong player	http://yago-knowledge.org/resource/Mahjong_Player
+malacologist	http://yago-knowledge.org/resource/Malacologist
+mammalogist	http://yago-knowledge.org/resource/Mammalogist
+management assistant	http://yago-knowledge.org/resource/Management_Assistant
+management engineer	http://yago-knowledge.org/resource/Management_Engineer
+management scientist	http://yago-knowledge.org/resource/Management_Scientist
+managing director	http://yago-knowledge.org/resource/Managing_Director
+map drawer	http://yago-knowledge.org/resource/Map_Drawer
+marine ecologist	http://yago-knowledge.org/resource/Marine_Ecologist
+marine engineer	http://yago-knowledge.org/resource/Marine_Engineer
+marine painter	http://yago-knowledge.org/resource/Marine_Painter
+marine scientist	http://yago-knowledge.org/resource/Marine_Scientist
+marketing executive	http://yago-knowledge.org/resource/Marketing_Executive
+marketing manager	http://yago-knowledge.org/resource/Marketing_Manager
+mass murderer	http://yago-knowledge.org/resource/Mass_Murderer
+master builder	http://yago-knowledge.org/resource/Master_Builder
+materials engineer	http://yago-knowledge.org/resource/Materials_Engineer
+materials scientist	http://yago-knowledge.org/resource/Materials_Scientist
+mathematics teacher	http://yago-knowledge.org/resource/Mathematics_Teacher
+mayor of Amsterdam	http://yago-knowledge.org/resource/Mayor_Of_Amsterdam
+mayor of Bordeaux	http://yago-knowledge.org/resource/Mayor_Of_Bordeaux
+mechanical designer	http://yago-knowledge.org/resource/Mechanical_Designer
+media executive	http://yago-knowledge.org/resource/Media_Executive
+media historian	http://yago-knowledge.org/resource/Media_Historian
+media manager	http://yago-knowledge.org/resource/Media_Manager
+media personality	http://yago-knowledge.org/resource/Media_Personality
+media scholar	http://yago-knowledge.org/resource/Media_Scholar
+mediator	http://yago-knowledge.org/resource/Mediator
+medical administrator	http://yago-knowledge.org/resource/Medical_Administrator
+medical historian	http://yago-knowledge.org/resource/Medical_Historian
+medical journalist	http://yago-knowledge.org/resource/Medical_Journalist
+medical officer	http://yago-knowledge.org/resource/Medical_Officer_Q10855616
+medical researcher	http://yago-knowledge.org/resource/Medical_Researcher
+medical writer	http://yago-knowledge.org/resource/Medical_Writer
+medieval archaeologist	http://yago-knowledge.org/resource/Medieval_Archaeologist
+medieval historian	http://yago-knowledge.org/resource/Medieval_Historian
+medievalist	http://yago-knowledge.org/resource/Medievalist
+member of the Assembly of Madrid	http://yago-knowledge.org/resource/Member_Of_The_Assembly_Of_Madrid
+member of the Corts Valencianes	http://yago-knowledge.org/resource/Member_Of_The_Corts_Valencianes
+member of the Diet of Finland	http://yago-knowledge.org/resource/Member_Of_The_Diet_Of_Finland
+member of the Federal Assembly of Czechoslovakia	http://yago-knowledge.org/resource/Member_Of_The_Federal_Assembly_Of_Czechoslovakia
+member of the Federation Council of Russia	http://yago-knowledge.org/resource/Member_Of_The_Federation_Council_Of_Russia
+member of the Grand National Assembly of Turkey	http://yago-knowledge.org/resource/Member_Of_The_Grand_National_Assembly_Of_Turkey
+member of the Hellenic Parliament	http://yago-knowledge.org/resource/Member_Of_The_Hellenic_Parliament
+member of the House of Lords	http://yago-knowledge.org/resource/Member_Of_The_House_Of_Lords
+member of the House of Representatives of Japan	http://yago-knowledge.org/resource/Member_Of_The_House_Of_Representatives_Of_Japan
+member of the Parliament of Finland	http://yago-knowledge.org/resource/Member_Of_The_Parliament_Of_Finland
+member of the Pennsylvania State Senate	http://yago-knowledge.org/resource/Member_Of_The_Pennsylvania_State_Senate
+member of the Reichstag of Nazi Germany	http://yago-knowledge.org/resource/Member_Of_The_Reichstag_Of_Nazi_Germany
+member of the Sejm	http://yago-knowledge.org/resource/Member_Of_The_Sejm
+member of the Sejm of the Polish People's Republic	http://yago-knowledge.org/resource/Member_Of_The_Sejm_Of_The_Polish_People_S_Republic
+member of the Senate of Nigeria	http://yago-knowledge.org/resource/Member_Of_The_Senate_Of_Nigeria
+member of the Volkskammer	http://yago-knowledge.org/resource/Member_Of_The_Volkskammer
+memoirist	http://yago-knowledge.org/resource/Memoirist
+mental health advocate	http://yago-knowledge.org/resource/Mental_Health_Advocate
+metallurgical engineer	http://yago-knowledge.org/resource/Metallurgical_Engineer
+metallurgist	http://yago-knowledge.org/resource/Metallurgist_Q18576582
+mezzotinter	http://yago-knowledge.org/resource/Mezzotinter
+micropaleontologist	http://yago-knowledge.org/resource/Micropaleontologist
+military commander	http://yago-knowledge.org/resource/Military_Commander_Q11545923
+military engineer	http://yago-knowledge.org/resource/Combat_engineer
+military flight engineer	http://yago-knowledge.org/resource/Military_Flight_Engineer
+military governor	http://yago-knowledge.org/resource/Military_Governor_Q106160558
+military historian	http://yago-knowledge.org/resource/Military_Historian
+military leader	http://yago-knowledge.org/resource/Military_Leader_Q1402561
+military official	http://yago-knowledge.org/resource/Military_Official
+military scientist	http://yago-knowledge.org/resource/Military_Scientist
+military theorist	http://yago-knowledge.org/resource/Military_Theorist
+military writer	http://yago-knowledge.org/resource/Military_Writer
+mine entrepreneur	http://yago-knowledge.org/resource/Mine_Entrepreneur
+mineralogist	http://yago-knowledge.org/resource/Mineralogist
+miniature painter	http://yago-knowledge.org/resource/Miniature_Painter
+miniaturist	http://yago-knowledge.org/resource/Miniaturist_Q47494964
+minister of culture	http://yago-knowledge.org/resource/Culture_minister
+minister of social affairs	http://yago-knowledge.org/resource/Minister_Of_Social_Affairs_Q22690704
+ministry official	http://yago-knowledge.org/resource/Ministry_Official
+model railroader	http://yago-knowledge.org/resource/Model_Railroader_Q22812942
+modeler	http://yago-knowledge.org/resource/Modeler
+molecular biologist	http://yago-knowledge.org/resource/Molecular_Biologist
+molecular geneticist	http://yago-knowledge.org/resource/Molecular_Geneticist
+mosaicist	http://yago-knowledge.org/resource/Mosaicist
+motocross rider	http://yago-knowledge.org/resource/Motocross_Rider
+motorboat racer	http://yago-knowledge.org/resource/Motorboat_Racer
+motorcycle racer	http://yago-knowledge.org/resource/Motorcycle_Racer
+motorcyclist	http://yago-knowledge.org/resource/Motorcyclist
+mountain biker	http://yago-knowledge.org/resource/Mountain_Biker
+mountain rescuer	http://yago-knowledge.org/resource/Mountain_Rescuer
+multimedia artist	http://yago-knowledge.org/resource/Multimedia_Artist
+municipal councillor	http://yago-knowledge.org/resource/Municipal_Councillor
+municipal employee	http://yago-knowledge.org/resource/Municipal_Employee
+municipal manager	http://yago-knowledge.org/resource/Municipal_Manager
+museologist	http://yago-knowledge.org/resource/Museologist
+museum director	http://yago-knowledge.org/resource/Museum_Director
+museum educator	http://yago-knowledge.org/resource/Museum_Educator
+museum professional	http://yago-knowledge.org/resource/Museum_Professional
+music arranger	http://yago-knowledge.org/resource/Music_Arranger
+music artist	http://yago-knowledge.org/resource/Music_Artist
+music dealer	http://yago-knowledge.org/resource/Music_Dealer
+music educator	http://yago-knowledge.org/resource/Music_Educator
+music historian	http://yago-knowledge.org/resource/Music_Historian
+music journalist	http://yago-knowledge.org/resource/Music_Journalist
+music professor	http://yago-knowledge.org/resource/Music_Professor
+music publicist	http://yago-knowledge.org/resource/Music_Publicist
+music publisher	http://yago-knowledge.org/resource/Music_Publisher
+musical instrument maker	http://yago-knowledge.org/resource/Musical_Instrument_Maker
+musical theatre actor	http://yago-knowledge.org/resource/Musical_Theatre_Actor
+mycologist	http://yago-knowledge.org/resource/Mycologist
+myrmecologist	http://yago-knowledge.org/resource/Myrmecologist
+mythographer	http://yago-knowledge.org/resource/Mythographer
+nanotechnologist	http://yago-knowledge.org/resource/Nanotechnologist
+narrator	http://yago-knowledge.org/resource/Narrator_Q755070
+national champion	http://yago-knowledge.org/resource/National_Champion
+nationalist activist	http://yago-knowledge.org/resource/Nationalist_Activist
+naval personnel	http://yago-knowledge.org/resource/Naval_Personnel
+navy sailor	http://yago-knowledge.org/resource/Navy_Sailor
+needleworker	http://yago-knowledge.org/resource/Needleworker
+nematologist	http://yago-knowledge.org/resource/Nematologist
+neurobiologist	http://yago-knowledge.org/resource/Neurobiologist
+neurophysiologist	http://yago-knowledge.org/resource/Neurophysiologist
+newspaper editor	http://yago-knowledge.org/resource/Newspaper_Editor
+newspaper proprietor	http://yago-knowledge.org/resource/Newspaper_Proprietor
+nightclub owner	http://yago-knowledge.org/resource/Nightclub_Owner
+nihon-buyō dancer	http://yago-knowledge.org/resource/Nihon-Buyō_Dancer
+non-fiction writer	http://yago-knowledge.org/resource/Non-Fiction_Writer
+nonprofit administrator	http://yago-knowledge.org/resource/Nonprofit_Administrator
+nuclear chemist	http://yago-knowledge.org/resource/Nuclear_Chemist
+nuclear physicist	http://yago-knowledge.org/resource/Nuclear_Physicist
+object artist	http://yago-knowledge.org/resource/Object_Artist
+ocean rower	http://yago-knowledge.org/resource/Ocean_Rower
+oenologist	http://yago-knowledge.org/resource/Oenologist
+officer of the Milicja Obywatelska	http://yago-knowledge.org/resource/Officer_Of_The_Milicja_Obywatelska
+oil painter	http://yago-knowledge.org/resource/Oil_Painter
+opera director	http://yago-knowledge.org/resource/Opera_Director_Q28054786
+operations researcher	http://yago-knowledge.org/resource/Operations_Researcher
+operetta singer	http://yago-knowledge.org/resource/Operetta_Singer
+opinion journalist	http://yago-knowledge.org/resource/Opinion_writer
+optical engineer	http://yago-knowledge.org/resource/Optical_Engineer
+optician	http://yago-knowledge.org/resource/Optician
+oral historian	http://yago-knowledge.org/resource/Oral_Historian
+orchestrator	http://yago-knowledge.org/resource/Orchestrator
+organic chemist	http://yago-knowledge.org/resource/Organic_Chemist
+organization leader	http://yago-knowledge.org/resource/Organization_Leader
+organizer of film production	http://yago-knowledge.org/resource/Organizer_Of_Film_Production
+orientalist	http://yago-knowledge.org/resource/Orientalist
+ostracodologist	http://yago-knowledge.org/resource/Ostracodologist
+padel player	http://yago-knowledge.org/resource/Padel_Player
+palaeographer	http://yago-knowledge.org/resource/Palaeographer
+paleobiologist	http://yago-knowledge.org/resource/Paleobiologist
+paleobotanist	http://yago-knowledge.org/resource/Paleobotanist
+paleoclimatologist	http://yago-knowledge.org/resource/Paleoclimatologist
+paleoecologist	http://yago-knowledge.org/resource/Paleoecologist
+paleoentomologist	http://yago-knowledge.org/resource/Paleoentomologist
+palynologist	http://yago-knowledge.org/resource/Palynologist
+paper artist	http://yago-knowledge.org/resource/Paper_Artist
+para table tennis player	http://yago-knowledge.org/resource/Para_Table_Tennis_Player
+parapsychologist	http://yago-knowledge.org/resource/Parapsychologist
+parasitologist	http://yago-knowledge.org/resource/Parasitologist
+particle physicist	http://yago-knowledge.org/resource/Particle_Physicist
+party official	http://yago-knowledge.org/resource/Party_Official
+pathophysiologist	http://yago-knowledge.org/resource/Pathophysiologist
+patriot	http://yago-knowledge.org/resource/Patriot_Q16351788
+patristic scholar	http://yago-knowledge.org/resource/Patristic_Scholar
+pesäpallo manager	http://yago-knowledge.org/resource/Pesäpallo_Manager
+pesäpallo player	http://yago-knowledge.org/resource/Pesäpallo_Player
+petrographer	http://yago-knowledge.org/resource/Petrographer
+petroleum engineer	http://yago-knowledge.org/resource/Petroleum_Engineer
+petrologist	http://yago-knowledge.org/resource/Petrologist
+pharmaceutical chemist	http://yago-knowledge.org/resource/Pharmaceutical_Chemist
+pharmaceutical scientist	http://yago-knowledge.org/resource/Pharmaceutical_Scientist
+philatelist	http://yago-knowledge.org/resource/Philatelist
+philosopher of language	http://yago-knowledge.org/resource/Philosopher_Of_Language
+philosophy historian	http://yago-knowledge.org/resource/Philosophy_Historian
+philosophy teacher	http://yago-knowledge.org/resource/Philosophy_Teacher
+phonetician	http://yago-knowledge.org/resource/Phonetician
+phycologist	http://yago-knowledge.org/resource/Phycologist
+physical geographer	http://yago-knowledge.org/resource/Physical_Geographer
+physics teacher	http://yago-knowledge.org/resource/Physics_Teacher
+phytopathologist	http://yago-knowledge.org/resource/Phytopathologist
+piano maker	http://yago-knowledge.org/resource/Piano_Maker
+piano tuner	http://yago-knowledge.org/resource/Piano_Tuner
+picture book writer	http://yago-knowledge.org/resource/Picture_Book_Writer
+planetary geologist	http://yago-knowledge.org/resource/Planetary_Geologist
+planetary scientist	http://yago-knowledge.org/resource/Planetary_Scientist
+plant ecologist	http://yago-knowledge.org/resource/Plant_Ecologist
+plant physiologist	http://yago-knowledge.org/resource/Plant_Physiologist
+plantation owner	http://yago-knowledge.org/resource/Plantation_Owner
+plastic artist	http://yago-knowledge.org/resource/Plastic_Artist
+poker player	http://yago-knowledge.org/resource/Poker_Player_Q15295720
+polar explorer	http://yago-knowledge.org/resource/Polar_Explorer
+police detective	http://yago-knowledge.org/resource/Police_Detective
+policy advisor	http://yago-knowledge.org/resource/Policy_Advisor
+political appointee	http://yago-knowledge.org/resource/Political_Appointee
+political economist	http://yago-knowledge.org/resource/Political_Economist_Q1227195
+political philosopher	http://yago-knowledge.org/resource/Political_Philosopher
+political writer	http://yago-knowledge.org/resource/Political_Writer
+pollster	http://yago-knowledge.org/resource/Pollster
+polo player	http://yago-knowledge.org/resource/Polo_Player
+polonist	http://yago-knowledge.org/resource/Polonist
+polymer chemist	http://yago-knowledge.org/resource/Polymer_Chemist
+pomologist	http://yago-knowledge.org/resource/Pomologist
+pool player	http://yago-knowledge.org/resource/Pool_Player
+porcelain painter	http://yago-knowledge.org/resource/Porcelain_Painter_Q24056480
+portrait painter	http://yago-knowledge.org/resource/Portrait_Painter
+portrait photographer	http://yago-knowledge.org/resource/Portrait_Photographer
+portraitist	http://yago-knowledge.org/resource/Portraitist
+potter	http://yago-knowledge.org/resource/Potter
+pottery painter	http://yago-knowledge.org/resource/Pottery_Painter
+prehistorian	http://yago-knowledge.org/resource/Prehistorian
+premier président	http://yago-knowledge.org/resource/Premier_Président
+preparator	http://yago-knowledge.org/resource/Preparator
+president of the general council	http://yago-knowledge.org/resource/President_Of_The_General_Council
+presiding judge	http://yago-knowledge.org/resource/Presiding_Judge
+primary school teacher	http://yago-knowledge.org/resource/Primary_School_Teacher
+primatologist	http://yago-knowledge.org/resource/Primatologist
+print publisher	http://yago-knowledge.org/resource/Print_Publisher
+printer	http://yago-knowledge.org/resource/Printer_Q175151
+printseller	http://yago-knowledge.org/resource/Printseller
+procurador en Cortes	http://yago-knowledge.org/resource/Procurador_En_Cortes
+producer	http://yago-knowledge.org/resource/Producer
+product designer	http://yago-knowledge.org/resource/Product_Designer
+production manager	http://yago-knowledge.org/resource/Production_Manager
+professional baseball player	http://yago-knowledge.org/resource/Professional_Baseball_Player
+professional mahjong player	http://yago-knowledge.org/resource/Professional_Mahjong_Player
+professional photographer	http://yago-knowledge.org/resource/Professional_Photographer_Q98084799
+professor of economics	http://yago-knowledge.org/resource/Professor_Of_Economics
+professor of mathematics	http://yago-knowledge.org/resource/Professor_Of_Mathematics
+professor of medicine	http://yago-knowledge.org/resource/Professor_Of_Medicine
+professor of philosophy	http://yago-knowledge.org/resource/Professor_Of_Philosophy
+professor of physics	http://yago-knowledge.org/resource/Professor_Of_Physics
+professor of psychology	http://yago-knowledge.org/resource/Professor_Of_Psychology
+program host	http://yago-knowledge.org/resource/Program_Host
+proofreader	http://yago-knowledge.org/resource/Proofreader
+prose writer	http://yago-knowledge.org/resource/Prose_Writer
+protozoologist	http://yago-knowledge.org/resource/Protozoologist
+public administration scholar	http://yago-knowledge.org/resource/Public_Administration_Scholar
+public health scientist	http://yago-knowledge.org/resource/Public_Health_Scientist
+public relations executive	http://yago-knowledge.org/resource/Public_Relations_Executive
+publican	http://yago-knowledge.org/resource/Publican_Q24729786
+puppet maker	http://yago-knowledge.org/resource/Puppet_Maker
+pétanque player	http://yago-knowledge.org/resource/Pétanque_Player
+quantum physicist	http://yago-knowledge.org/resource/Quantum_Physicist
+queen	http://yago-knowledge.org/resource/Queen_Q16511993
+quilter	http://yago-knowledge.org/resource/Quilter
+quiltmaker	http://yago-knowledge.org/resource/Quiltmaker
+quizzer	http://yago-knowledge.org/resource/Quizzer
+race queen	http://yago-knowledge.org/resource/Race_Queen_Q112040
+racehorse owner and breeder	http://yago-knowledge.org/resource/Racehorse_Owner_And_Breeder
+racquetball player	http://yago-knowledge.org/resource/Racquetball_Player
+radio DJ	http://yago-knowledge.org/resource/Radio_Dj
+radio director	http://yago-knowledge.org/resource/Radio_Director
+radio editor	http://yago-knowledge.org/resource/Radio_Editor
+radio journalist	http://yago-knowledge.org/resource/Radio_Journalist
+radio playwright	http://yago-knowledge.org/resource/Radio_Playwright
+radiobiologist	http://yago-knowledge.org/resource/Radiobiologist
+railway engineer	http://yago-knowledge.org/resource/Railway_Engineer
+railway executive	http://yago-knowledge.org/resource/Railway_Executive
+railway worker	http://yago-knowledge.org/resource/Railway_Worker
+railwayman	http://yago-knowledge.org/resource/Railwayman
+rakugoka	http://yago-knowledge.org/resource/Rakugoka
+rally driver	http://yago-knowledge.org/resource/Rally_Driver
+real estate developer	http://yago-knowledge.org/resource/Property_developer
+reality television participant	http://yago-knowledge.org/resource/Reality_Television_Participant
+rebel	http://yago-knowledge.org/resource/Rebel_Q1125062
+reciter	http://yago-knowledge.org/resource/Reciter
+recruiter	http://yago-knowledge.org/resource/Recruiter_Q2072298
+red-figure vase painter	http://yago-knowledge.org/resource/Red-Figure_Vase_Painter
+regionalist	http://yago-knowledge.org/resource/Regionalist_Q104541811
+reindeer herder	http://yago-knowledge.org/resource/Reindeer_Herder
+religious education teacher	http://yago-knowledge.org/resource/Religious_Education_Teacher
+religious leader	http://yago-knowledge.org/resource/Religious_Leader
+religious studies scholar	http://yago-knowledge.org/resource/Religious_Studies_Scholar
+religious writer	http://yago-knowledge.org/resource/Religious_Writer
+research scientist	http://yago-knowledge.org/resource/Research_Scientist
+reserve officer	http://yago-knowledge.org/resource/Reserve_Officer
+resistance fighter	http://yago-knowledge.org/resource/Resistance_Fighter
+restaurant owner	http://yago-knowledge.org/resource/Restaurant_Owner
+restorer	http://yago-knowledge.org/resource/Restorer
+retired	http://yago-knowledge.org/resource/Retired
+reviewer	http://yago-knowledge.org/resource/Reviewer
+rhetorician	http://yago-knowledge.org/resource/Rhetorician
+rider	http://yago-knowledge.org/resource/Rider_Q11998775
+rink hockey player	http://yago-knowledge.org/resource/Rink_Hockey_Player
+road cyclist	http://yago-knowledge.org/resource/Road_Cyclist
+rock drummer	http://yago-knowledge.org/resource/Rock_Drummer
+rock musician	http://yago-knowledge.org/resource/Rock_Musician
+rock singer	http://yago-knowledge.org/resource/Rock_Singer
+rodeo rider	http://yago-knowledge.org/resource/Rodeo_Rider_Q21517059
+role-playing game designer	http://yago-knowledge.org/resource/Role-Playing_Game_Designer
+roller skater	http://yago-knowledge.org/resource/Roller_Skater
+romanist	http://yago-knowledge.org/resource/Romanist
+rose breeder	http://yago-knowledge.org/resource/Rose_Breeder
+rowing coach	http://yago-knowledge.org/resource/Rowing_Coach
+royalty	http://yago-knowledge.org/resource/Royalty_Q11573099
+rugby league coach	http://yago-knowledge.org/resource/Rugby_League_Coach
+rugby union coach	http://yago-knowledge.org/resource/Rugby_Union_Coach
+rugby union executive	http://yago-knowledge.org/resource/Rugby_Union_Executive
+ruler	http://yago-knowledge.org/resource/Ruler_Q1097498
+saddler	http://yago-knowledge.org/resource/Saddler
+sailor	http://yago-knowledge.org/resource/Sailor_Q476246
+salesperson	http://yago-knowledge.org/resource/Salesman
+satirist	http://yago-knowledge.org/resource/Satirist
+scholar of American literature	http://yago-knowledge.org/resource/Scholar_Of_American_Literature
+scholar of British literature	http://yago-knowledge.org/resource/Scholar_Of_British_Literature
+scholar of English	http://yago-knowledge.org/resource/Scholar_Of_English
+scholar of French literature	http://yago-knowledge.org/resource/Scholar_Of_French_Literature
+scholar of German literature	http://yago-knowledge.org/resource/Scholar_Of_German_Literature
+scholar of Japanese literature	http://yago-knowledge.org/resource/Scholar_Of_Japanese_Literature
+school inspector	http://yago-knowledge.org/resource/School_Inspector
+school teacher	http://yago-knowledge.org/resource/School_Teacher
+science administrator	http://yago-knowledge.org/resource/Science_Administrator
+science fiction writer	http://yago-knowledge.org/resource/Science_Fiction_Writer
+science journalist	http://yago-knowledge.org/resource/Science_Journalist
+science teacher	http://yago-knowledge.org/resource/Science_Teacher_Q101445634
+science writer	http://yago-knowledge.org/resource/Science_Writer
+scientific collector	http://yago-knowledge.org/resource/Scientific_Collector
+scientific editor	http://yago-knowledge.org/resource/Scientific_Editor
+scientific illustrator	http://yago-knowledge.org/resource/Scientific_Illustrator
+scientific instrument maker	http://yago-knowledge.org/resource/Scientific_Instrument_Maker
+seafarer	http://yago-knowledge.org/resource/Seafarer
+seamstress	http://yago-knowledge.org/resource/Seamstress
+secondary school teacher	http://yago-knowledge.org/resource/Secondary_School_Teacher
+secretary general	http://yago-knowledge.org/resource/Secretary_General_Q2003810
+section chief	http://yago-knowledge.org/resource/Section_Chief
+sedimentologist	http://yago-knowledge.org/resource/Sedimentologist
+seer	http://yago-knowledge.org/resource/Seer_Q2191756
+seismologist	http://yago-knowledge.org/resource/Seismologist
+sex educator	http://yago-knowledge.org/resource/Sex_Educator
+ship captain	http://yago-knowledge.org/resource/Sea_captain
+shipbuilder	http://yago-knowledge.org/resource/Shipbuilder
+shoe designer	http://yago-knowledge.org/resource/Shoe_Designer
+shop assistant	http://yago-knowledge.org/resource/Shop_Assistant_Q5803091
+show jumper	http://yago-knowledge.org/resource/Show_Jumper
+sideshow performer	http://yago-knowledge.org/resource/Sideshow_Performer
+silent film actor	http://yago-knowledge.org/resource/Silent_Film_Actor
+silhouette artist	http://yago-knowledge.org/resource/Silhouette_Artist
+sinologist	http://yago-knowledge.org/resource/Sinologist
+skipper	http://yago-knowledge.org/resource/Skipper
+slam poet	http://yago-knowledge.org/resource/Slam_Poet
+slave trader	http://yago-knowledge.org/resource/Slave_Trader
+slavist	http://yago-knowledge.org/resource/Slavist
+slovakist	http://yago-knowledge.org/resource/Slovakist
+snooker player	http://yago-knowledge.org/resource/Snooker_Player
+soccer commentator	http://yago-knowledge.org/resource/Soccer_Commentator
+social geographer	http://yago-knowledge.org/resource/Social_Geographer
+social historian	http://yago-knowledge.org/resource/Social_Historian
+social media manager	http://yago-knowledge.org/resource/Social_Media_Manager
+social pedagogue	http://yago-knowledge.org/resource/Social_Pedagogue
+social scientist	http://yago-knowledge.org/resource/Social_Scientist
+sociolinguist	http://yago-knowledge.org/resource/Sociolinguist
+softball coach	http://yago-knowledge.org/resource/Softball_Coach
+softball player	http://yago-knowledge.org/resource/Softball_Player
+soil scientist	http://yago-knowledge.org/resource/Soil_Scientist
+soloist	http://yago-knowledge.org/resource/Soloist
+sound artist	http://yago-knowledge.org/resource/Sound_Artist
+sound designer	http://yago-knowledge.org/resource/Sound_Designer
+sound operator	http://yago-knowledge.org/resource/Sound_Operator
+soviet militiaman	http://yago-knowledge.org/resource/Soviet_Militiaman
+space scientist	http://yago-knowledge.org/resource/Space_Scientist
+special education teacher	http://yago-knowledge.org/resource/Special_Education_Teacher
+speedcuber	http://yago-knowledge.org/resource/Speedcuber
+speedway rider	http://yago-knowledge.org/resource/Speedway_Rider
+speleologist	http://yago-knowledge.org/resource/Speleologist
+spiritual leader	http://yago-knowledge.org/resource/Spiritual_Leader
+spiritual teacher	http://yago-knowledge.org/resource/Spiritual_Teacher
+spoken word artist	http://yago-knowledge.org/resource/Spoken_Word_Artist
+spongiologist	http://yago-knowledge.org/resource/Spongiologist
+sports announcer	http://yago-knowledge.org/resource/Sports_Announcer
+sports executive	http://yago-knowledge.org/resource/Sports_Executive
+sports official	http://yago-knowledge.org/resource/Sports_Official
+sports pedagogue	http://yago-knowledge.org/resource/Sports_Pedagogue
+sports photographer	http://yago-knowledge.org/resource/Sports_Photographer
+sports scientist	http://yago-knowledge.org/resource/Sports_Scientist
+sportsperson	http://yago-knowledge.org/resource/Sportsperson
+squash player	http://yago-knowledge.org/resource/Squash_Player
+stage manager	http://yago-knowledge.org/resource/Stage_Manager_Q19375711
+stained-glass artist	http://yago-knowledge.org/resource/Stained-Glass_Artist
+stationer	http://yago-knowledge.org/resource/Stationer
+stillborn child	http://yago-knowledge.org/resource/Stillborn_Child
+storyteller	http://yago-knowledge.org/resource/Storyteller_Q12869138
+submariner	http://yago-knowledge.org/resource/Submariner
+swimming coach	http://yago-knowledge.org/resource/Swimming_Coach
+syndicalist	http://yago-knowledge.org/resource/Syndicalist
+systems engineer	http://yago-knowledge.org/resource/Systems_Engineer
+table tennis player	http://yago-knowledge.org/resource/Table_Tennis_Player
+talk show host	http://yago-knowledge.org/resource/Talk_Show_Host
+talmudist	http://yago-knowledge.org/resource/Talmudist
+tapestry weaver	http://yago-knowledge.org/resource/Tapestry_Weaver
+tapissier	http://yago-knowledge.org/resource/Tapissier
+tardigradologist	http://yago-knowledge.org/resource/Tardigradologist
+tax inspector	http://yago-knowledge.org/resource/Tax_Inspector
+taxonomist	http://yago-knowledge.org/resource/Taxonomist
+tea master	http://yago-knowledge.org/resource/Tea_Master
+team manager	http://yago-knowledge.org/resource/Team_Manager
+technologist	http://yago-knowledge.org/resource/Technologist
+telecommunications engineer	http://yago-knowledge.org/resource/Telecommunications_Engineer
+televangelist	http://yago-knowledge.org/resource/Televangelist_Q30107072
+television editor	http://yago-knowledge.org/resource/Television_Editor
+television executive	http://yago-knowledge.org/resource/Television_Executive
+television journalist	http://yago-knowledge.org/resource/Television_Journalist
+television writer	http://yago-knowledge.org/resource/Television_Writer
+temperance worker	http://yago-knowledge.org/resource/Temperance_Worker
+tennis coach	http://yago-knowledge.org/resource/Tennis_Coach
+terrorist	http://yago-knowledge.org/resource/Terrorist
+textbook writer	http://yago-knowledge.org/resource/Textbook_Writer
+textile artist	http://yago-knowledge.org/resource/Textile_Artist
+textile designer	http://yago-knowledge.org/resource/Textile_Designer
+textile manufacturer	http://yago-knowledge.org/resource/Textile_Manufacturer
+textile worker	http://yago-knowledge.org/resource/Textile_Worker
+theater artist	http://yago-knowledge.org/resource/Theater_Artist
+theatre critic	http://yago-knowledge.org/resource/Theatre_Critic
+theatre designer	http://yago-knowledge.org/resource/Theatre_Designer
+theatre historian	http://yago-knowledge.org/resource/Theatre_Historian
+theatre maker	http://yago-knowledge.org/resource/Theatre_Maker
+theatrical director	http://yago-knowledge.org/resource/Theatre_director
+theorist	http://yago-knowledge.org/resource/Theorist
+theosophist	http://yago-knowledge.org/resource/Theosophist
+timber merchant	http://yago-knowledge.org/resource/Timber_Merchant
+tobacco grower	http://yago-knowledge.org/resource/Tobacco_Grower
+top official	http://yago-knowledge.org/resource/Top_Official
+topographer	http://yago-knowledge.org/resource/Topographer
+topologist	http://yago-knowledge.org/resource/Topologist
+toxicologist	http://yago-knowledge.org/resource/Toxicologist
+track and field coach	http://yago-knowledge.org/resource/Track_And_Field_Coach
+track cyclist	http://yago-knowledge.org/resource/Track_Cyclist
+transport minister	http://yago-knowledge.org/resource/Transport_Minister_Q12339722
+transportation engineer	http://yago-knowledge.org/resource/Transportation_Engineer
+travel agent	http://yago-knowledge.org/resource/Travel_Agent
+travel guide	http://yago-knowledge.org/resource/Travel_Guide_Q2073907
+travel writer	http://yago-knowledge.org/resource/Travel_Writer
+traveler	http://yago-knowledge.org/resource/Traveler_Q12356615
+turner	http://yago-knowledge.org/resource/Turner_Q1716419
+type designer	http://yago-knowledge.org/resource/Type_Designer
+type founder	http://yago-knowledge.org/resource/Type_Founder
+typist	http://yago-knowledge.org/resource/Typist
+typographer	http://yago-knowledge.org/resource/Typographer
+ukiyo-e artist	http://yago-knowledge.org/resource/Ukiyo-E_Artist
+unemployed	http://yago-knowledge.org/resource/Unemployed_Q28790169
+university president	http://yago-knowledge.org/resource/University_President
+university teacher	http://yago-knowledge.org/resource/University_Teacher
+upholsterer	http://yago-knowledge.org/resource/Upholsterer
+urban designer	http://yago-knowledge.org/resource/Urban_Designer
+vase painter	http://yago-knowledge.org/resource/Vase_Painter
+vaudeville performer	http://yago-knowledge.org/resource/Vaudeville_Performer
+venture capitalist	http://yago-knowledge.org/resource/Venture_Capitalist
+veterinary scientist	http://yago-knowledge.org/resource/Veterinary_Scientist
+vicar apostolic	http://yago-knowledge.org/resource/Vicar_Apostolic
+vice director	http://yago-knowledge.org/resource/Vice_Director
+video artist	http://yago-knowledge.org/resource/Video_Artist
+video game composer	http://yago-knowledge.org/resource/Video_Game_Composer
+video game developer	http://yago-knowledge.org/resource/Video_Game_Developer
+video game director	http://yago-knowledge.org/resource/Game_director
+video game journalist	http://yago-knowledge.org/resource/Video_Game_Journalist
+viol player	http://yago-knowledge.org/resource/Viol_Player
+violin maker	http://yago-knowledge.org/resource/Violin_Maker
+visiting professor	http://yago-knowledge.org/resource/Visiting_scholar
+volleyball coach	http://yago-knowledge.org/resource/Volleyball_Coach
+waka poet	http://yago-knowledge.org/resource/Waka_Poet
+war chief	http://yago-knowledge.org/resource/War_Chief
+water polo coach	http://yago-knowledge.org/resource/Water_Polo_Coach
+water polo player	http://yago-knowledge.org/resource/Water_Polo_Player
+whaler	http://yago-knowledge.org/resource/Whaler_Q28466165
+wheelchair basketball player	http://yago-knowledge.org/resource/Wheelchair_Basketball_Player
+wholesaler	http://yago-knowledge.org/resource/Wholesaler_Q12310153
+wildlife photographer	http://yago-knowledge.org/resource/Wildlife_Photographer_Q64213888
+wine merchant	http://yago-knowledge.org/resource/Wine_Merchant
+winegrower	http://yago-knowledge.org/resource/Winemaker
+winemaker	http://yago-knowledge.org/resource/Winemaker_Q21771805
+women's rights activist	http://yago-knowledge.org/resource/Women_s_rights_activist
+wood carver	http://yago-knowledge.org/resource/Wood_Carver
+works manager	http://yago-knowledge.org/resource/Works_Manager
+wrestling coach	http://yago-knowledge.org/resource/Wrestling_Coach
+wushu practitioner	http://yago-knowledge.org/resource/Wushu_Practitioner
+yoga instructor	http://yago-knowledge.org/resource/Yoga_Instructor
+young adult author	http://yago-knowledge.org/resource/Young_Adult_Author

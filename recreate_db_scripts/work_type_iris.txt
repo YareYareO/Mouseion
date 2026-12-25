@@ -1,0 +1,14 @@
+Art print	http://yago-knowledge.org/resource/Art_print
+Book	http://schema.org/Book
+Codex	http://yago-knowledge.org/resource/Codex
+Illuminated manuscript	http://yago-knowledge.org/resource/Illuminated_manuscript
+Manuscript fragment	http://yago-knowledge.org/resource/Manuscript_fragment
+New Testament manuscript	http://yago-knowledge.org/resource/New_Testament_manuscript
+Novel	http://yago-knowledge.org/resource/Novel
+Palm-leaf manuscript	http://yago-knowledge.org/resource/Palm-leaf_manuscript
+Song	http://yago-knowledge.org/resource/Song
+chromolithograph	http://yago-knowledge.org/resource/Chromolithograph
+musical	http://yago-knowledge.org/resource/Musical_Q132083517
+papyrus	http://yago-knowledge.org/resource/Papyrus_Q12043767
+visual artwork	http://yago-knowledge.org/resource/Visual_Artwork
+written work	http://yago-knowledge.org/resource/Written_Work

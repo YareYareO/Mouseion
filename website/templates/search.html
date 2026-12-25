@@ -1,25 +1,29 @@
 {{define "field"}}<p>
     {{if .Range}}
-    <label>{{.Name}} from year <input type="text" name="{{.Name}}_from" size="6"></label>
-    <label>to year <input type="text" name="{{.Name}}_to" size="6"></label>
+    <label><span class="name">{{.Name}} from year</span> <input type="text" name="{{.Name}}_from" size="6"></label>
+    <label><span class="name">to year</span> <input type="text" name="{{.Name}}_to" size="6"></label>
     {{else}}
-    <label>{{.Name}} <input type="text" name="{{.Name}}" size="30" class="suggest" list="list-{{.Name}}" autocomplete="off"></label>
+    <label><span class="name">{{.Name}}</span> <input type="text" name="{{.Name}}" size="30" class="suggest" list="list-{{.Name}}" autocomplete="off"></label>
     <datalist id="list-{{.Name}}"></datalist>
     {{end}}
     <button type="button" class="random" data-field="{{.Name}}">randomize</button>
     {{if .Slider}}
     <span class="range" data-field="{{.Name}}">
-      <label>from: rarest <input type="range" class="range-from" min="0" max="100" value="100"> most common <output>100%</output></label>
+      <label>rarest <input type="range" class="range-from" min="0" max="100" value="100"> common <output>100%</output></label>
       <button type="button" class="range-load">get options</button>
       <select class="range-options" aria-label="{{.Name}} options"><option value="">no options loaded</option></select>
     </span>
     {{end}}
+    {{if .Related}}<span class="related" data-field="{{.Name}}"></span>{{end}}
   </p>{{end}}
-{{define "content"}}<form id="search" data-kind="{{.Form.Kind}}" data-default-type="{{.Form.DefaultType}}">
-  {{range .Form.Open}}
+{{define "content"}}<p><a href="/{{.Form.Hierarchy}}-hierarchy" target="_blank">{{if eq .Title "People"}}Person{{else}}{{.Title}}{{end}} Hierarchy</a> | <a href="/{{.Form.Hierarchy}}-hierarchy-full" target="_blank">{{if eq .Title "People"}}Person{{else}}{{.Title}}{{end}} Hierarchy Full</a></p>
+<form id="search" data-kind="{{.Form.Kind}}" data-default-type="{{.Form.DefaultType}}">
+  {{range $index, $group := .Form.Open}}
   <fieldset>
-    <legend>{{.Title}}</legend>
-    {{range .Fields}}{{template "field" .}}{{end}}
+    <details{{if eq $index 0}} open{{end}}>
+      <summary>{{.Title}}</summary>
+      {{range .Fields}}{{template "field" .}}{{end}}
+    </details>
   </fieldset>
   {{end}}
   {{if .Form.Collapsed}}
@@ -33,16 +37,24 @@
   {{end}}
   </details>
   {{end}}
-  <label>sort by
+  <div id="actions">
+  <label><span class="name">sort by</span>
     <select name="sort">
       <option value="alphabetical">Alphabetical</option>
       <option value="importance">Importance</option>
     </select>
   </label>
   <button type="submit">Search</button>
+  </div>
 </form>
+<nav id="pages" aria-label="pages"></nav>
 <p id="status"></p>
-<ul id="results"></ul>
+<table id="results" hidden>
+  <thead>
+    <tr><th>name</th><th>comment</th><th>More Info</th></tr>
+  </thead>
+  <tbody></tbody>
+</table>
 
 <script src="/static/jquery-3.7.1.min.js"></script>
 <script>
@@ -81,7 +93,7 @@
     $.getJSON("/api/random", { kind: kind, field: field })
       .done(data => {
         if ("value" in data) {
-          inputs.val(data.value);
+          inputs.val(data.value).trigger("change");
         } else {
           inputs.eq(0).val(data.from);
           inputs.eq(1).val(data.to);
@@ -108,28 +120,109 @@
 
   $(".range-options").on("change", function () {
     if (this.value !== "") {
-      $(this).closest("p").find("input[type=text]").val(this.value);
+      $(this).closest("p").find("input[type=text]").val(this.value).trigger("change");
     }
   });
 
-  $("#search").on("submit", function (event) {
-    event.preventDefault();
-    const inputs = $(this).serializeArray().filter(input => input.value.trim() !== "");
-    if (!inputs.some(input => input.name === "type")) {
-      inputs.push({ name: "type", value: $(this).data("default-type") });
+  $(".related").each(function () {
+    const box = $(this);
+    const input = box.closest("p").find("input[type=text]");
+    let request;
+
+    function clear() {
+      if (request) {
+        request.abort();
+      }
+      box.empty();
     }
-    $("#results").empty();
+
+    function add(label, values) {
+      if (values.length === 0) {
+        return;
+      }
+      box.append(" " + label + ": ");
+      values.forEach(value => $("<button>", { type: "button" }).text(value)
+        .on("click", () => input.val(value).trigger("change")).appendTo(box));
+    }
+
+    input.on("input", clear);
+    input.on("change", function () {
+      clear();
+      const value = input.val().trim();
+      if (value === "") {
+        return;
+      }
+      request = $.getJSON("/api/related", { kind: kind, field: box.data("field"), value: value })
+        .done(data => {
+          box.empty();
+          add("broader", data.parents);
+          add("narrower", data.children);
+        });
+    });
+  });
+
+  let searchInputs = [];
+  let searchRequest;
+
+  function showPages(current, last) {
+    const nav = $("#pages").empty();
+    if (last < 2) {
+      return;
+    }
+    const add = (label, page, disabled) => $("<button>", { type: "button" })
+      .text(label).prop("disabled", disabled).on("click", () => search(page)).appendTo(nav);
+    add("previous", current - 1, current === 1);
+    const numbers = [1, current - 2, current - 1, current, current + 1, current + 2, last]
+      .filter(page => page >= 1 && page <= last);
+    let previous = 0;
+    [...new Set(numbers)].sort((a, b) => a - b).forEach(page => {
+      if (page > previous + 1) {
+        nav.append(" … ");
+      }
+      add(page, page, page === current);
+      previous = page;
+    });
+    add("next", current + 1, current === last);
+  }
+
+  function search(page) {
+    if (searchRequest) {
+      searchRequest.abort();
+    }
+    $("#results").prop("hidden", true).find("tbody").empty();
+    $("#pages button").prop("disabled", true);
     $("#status").text("searching...");
-    $.getJSON("/api/" + kind, $.param(inputs))
+    searchRequest = $.getJSON("/api/" + kind, $.param(searchInputs.concat({ name: "page", value: page })))
       .done(data => {
         console.log(data);
-        $("#status").text(data[kind].length + " results");
+        const last = Math.ceil(data.total / data.pageSize);
+        $("#status").text(data.total + " results" + (last > 1 ? ", page " + page + " of " + last : ""));
+        showPages(page, Math.min(last, 1000000));
         data[kind].forEach(entity => {
           const button = $("<button>", { type: "button" }).text("open").on("click", () => window.open("/entity?" + $.param({ iri: entity }), "_blank"));
-          const comment = data.comments[entity];
-          $("<li>").text(cleanIRI(entity) + (comment ? ": " + comment : "") + " ").append(button).appendTo("#results");
+          $("<tr>").append(
+            $("<td>").text(cleanIRI(entity)),
+            $("<td>").text(data.comments[entity] || ""),
+            $("<td>").append(button)
+          ).appendTo("#results tbody");
         });
+        $("#results").prop("hidden", data[kind].length === 0);
       })
-      .fail(xhr => $("#status").text(xhr.responseJSON ? xhr.responseJSON.error : "request failed"));
+      .fail((xhr, reason) => {
+        if (reason !== "abort") {
+          $("#pages").empty();
+          $("#status").text(xhr.responseJSON ? xhr.responseJSON.error : "request failed");
+        }
+      });
+  }
+
+  $("#search").on("submit", function (event) {
+    event.preventDefault();
+    searchInputs = $(this).serializeArray().filter(input => input.value.trim() !== "");
+    if (!searchInputs.some(input => input.name === "type")) {
+      searchInputs.push({ name: "type", value: $(this).data("default-type") });
+    }
+    $("#pages").empty();
+    search(1);
   });
 </script>{{end}}

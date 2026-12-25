@@ -1,0 +1,36 @@
+Basin (geomorphology)	http://yago-knowledge.org/resource/Basin_geomorphology
+City	http://schema.org/City
+Comarca	http://yago-knowledge.org/resource/Comarca
+Conurbation	http://yago-knowledge.org/resource/Conurbation
+Cultural region	http://yago-knowledge.org/resource/Cultural_region
+Desert	http://yago-knowledge.org/resource/Desert
+District	http://yago-knowledge.org/resource/District
+Highland	http://yago-knowledge.org/resource/Highland
+Historic district	http://yago-knowledge.org/resource/Historic_district
+Historical region	http://yago-knowledge.org/resource/Historical_region
+Landscape	http://yago-knowledge.org/resource/Landscape_Q1494307
+Lowland	http://yago-knowledge.org/resource/Lowland
+Massif	http://yago-knowledge.org/resource/Massif
+Mountain range	http://yago-knowledge.org/resource/Mountain_range
+National park	http://yago-knowledge.org/resource/National_park
+Natural region	http://yago-knowledge.org/resource/Natural_region
+Neighbourhood	http://yago-knowledge.org/resource/Neighbourhood
+Peninsula	http://yago-knowledge.org/resource/Peninsula
+Petroglyph	http://yago-knowledge.org/resource/Petroglyph
+Plain	http://yago-knowledge.org/resource/Plain
+Plateau	http://yago-knowledge.org/resource/Plateau
+Roman province	http://yago-knowledge.org/resource/Roman_province
+Subregion	http://yago-knowledge.org/resource/Subregion
+Suburb	http://yago-knowledge.org/resource/Suburb
+Tourism region	http://yago-knowledge.org/resource/Tourism_region
+Town	http://yago-knowledge.org/resource/Town
+Urban area	http://yago-knowledge.org/resource/Urban_area
+Valley	http://yago-knowledge.org/resource/Valley
+World Heritage Site	http://yago-knowledge.org/resource/World_Heritage_Site
+ethnographic region	http://yago-knowledge.org/resource/Ethnographic_Region
+historical territory	http://yago-knowledge.org/resource/Historical_Territory
+locality	http://yago-knowledge.org/resource/Locality_Q3257686
+microregion	http://yago-knowledge.org/resource/Microregion_Q11781066
+nature area	http://yago-knowledge.org/resource/Nature_Area
+region	http://yago-knowledge.org/resource/Region
+wine-producing region	http://yago-knowledge.org/resource/Wine-Producing_Region

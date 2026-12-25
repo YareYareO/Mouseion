@@ -1,0 +1,78 @@
+Academic conference	http://yago-knowledge.org/resource/Academic_conference
+Anniversary	http://yago-knowledge.org/resource/Anniversary_Q1062856
+Assassination	http://yago-knowledge.org/resource/Assassination
+Awards ceremony	http://yago-knowledge.org/resource/Awards_ceremony
+Ceremony	http://yago-knowledge.org/resource/Ceremony
+Championship	http://yago-knowledge.org/resource/Championship
+Chess tournament	http://yago-knowledge.org/resource/Chess_tournament
+Christmas concert	http://yago-knowledge.org/resource/Christmas_Concert
+Concert	http://yago-knowledge.org/resource/Concert
+Conference	http://yago-knowledge.org/resource/Conference
+Convention (meeting)	http://yago-knowledge.org/resource/Convention_meeting
+Edit-a-thon	http://yago-knowledge.org/resource/Edit-a-thon
+Election	http://yago-knowledge.org/resource/Election
+Era name	http://yago-knowledge.org/resource/Era_name
+Fair	http://yago-knowledge.org/resource/Fair
+Festival	http://yago-knowledge.org/resource/Festival
+Figure skating competition	http://yago-knowledge.org/resource/Figure_skating_competition
+Film festival	http://yago-knowledge.org/resource/Film_festival
+Grand Prix motorcycle racing	http://yago-knowledge.org/resource/Grand_Prix_motorcycle_racing
+High Court of Australia case	http://yago-knowledge.org/resource/High_Court_Of_Australia_Case
+International crisis	http://yago-knowledge.org/resource/International_crisis
+Lawsuit	http://yago-knowledge.org/resource/Lawsuit
+Massacre	http://yago-knowledge.org/resource/Massacre
+Meeting	http://yago-knowledge.org/resource/Meeting
+Military campaign	http://yago-knowledge.org/resource/Military_campaign
+Multi-sport event	http://yago-knowledge.org/resource/Multi-sport_event
+Murder	http://yago-knowledge.org/resource/Murder
+Music festival	http://yago-knowledge.org/resource/Music_festival
+Parade	http://yago-knowledge.org/resource/Parade
+Party	http://yago-knowledge.org/resource/Party
+Party conference	http://yago-knowledge.org/resource/Party_conference
+Performance	http://yago-knowledge.org/resource/Performance
+Political demonstration	http://yago-knowledge.org/resource/Political_demonstration
+Political scandal	http://yago-knowledge.org/resource/Political_scandal
+Press conference	http://yago-knowledge.org/resource/Press_conference
+Season (sports)	http://yago-knowledge.org/resource/Season_sports
+Seminar	http://yago-knowledge.org/resource/Seminar
+Sporting event	http://yago-knowledge.org/resource/Sporting_event
+Sports competition	http://yago-knowledge.org/resource/Sports_competition
+State visit	http://yago-knowledge.org/resource/State_visit
+Tournament	http://yago-knowledge.org/resource/Tournament
+Trade show	http://yago-knowledge.org/resource/Trade_show
+annual commemoration	http://yago-knowledge.org/resource/Annual_Commemoration
+annual event	http://yago-knowledge.org/resource/Annual_Event
+athletics event	http://yago-knowledge.org/resource/Athletics_Event
+boxing competition	http://yago-knowledge.org/resource/Boxing_Competition
+celebration	http://yago-knowledge.org/resource/Celebration_Q3010205
+charity event	http://yago-knowledge.org/resource/Charity_Event
+climbing competition	http://yago-knowledge.org/resource/Climbing_Competition
+commemoration	http://yago-knowledge.org/resource/Commemoration_Q104777120
+criminal case	http://yago-knowledge.org/resource/Criminal_Case
+cross-country skiing competition	http://yago-knowledge.org/resource/Cross-Country_Skiing_Competition
+cultural event	http://yago-knowledge.org/resource/Cultural_Event
+cycling race	http://yago-knowledge.org/resource/Cycling_Race
+fencing competition	http://yago-knowledge.org/resource/Fencing_Competition
+forum	http://yago-knowledge.org/resource/Forum_Q5864060
+gymnastics competition	http://yago-knowledge.org/resource/Gymnastics_Competition
+in-person event	http://yago-knowledge.org/resource/In-Person_Event
+lecture (seminar)	http://yago-knowledge.org/resource/Lecture_Seminar
+mixed martial arts event	http://yago-knowledge.org/resource/Mixed_Martial_Arts_Event
+motorcycle race	http://yago-knowledge.org/resource/Motorcycle_Race
+political crisis	http://yago-knowledge.org/resource/Political_Crisis
+pride event edition	http://yago-knowledge.org/resource/Pride_Event_Edition
+professional wrestling event	http://yago-knowledge.org/resource/Professional_Wrestling_Event
+recurring event edition	http://yago-knowledge.org/resource/Recurring_Event_Edition
+rowing event	http://yago-knowledge.org/resource/Rowing_Event
+shooting competition	http://yago-knowledge.org/resource/Shooting_Competition
+short track speed skating competition	http://yago-knowledge.org/resource/Short_Track_Speed_Skating_Competition
+skiing competition	http://yago-knowledge.org/resource/Skiing_Competition
+speed skating competition	http://yago-knowledge.org/resource/Speed_Skating_Competition
+speedway competition	http://yago-knowledge.org/resource/Speedway_Competition
+sport competition at a multi-sport event	http://yago-knowledge.org/resource/Sport_Competition_At_A_Multi-Sport_Event
+swimming competition	http://yago-knowledge.org/resource/Swimming_Competition
+table tennis competition	http://yago-knowledge.org/resource/Table_Tennis_Competition
+temporary art exhibition	http://yago-knowledge.org/resource/Temporary_Art_Exhibition
+temporary exhibition	http://yago-knowledge.org/resource/Temporary_Exhibition
+workshop	http://yago-knowledge.org/resource/Workshop_Q27556165
+wrestling competition	http://yago-knowledge.org/resource/Wrestling_Competition

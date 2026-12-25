@@ -9,16 +9,6 @@ import (
 	"strings"
 )
 
-const triplesQuery = `SELECT ?s ?p ?o WHERE { ?s ?p ?o } LIMIT 10`
-
-const navigationQuery = `SELECT id, name, table_name FROM table_navigation ORDER BY id LIMIT 10`
-
-type navigationRow struct {
-	ID        int64  `json:"id"`
-	Name      string `json:"name"`
-	TableName string `json:"table_name"`
-}
-
 func writeJSON(w http.ResponseWriter, status int, v any) {
 	w.Header().Set("Content-Type", "application/json")
 	w.WriteHeader(status)
@@ -56,41 +46,4 @@ func (s *server) queryQLever(w http.ResponseWriter, r *http.Request, query strin
 		return nil, false
 	}
 	return resp, true
-}
-
-func (s *server) triples(w http.ResponseWriter, r *http.Request) {
-	resp, ok := s.queryQLever(w, r, triplesQuery)
-	if !ok {
-		return
-	}
-	defer resp.Body.Close()
-
-	w.Header().Set("Content-Type", "application/sparql-results+json")
-	if _, err := io.Copy(w, resp.Body); err != nil {
-		log.Printf("copy qlever response: %v", err)
-	}
-}
-
-func (s *server) navigation(w http.ResponseWriter, r *http.Request) {
-	rows, err := s.db.QueryContext(r.Context(), navigationQuery)
-	if err != nil {
-		writeError(w, http.StatusInternalServerError, "sqlite query failed", err)
-		return
-	}
-	defer rows.Close()
-
-	result := make([]navigationRow, 0, 10)
-	for rows.Next() {
-		var row navigationRow
-		if err := rows.Scan(&row.ID, &row.Name, &row.TableName); err != nil {
-			writeError(w, http.StatusInternalServerError, "sqlite read failed", err)
-			return
-		}
-		result = append(result, row)
-	}
-	if err := rows.Err(); err != nil {
-		writeError(w, http.StatusInternalServerError, "sqlite read failed", err)
-		return
-	}
-	writeJSON(w, http.StatusOK, result)
 }

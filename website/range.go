@@ -29,6 +29,32 @@ var eventRankedFields = map[string]rankedField{
 	"winner":      {minAmount: 34, rows: 947},
 }
 
+var workRankedFields = map[string]rankedField{
+	"type":      {filter: " AND is_creative_work = 1", minAmount: 50, rows: 1695},
+	"creator":   {minAmount: 100, rows: 802},
+	"performer": {minAmount: 80, rows: 1094},
+	"publisher": {minAmount: 20, rows: 845},
+	"about":     {minAmount: 25, rows: 1023},
+	"director":  {minAmount: 25, rows: 1036},
+	"musicBy":   {minAmount: 30, rows: 1139},
+}
+
+var placeRankedFields = map[string]rankedField{
+	"type":       {filter: " AND is_place = 1", minAmount: 500, rows: 1355},
+	"namedAfter": {minAmount: 30, rows: 1105},
+	"neighbor":   {minAmount: 20, rows: 944},
+	"ownedBy":    {minAmount: 20, rows: 840},
+	"memberOf":   {minAmount: 50, rows: 1195},
+}
+
+var organizationRankedFields = map[string]rankedField{
+	"type":        {filter: " AND is_organization = 1", minAmount: 500, rows: 867},
+	"memberOf":    {minAmount: 50, rows: 1195},
+	"ownedBy":     {minAmount: 20, rows: 840},
+	"award":       {minAmount: 200, rows: 930},
+	"fieldOfWork": {minAmount: 100, rows: 977},
+}
+
 func rangeOffset(rows, from int) int {
 	return max(0, rows-rows*from/100-rangeLimit)
 }

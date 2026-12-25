@@ -1,5 +1,6 @@
 {{define "content"}}<style>
   li { list-style: none; }
+  li::after { content: none; }
   {{- if .Lazy}}
   li { content-visibility: auto; contain-intrinsic-size: auto 1.5em; }
   {{- end}}

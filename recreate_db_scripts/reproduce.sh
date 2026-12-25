@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rebuilds the data: YAGO 4.6 download -> QLever index -> QLever server -> SQLite database -> indexes -> is_inside triples and connection counts -> re-index.
+# Rebuilds the data: YAGO 4.6 download -> event, person, place and creative work type triples -> QLever index -> QLever server -> SQLite database -> indexes -> is_inside triples and connection counts -> re-index -> SQLite hierarchy tables.
 # Usage: bash recreate_db_scripts/reproduce.sh [--reindex]
 # Needs: qlever 0.7.0 (qlever-control and qlever-bin), sqlite3, python3 with venv, curl, unzip.
 # Resources: up to 30 GB RAM for queries (see ontology_db/Qleverfile) and at least 30 GB of free disk space.
@@ -36,7 +36,22 @@ step "python environment"
 [ -x "$VENV/bin/python" ] || python3 -m venv "$VENV"
 "$VENV/bin/python" -c 'import requests' 2>/dev/null || "$VENV/bin/python" -m pip install 'requests==2.34.2'
 
+ADDED=0
+
 cd "$QLEVER_DIR"
+
+add_types() {
+    local kind
+    for kind in event person place work; do
+        if [ -f "yago-4.6-$kind-types.zip" ]; then
+            step "yago-4.6-$kind-types.zip exists, skipping (delete it to recreate)"
+            continue
+        fi
+        step "running add_types.py $kind"
+        "$VENV/bin/python" "$ROOT/recreate_db_scripts/add_types.py" "$kind"
+        ADDED=1
+    done
+}
 
 if [ "$REINDEX" = 1 ] || [ ! -f yago-4.6.index.pso ]; then
     step "downloading YAGO 4.6"
@@ -55,6 +70,9 @@ f9b57f355f0b1f8bf5b968ac20f33778fce2b521c675c5a7d28f0afd4f1c14b1  yago-4.6-facts
 01a4f4fd80a04ce38375163993644e8370da3b6761b3e8cc703be97cc5a3d07a  yago-4.6-schema.zip
 SUMS
 
+    add_types
+    ADDED=0
+
     step "building the QLever index"
     if server_up; then
         qlever stop
@@ -66,6 +84,15 @@ SUMS
     fi
 else
     step "QLever index exists, skipping download and indexing (use --reindex to rebuild)"
+    add_types
+    if [ "$ADDED" = 1 ]; then
+        step "re-indexing with the added types"
+        if server_up; then
+            qlever stop
+        fi
+        qlever index --overwrite-existing
+        ADDED=0
+    fi
 fi
 
 step "starting the QLever server"
@@ -85,7 +112,6 @@ mkdir -p assistant_db
 step "creating the SQLite indexes"
 sqlite3 -bail "$DB" < recreate_db_scripts/create_indexes.sql
 
-ADDED=0
 add_triples() {
     local zip="$QLEVER_DIR/$1" script="$2"
     shift 2
@@ -110,6 +136,9 @@ if [ "$ADDED" = 1 ]; then
     server_up || fail "QLever does not answer on $ENDPOINT"
     cd "$ROOT"
 fi
+
+step "creating the SQLite hierarchy tables"
+"$VENV/bin/python" recreate_db_scripts/create_hierarchy_db.py --db "$DB" --endpoint "$ENDPOINT"
 
 step "done"
 sqlite3 "$DB" "SELECT count(*) || ' predicates' FROM table_navigation; SELECT count(*) || ' indexes' FROM sqlite_master WHERE type = 'index';"

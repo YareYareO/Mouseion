@@ -76,6 +76,77 @@ var eventCategories = categorySet{order: []string{
 	{"Event formats", words(`recurring|in person|online|hybrid`)},
 }}
 
+var workCategories = categorySet{order: []string{
+	"Books and writing",
+	"Periodicals and web",
+	"Music",
+	"Film, television and video",
+	"Art and design",
+	"Games, software and toys",
+	"Manuscripts and inscriptions",
+	"Government and official",
+	"Ideas, language and style",
+	"Collections and adaptations",
+	otherCategory,
+}, rules: []categoryRule{
+	{"Manuscripts and inscriptions", words(`manuscript|papyrus|ogham|codex|stamp seal`)},
+	{"Government and official", words(`government\w*|official|legislative|declaration|encyclical|state of the union|press release|standard`)},
+	{"Film, television and video", words(`film|films|tvseries|television|video|show|episode|series|broadcasting|hentai|sitcom|drama|program block|magazine format|reportage`)},
+	{"Music", words(`music\w*|album|single|play|song|opera|score|march|melodifestivalen|eurovision|chamber|crossover|cover|record chart`)},
+	{"Games, software and toys", words(`game\w*|toy|linux|abandonware|card|scale model|replica`)},
+	{"Periodicals and web", words(`web\w*|wiki\w*|online|podcast|internet|encyclopedia|news|death notice|letter|presentation|course`)},
+	{"Books and writing", words(`book|written|fiction|taxonomic|epic|poetry|couplet|ruba'?i|narrative|atlas|text|sheet|humor|saying|testimony`)},
+	{"Art and design", words(`art|artwork|visual|cityscape|design|typeface|logo|plaquette|portfolio|scherenschnitte|infographics|fashion|fittings|holy well|map|monster|steampunk`)},
+	{"Ideas, language and style", words(`hypothesis|language|style|epithet|cultural|method`)},
+	{"Collections and adaptations", words(`collection|group of works|translated|translation|adaptation|work\w*`)},
+}}
+
+var placeCategories = categorySet{order: []string{
+	"Regions and divisions",
+	"Landforms and water",
+	"Parks and nature",
+	"Buildings and human-made places",
+	"Settlements",
+	"Astronomy",
+	"Organizations",
+	"Fictional and conceptual",
+	otherCategory,
+}, rules: []categoryRule{
+	{"Organizations", words(`organization|tribes`)},
+	{"Fictional and conceptual", words(`fictional|mythical|circle of latitude|mineral index`)},
+	{"Astronomy", words(`astronomical`)},
+	{"Buildings and human-made places", words(`human made|campus|pitch|tourist|logradouro|artificial|oil field|open space`)},
+	{"Parks and nature", words(`park|green|grove|meadow|glade|biotope|marsh|mudflat|salt`)},
+	{"Landforms and water", words(`landform|upland|lowland|desert|ocean|bank`)},
+	{"Settlements", words(`populated|k[oō]iki|village|town|city`)},
+	{"Regions and divisions", words(`region\w*|zone|county|subregions|microregions|mesoregions`)},
+}}
+
+var organizationCategories = categorySet{order: []string{
+	"Business and finance",
+	"Government and public bodies",
+	"Places and municipalities",
+	"Education and research",
+	"Religion",
+	"Health and emergency",
+	"Sports and clubs",
+	"Arts, media and culture",
+	"Politics, military and crime",
+	"Societies and associations",
+	otherCategory,
+}, rules: []categoryRule{
+	{"Places and municipalities", words(`also a place|municipality|municipalities|town|towns|city|cities|village|borough|township|ward|prefectures`)},
+	{"Religion", words(`church|synagogue|religious|congregation`)},
+	{"Health and emergency", words(`health|hospitalier|hospital|nhs|fire|rescue|snsm|salud`)},
+	{"Politics, military and crime", words(`political|armed|military|resistance|criminal|intelligence|police|secret|parliament|advocacy|peace`)},
+	{"Government and public bodies", words(`government\w*|public|council|councils|district|judiciary|directorate|delegation|assembly|state|syndicat|committee|regulatory|accrediting|standards|meteorological|postal|international`)},
+	{"Education and research", words(`research|academic|student\w*|study|herbarium|scientific|education|bildung|station`)},
+	{"Sports and clubs", words(`team|sports?|club|esports`)},
+	{"Business and finance", words(`corporation|commercial|stock|financial|shopping|shipyard|distillery|company|kabushiki|manufactory|workshop|shop|chamber of commerce|service|consortium|cooperatives|charitable|fund|copyright|bicycle`)},
+	{"Arts, media and culture", words(`museum|art|arts|broadcaster|performing|music|aquarium|community cent\w*|cent(er|re)`)},
+	{"Societies and associations", words(`society|association|organi[sz]ation|union|order|family|clan|lineage|group|collective|alliance|syndicate|membership|institution|manorialism|hackerspace|user group|board|fraternal|nation`)},
+}}
+
 func words(alternatives string) *regexp.Regexp {
 	return regexp.MustCompile(`(?i)(^|[^\pL])(` + alternatives + `)($|[^\pL])`)
 }

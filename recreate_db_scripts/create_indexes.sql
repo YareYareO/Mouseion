@@ -53,7 +53,6 @@ CREATE INDEX IF NOT EXISTS "idx_publishedOn_label" ON "publishedOn" (label COLLA
 CREATE INDEX IF NOT EXISTS "idx_about_label" ON "about" (label COLLATE NOCASE);
 CREATE INDEX IF NOT EXISTS "idx_color_label" ON "color" (label COLLATE NOCASE);
 CREATE INDEX IF NOT EXISTS "idx_duration_value" ON "duration" (value COLLATE NOCASE);
-CREATE INDEX IF NOT EXISTS "idx_geo_value" ON "geo" (value COLLATE NOCASE);
 CREATE INDEX IF NOT EXISTS "idx_location_label" ON "location" (label COLLATE NOCASE);
 CREATE INDEX IF NOT EXISTS "idx_maximumAttendeeCapacity_value" ON "maximumAttendeeCapacity" (value COLLATE NOCASE);
 CREATE INDEX IF NOT EXISTS "idx_capital_label" ON "capital" (label COLLATE NOCASE);

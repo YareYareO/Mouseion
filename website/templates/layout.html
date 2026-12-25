@@ -4,21 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{.Title}}</title>
+  <link rel="stylesheet" href="/static/terminal.min.css">
+  <link rel="stylesheet" href="/static/theme-dark.css">
+  <link rel="stylesheet" href="/static/app.css">
 </head>
-<body>
-  <nav>
-    <a href="/">Home</a>
-    <a href="/people">People</a>
-    <a href="/events">Event</a>
-    <a href="/person-hierarchy">Person Hierarchy</a>
-    <a href="/person-hierarchy-full">Person Hierarchy Full</a>
-    <a href="/event-hierarchy">Event Hierarchy</a>
-    <a href="/event-hierarchy-full">Event Hierarchy Full</a>
-  </nav>
+<body class="terminal">
+  <div class="container">
+  <div class="terminal-nav">
+    <nav class="terminal-menu">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/people">People</a></li>
+        <li><a href="/events">Event</a></li>
+        <li><a href="/works">Creative Work</a></li>
+        <li><a href="/places">Place</a></li>
+        <li><a href="/organizations">Organization</a></li>
+      </ul>
+    </nav>
+  </div>
   <main>
     <h1>{{.Title}}</h1>
     {{template "content" .}}
   </main>
+  </div>
 </body>
 </html>
 {{end}}

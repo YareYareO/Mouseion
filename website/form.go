@@ -8,6 +8,7 @@ type fieldGroup struct {
 type searchForm struct {
 	Kind        string
 	DefaultType string
+	Hierarchy   string
 	Open        []fieldGroup
 	Collapsed   []fieldGroup
 }
@@ -22,32 +23,41 @@ func (f searchForm) fields() []field {
 	return fields
 }
 
+func withSliders(ranked map[string]rankedField, form searchForm) searchForm {
+	for _, groups := range [][]fieldGroup{form.Open, form.Collapsed} {
+		for _, g := range groups {
+			for i := range g.Fields {
+				_, g.Fields[i].Slider = ranked[g.Fields[i].Name]
+			}
+		}
+	}
+	return form
+}
+
 func group(title string, names ...string) fieldGroup {
 	fields := make([]field, 0, len(names))
 	for _, name := range names {
-		_, slider := rankedFields[name]
-		if _, ok := eventRankedFields[name]; ok {
-			slider = true
-		}
-		fields = append(fields, field{Name: name, Range: isRangeField(name), Slider: slider})
+		fields = append(fields, field{Name: name, Range: isRangeField(name), Related: isRelatedField(name)})
 	}
 	return fieldGroup{Title: title, Fields: fields}
 }
 
-var eventForm = searchForm{
+var eventForm = withSliders(eventRankedFields, searchForm{
 	Kind:        "events",
 	DefaultType: "Event",
+	Hierarchy:   "event",
 	Open: []fieldGroup{
 		group("General", "type", "organizer"),
 		group("Where and when", "location", "startDate", "endDate"),
 		group("Related events", "follows", "partOf"),
 		group("Participation", "participant", "winner"),
 	},
-}
+})
 
-var peopleForm = searchForm{
+var peopleForm = withSliders(rankedFields, searchForm{
 	Kind:        "people",
 	DefaultType: "Person",
+	Hierarchy:   "person",
 	Open: []fieldGroup{
 		group("General", "type", "gender"),
 		group("Life", "birthDate", "birthPlace", "deathDate", "deathPlace"),
@@ -64,4 +74,53 @@ var peopleForm = searchForm{
 		group("Sports", "playsIn", "sportNumber"),
 		group("Appearance and cause of death", "eyeColor", "hairColor", "deathCause"),
 	},
-}
+})
+
+var workForm = withSliders(workRankedFields, searchForm{
+	Kind:        "works",
+	DefaultType: "Creative work",
+	Hierarchy:   "creative-work",
+	Open: []fieldGroup{
+		group("General", "type", "creator", "inLanguage", "about"),
+		group("Where and when", "locationCreated", "location", "startDate"),
+		group("People", "performer", "director", "musicBy"),
+	},
+	Collapsed: []fieldGroup{
+		group("Publishing and production", "publisher", "publishedOn", "productionCompany", "endDate"),
+		group("Other contributors", "lyricist", "illustrator", "editor", "directorOfPhotography"),
+		group("Series and setting", "partOf", "follows", "contentLocation"),
+		group("Physical object", "material", "color", "manufacturer"),
+	},
+})
+
+var placeForm = withSliders(placeRankedFields, searchForm{
+	Kind:        "places",
+	DefaultType: "Place",
+	Hierarchy:   "place",
+	Open: []fieldGroup{
+		group("General", "type", "location", "neighbor"),
+		group("Dates", "startDate", "endDate"),
+	},
+	Collapsed: []fieldGroup{
+		group("Names and geography", "namedAfter", "flowsInto", "highestPoint"),
+		group("Government", "capital", "leader", "officialLanguage"),
+		group("Ownership and membership", "ownedBy", "memberOf", "partOf"),
+		group("Connections", "follows", "twinnedWith", "terminus"),
+		group("Buildings and objects", "creator", "material"),
+	},
+})
+
+var organizationForm = withSliders(organizationRankedFields, searchForm{
+	Kind:        "organizations",
+	DefaultType: "Organization",
+	Hierarchy:   "organization",
+	Open: []fieldGroup{
+		group("General", "type", "location", "memberOf", "ownedBy"),
+		group("Dates", "startDate", "endDate"),
+	},
+	Collapsed: []fieldGroup{
+		group("Structure and history", "partOf", "follows", "namedAfter", "locationCreated", "creator"),
+		group("People and activity", "leader", "fieldOfWork", "award", "beliefSystem", "sponsor"),
+		group("Other", "officialLanguage", "playsIn"),
+	},
+})

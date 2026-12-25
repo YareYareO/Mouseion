@@ -88,7 +88,6 @@ CHOSEN_PREDICATES = [
     "http://schema.org/about",
     "http://schema.org/color",
     "http://schema.org/duration",
-    "http://schema.org/geo",
     "http://schema.org/location",
     "http://schema.org/maximumAttendeeCapacity",
     "http://yago-knowledge.org/resource/capital",

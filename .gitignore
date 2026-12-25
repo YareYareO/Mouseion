@@ -7,3 +7,4 @@ wikienv/
 *.csv
 /context_markdowns/
 /epstein_files/
+/recreate_db_scripts/*.txt

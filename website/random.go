@@ -70,6 +70,7 @@ func (s *server) randomValue(w http.ResponseWriter, r *http.Request, name string
 	if isTextField(name) || isRangeField(name) {
 		column, filter = "value", ""
 	}
+	filter += " AND amount > 0"
 
 	var maxID int64
 	if err := s.db.QueryRowContext(r.Context(), `SELECT max(id) FROM "`+name+`"`).Scan(&maxID); err != nil {
