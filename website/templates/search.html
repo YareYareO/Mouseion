@@ -16,7 +16,7 @@
     {{end}}
     {{if .Related}}<span class="related" data-field="{{.Name}}"></span>{{end}}
   </p>{{end}}
-{{define "content"}}<p><a href="/{{.Form.Hierarchy}}-hierarchy" target="_blank">{{if eq .Title "People"}}Person{{else}}{{.Title}}{{end}} Hierarchy</a> | <a href="/{{.Form.Hierarchy}}-hierarchy-full" target="_blank">{{if eq .Title "People"}}Person{{else}}{{.Title}}{{end}} Hierarchy Full</a></p>
+{{define "content"}}<p><a href="/{{.Form.Hierarchy}}-hierarchy" target="_blank">{{if eq .Title "People"}}Person{{else}}{{.Title}}{{end}} Hierarchy</a> | <a href="/{{.Form.Hierarchy}}-hierarchy-full" target="_blank">{{if eq .Title "People"}}Person{{else}}{{.Title}}{{end}} Hierarchy Full</a> <button type="button" id="reset">reset</button></p>
 <form id="search" data-kind="{{.Form.Kind}}" data-default-type="{{.Form.DefaultType}}">
   {{range $index, $group := .Form.Open}}
   <fieldset>
@@ -215,6 +215,20 @@
         }
       });
   }
+
+  $("#search").on("keydown", "input, select", function (event) {
+    if (event.key === "Enter") {
+      event.preventDefault();
+      $(this).trigger("change");
+    }
+  });
+
+  $("#reset").on("click", function () {
+    $("#search")[0].reset();
+    $("#search input[type=text]").val("").trigger("input");
+    $(".range-from").trigger("input");
+    $(".range-options").html($("<option>").val("").text("no options loaded"));
+  });
 
   $("#search").on("submit", function (event) {
     event.preventDefault();

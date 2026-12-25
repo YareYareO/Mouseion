@@ -209,3 +209,15 @@ select.range-options:hover {
 .name {
   color: #b4a0e5;
 }
+
+#reset {
+  margin-left: 1em;
+  color: #e58fb5;
+  border-color: #e58fb5;
+}
+
+#reset:hover:not(:disabled) {
+  color: var(--background-color);
+  background: #e58fb5;
+  border-color: #e58fb5;
+}
